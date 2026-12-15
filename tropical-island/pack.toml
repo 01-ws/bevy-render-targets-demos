@@ -1,0 +1,160 @@
+format = 1
+
+id = "tropical-island"
+
+name = "Tropical Island"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_showcase_level) through Blender."
+
+card = "card.jpg"
+
+[page]
+tagline = "A palm island ringed by sea, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 0.00 (window 0.00 to 0.00), compensation +0.00, lights x8333.
+fov_degrees = 60.0
+far = 4000.0
+exposure_ev100 = 13.02
+sky_light = 0.4
+[sun]
+azimuth_deg = -118.742
+elevation_deg = 42.998
+color = [1.0, 1.0, 1.0]
+
+# The level's grade (ue_post_process.py).
+[effects]
+vignette = 0.15
+
+[effects.grade]
+contrast = 1.3
+gamma = 0.95
+saturation = 0.8
+
+# The level's height fog (ue_post_process.py): Unreal density 0.02, falloff 0.35, at -1.28 m, lights x8333.
+[effects.haze]
+density = 0.0009609
+height = -1.277
+falloff = 0.02426
+color = [0.0804, 0.2454, 0.6094]
+brightness = 8333.333
+
+# The level's HDRI Backdrop (ue_hdri_sky.py): hdri_T_hdri.hdr, intensity 1.00, yaw -80.0 in Unreal, lights x8333; its sun (68% of the floor's light from the sky) is left out of the light, the [sun] is that light; the level's height fog is laid over it as seen from 0.0 m.
+[sky]
+hdri = "sky/hdri_T_hdri.ktx2"
+light = "sky/hdri_T_hdri_light.ktx2"
+brightness = 8333.333
+yaw_deg = 80.0
+
+[[file]]
+path = "scene.gltf"
+
+[terrain]
+size = [1016.0, 1016.0]
+heightmap = "terrain2/height.png"
+height_range = [-13.367188, 7.1875]
+centre = [0.0, 0.0]
+chunk = 32.0
+blend = 0.25
+
+[[terrain.layer]]
+name = "floor_01"
+textures = "terrain2/floor_01"
+extension = "png"
+weights = "terrain2/w_floor_01.png"
+metres = 6.6667
+
+[[terrain.layer]]
+name = "floor_02"
+textures = "terrain2/floor_02"
+extension = "png"
+weights = "terrain2/w_floor_02.png"
+metres = 2.0
+
+[[terrain.layer]]
+name = "floor_03"
+textures = "terrain2/floor_03"
+extension = "png"
+weights = "terrain2/w_floor_03.png"
+metres = 2.5
+
+[[terrain.layer]]
+name = "floor_04"
+textures = "terrain2/floor_04"
+extension = "png"
+weights = "terrain2/w_floor_04.png"
+metres = 1.6667
+
+[[terrain.layer]]
+name = "floor_05"
+textures = "terrain2/floor_05"
+extension = "png"
+weights = "terrain2/w_floor_05.png"
+metres = 1.6667
+
+[[scatter]]
+table = "scatter/foliage.scatter"
+prototypes = "prototypes.gltf"
+
+[[scatter]]
+table = "scatter/grass.scatter"
+prototypes = "prototypes.gltf"
+
+[[water]]
+centre = [-73.772842, 0.958615, 41.635865]
+size = [2379.702457, 2051.524991]
+clarity = 9.458
+[[material]]
+name = "MI_rock_02"
+detail_normal = "textures/detail/T_stone_Detail_N.png"
+detail_metres = 7.6376
+detail_strength = 2.9516
+detail_green_down = true
+
+[[material]]
+name = "MI_rock_01"
+detail_normal = "textures/detail/T_stone_Detail_N.png"
+detail_metres = 3.9828
+detail_strength = 1.7857
+detail_green_down = true
+
+[[material]]
+name = "MI_small_rock"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 1.6667
+detail_green_down = true
+
+[[material]]
+name = "MI_tree_bark_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 3.3113
+detail_green_down = true
+
+[[material]]
+name = "MI_tree_bark"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5814
+detail_green_down = true
+
+[[camera]]
+name = "The shore"
+position = [10.0, 2.8, -10.0]
+look_at = [-20.0, 2.0, 30.0]
+
+[[camera]]
+name = "Under the palms"
+position = [-40.0, 5.4, 90.0]
+look_at = [-75.0, 5.0, 55.0]
+
+[[camera]]
+name = "Into the island"
+position = [30.0, 3.9, 0.0]
+look_at = [-10.0, 2.5, 30.0]

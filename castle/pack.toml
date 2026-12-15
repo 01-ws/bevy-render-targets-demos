@@ -1,0 +1,678 @@
+format = 1
+
+id = "castle"
+
+name = "Castle"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_castle_showcase) through Blender."
+
+card = "card.jpg"
+
+[page]
+tagline = "A snowbound castle in a pine forest, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 0.00 (window 0.00 to 0.00), compensation +1.00, lights x14286.
+fov_degrees = 56.145
+far = 4000.0
+exposure_ev100 = 12.8
+sky_light = 0.26
+
+# The level's grade (ue_post_process.py).
+[effects]
+vignette = 0.25
+
+[effects.grade]
+contrast = 1.12
+
+[sun]
+azimuth_deg = -155.205
+elevation_deg = 20.051
+color = [0.8256, 0.8718, 1.0]
+
+[sun.night]
+# Unreal's exposure (EV100 0.00, compensation +1.00) with the lamps scaled x14286.
+exposure_ev100 = 12.8
+
+# The level's height fog (ue_post_process.py): Unreal density 0.02, falloff 0.2, at -15.75 m, lights x14286. Its start distance (250 m) is not carried: the haze begins at the view.
+[effects.haze]
+density = 0.0009609
+height = -15.746
+falloff = 0.01386
+color = [0.1935, 0.266, 0.3854]
+brightness = 14285.714
+
+# The level's HDRI Backdrop (ue_hdri_sky.py): hdri_T_HDRI_02.hdr, intensity 0.10, yaw 24.1 in Unreal, lights x14286; its sun (0% of the floor's light from the sky) is left out of the light, the [sun] is that light; the level's height fog is laid over it as seen from 12.7 m.
+[sky]
+hdri = "sky/hdri_T_HDRI_02.ktx2"
+light = "sky/hdri_T_HDRI_02_light.ktx2"
+brightness = 1428.571
+yaw_deg = -24.072
+
+[[file]]
+path = "scene.gltf"
+
+[terrain]
+size = [1270.0, 1016.0]
+heightmap = "terrain2/height.png"
+height_range = [-135.515625, 118.101562]
+centre = [127.0, 0.0]
+chunk = 32.0
+blend = 0.25
+
+[[terrain.layer]]
+name = "ground_1"
+textures = "terrain2/ground_1"
+extension = "png"
+weights = "terrain2/w_ground_1.png"
+metres = 3.3333
+
+[[terrain.layer]]
+name = "ground_2"
+textures = "terrain2/ground_2"
+extension = "png"
+weights = "terrain2/w_ground_2.png"
+metres = 5.0
+
+[[terrain.layer]]
+name = "ground_3"
+textures = "terrain2/ground_3"
+extension = "png"
+weights = "terrain2/w_ground_3.png"
+metres = 5.0
+
+[[terrain.layer]]
+name = "ground_4"
+textures = "terrain2/ground_4"
+extension = "png"
+weights = "terrain2/w_ground_4.png"
+metres = 3.3333
+
+[[scatter]]
+table = "scatter/foliage.scatter"
+prototypes = "prototypes.gltf"
+
+[[scatter]]
+table = "scatter/grass.scatter"
+prototypes = "prototypes.gltf"
+
+[[material]]
+name = "MI_bricks"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.5913
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_roof"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.5913
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_cliff"
+detail_normal = "textures/detail/T_cliff_N.png"
+detail_metres = 16.454
+detail_strength = 2.3696
+detail_green_down = true
+
+[[material]]
+name = "MI_rock_01"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.3333
+detail_green_down = true
+
+[[material]]
+name = "MI_roots"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 3.6029
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_pinetree_bark"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 8.0
+detail_green_down = true
+
+[[material]]
+name = "MI_rock_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.7705
+detail_strength = 2.8379
+detail_green_down = true
+
+[[material]]
+name = "MI_door"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_floor"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.5913
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_snow"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_castle_door"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[decal]]
+name = "MI_decal"
+image = "decals/MI_decal.png"
+position = [45.7298, 44.4912, -21.8396]
+normal = [-0.9359, 0.0, -0.3524]
+size = [15.36, 15.36]
+turn_deg = -179.46
+
+[[decal]]
+name = "MI_decal2"
+image = "decals/MI_decal.png"
+position = [41.9591, 44.5914, -11.8247]
+normal = [-0.9359, 0.0, -0.3524]
+size = [15.36, 54.6895]
+turn_deg = -179.46
+
+[[decal]]
+name = "MI_decal3"
+image = "decals/MI_decal.png"
+position = [41.7532, 21.5165, -11.2779]
+normal = [-0.9359, 0.0, -0.3524]
+size = [15.36, 21.0708]
+turn_deg = -179.46
+
+[[decal]]
+name = "MI_decal4"
+image = "decals/MI_decal.png"
+position = [46.2923, 21.513, -23.3336]
+normal = [-0.9359, 0.0, -0.3524]
+size = [15.36, 22.3703]
+turn_deg = -179.46
+
+[[decal]]
+name = "MI_decal5"
+image = "decals/MI_decal.png"
+position = [66.0336, 23.0459, 4.2342]
+normal = [-0.3524, 0.0, 0.9359]
+size = [20.48, 20.48]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal6"
+image = "decals/MI_decal.png"
+position = [53.6974, 21.1081, -0.4106]
+normal = [-0.3524, 0.0, 0.9359]
+size = [20.48, 21.2844]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal7"
+image = "decals/MI_decal.png"
+position = [41.7728, 14.7044, -4.8355]
+normal = [0.3542, -0.0075, -0.9351]
+size = [20.48, 62.8905]
+turn_deg = -179.88
+
+[[decal]]
+name = "MI_decal8"
+image = "decals/MI_decal.png"
+position = [44.2308, 46.4484, -3.9749]
+normal = [-0.3524, 0.0, 0.9359]
+size = [20.48, 11.8309]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal9"
+image = "decals/MI_decal.png"
+position = [54.9119, 45.2576, 0.0467]
+normal = [-0.3524, 0.0, 0.9359]
+size = [20.48, 13.3022]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal10"
+image = "decals/MI_decal.png"
+position = [66.9768, 45.2307, 4.5893]
+normal = [-0.3524, 0.0, 0.9359]
+size = [20.48, 13.3022]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal11"
+image = "decals/MI_decal.png"
+position = [77.0243, 89.4717, 13.5013]
+normal = [-0.3524, -0.0, 0.9359]
+size = [20.48, 35.845]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal12"
+image = "decals/MI_decal.png"
+position = [95.2101, 89.4312, 20.3485]
+normal = [-0.3524, -0.0, 0.9359]
+size = [51.7027, 20.7303]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal13"
+image = "decals/MI_decal.png"
+position = [129.6018, 89.3547, 33.2975]
+normal = [-0.3524, -0.0, 0.9359]
+size = [51.7027, 51.2758]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal14"
+image = "decals/MI_decal.png"
+position = [76.8946, 22.4162, 13.4524]
+normal = [-0.3524, -0.0, 0.9359]
+size = [20.48, 35.845]
+turn_deg = -0.48
+
+[[decal]]
+name = "MI_decal15"
+image = "decals/MI_decal.png"
+position = [94.8092, 22.2555, 20.1976]
+normal = [-0.3524, -0.0, 0.9359]
+size = [20.48, 8.4977]
+turn_deg = -0.48
+
+[[decal]]
+name = "MI_decal16"
+image = "decals/MI_decal.png"
+position = [110.9737, 22.1105, 26.2837]
+normal = [-0.3524, -0.0, 0.9359]
+size = [20.48, 35.845]
+turn_deg = -0.48
+
+[[decal]]
+name = "MI_decal17"
+image = "decals/MI_decal.png"
+position = [78.5469, 64.9836, 14.0745]
+normal = [-0.3524, -0.0, 0.9359]
+size = [9.4037, 35.845]
+turn_deg = -0.48
+
+[[decal]]
+name = "MI_decal18"
+image = "decals/MI_decal.png"
+position = [94.2076, 64.8431, 19.9711]
+normal = [-0.3524, -0.0, 0.9359]
+size = [9.4037, 61.9043]
+turn_deg = -0.48
+
+[[decal]]
+name = "MI_decal19"
+image = "decals/MI_decal.png"
+position = [42.9187, 67.5704, -15.4562]
+normal = [-0.9359, -0.0027, -0.3524]
+size = [10.24, 34.3283]
+turn_deg = -178.91
+
+[[decal]]
+name = "MI_decal20"
+image = "decals/MI_decal.png"
+position = [40.0993, 60.4244, -7.6775]
+normal = [0.9405, 0.007, 0.3397]
+size = [11.6554, 34.3283]
+turn_deg = 178.92
+
+[[decal]]
+name = "MI_decal21"
+image = "decals/MI_decal.png"
+position = [75.7522, 130.3598, -3.4495]
+normal = [-0.9359, -0.0031, -0.3524]
+size = [15.36, 29.7582]
+turn_deg = -1.03
+
+[[decal]]
+name = "MI_decal22"
+image = "decals/MI_decal.png"
+position = [71.9277, 118.8967, 6.6109]
+normal = [0.9326, 0.0081, 0.3609]
+size = [15.36, 29.7582]
+turn_deg = 1.03
+
+[[decal]]
+name = "MI_decal23"
+image = "decals/MI_decal.png"
+position = [78.7291, 113.2432, -11.2445]
+normal = [-0.9359, -0.0031, -0.3524]
+size = [15.36, 29.7582]
+turn_deg = -1.03
+
+[[decal]]
+name = "MI_decal24"
+image = "decals/MI_decal.png"
+position = [79.5347, 90.2263, -11.9333]
+normal = [-0.9359, 0.0, -0.3524]
+size = [24.9165, 18.9302]
+turn_deg = 179.33
+
+[[decal]]
+name = "MI_decal25"
+image = "decals/MI_decal.png"
+position = [72.7296, 91.0162, 6.1406]
+normal = [-0.9359, 0.0, -0.3524]
+size = [24.9165, 38.9185]
+turn_deg = 0.91
+
+[[decal]]
+name = "MI_decal26"
+image = "decals/MI_decal.png"
+position = [75.5443, 67.0563, -1.3352]
+normal = [-0.9359, 0.0, -0.3524]
+size = [24.9165, 24.4008]
+turn_deg = 0.91
+
+[[decal]]
+name = "MI_decal27"
+image = "decals/MI_decal.png"
+position = [43.7862, 67.9264, -13.2532]
+normal = [-0.3015, 0.5193, 0.7997]
+size = [24.1909, 21.4608]
+turn_deg = 178.57
+
+[[decal]]
+name = "MI_decal28"
+image = "decals/MI_decal.png"
+position = [62.5768, 67.234, -6.354]
+normal = [-0.3015, 0.5174, 0.8009]
+size = [24.1909, 37.9238]
+turn_deg = 178.56
+
+[[decal]]
+name = "MI_decal29"
+image = "decals/MI_decal.png"
+position = [65.8315, 70.5656, -7.4978]
+normal = [0.2888, 0.5242, -0.8011]
+size = [24.1909, 37.9238]
+turn_deg = 0.94
+
+[[decal]]
+name = "MI_decal30"
+image = "decals/MI_decal.png"
+position = [45.3766, 76.6043, -11.9462]
+normal = [-0.3145, -0.5274, 0.7893]
+size = [24.1909, 37.9238]
+turn_deg = -1.94
+
+[[decal]]
+name = "MI_decal34"
+image = "decals/MI_decal.png"
+position = [-160.5663, 8.6412, -6.5]
+normal = [0.0, 0.0, 1.0]
+size = [75.224, 56.5233]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal35"
+image = "decals/MI_decal.png"
+position = [-160.5663, -36.0031, -6.5]
+normal = [0.0, 0.0, 1.0]
+size = [75.224, 56.5233]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal36"
+image = "decals/MI_decal.png"
+position = [-117.7916, -36.0031, -6.5]
+normal = [0.0, 0.0, 1.0]
+size = [75.224, 56.5233]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal37"
+image = "decals/MI_decal.png"
+position = [-117.7916, 17.1239, -6.5]
+normal = [-0.0, 0.0037, -1.0]
+size = [75.224, 56.5233]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal38"
+image = "decals/MI_decal.png"
+position = [-88.8444, 3.7978, -6.5]
+normal = [0.0, 0.0, 1.0]
+size = [75.224, 56.5233]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal39"
+image = "decals/MI_decal.png"
+position = [-49.1572, 3.7978, -6.5]
+normal = [-0.0, 0.0037, -1.0]
+size = [75.224, 56.5233]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal40"
+image = "decals/MI_decal.png"
+position = [-49.1572, 3.7978, -13.6396]
+normal = [-0.0, 0.0037, -1.0]
+size = [75.224, 56.5233]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal41"
+image = "decals/MI_decal.png"
+position = [-114.0651, 3.7978, -13.6396]
+normal = [-0.0, 0.0037, -1.0]
+size = [75.224, 56.5233]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal42"
+image = "decals/MI_decal.png"
+position = [-171.081, 3.7978, -13.6396]
+normal = [-0.0, 0.0037, -1.0]
+size = [75.224, 56.5233]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal43"
+image = "decals/MI_decal.png"
+position = [-171.081, -31.2428, -13.6396]
+normal = [-0.0, 0.0037, -1.0]
+size = [75.224, 56.5233]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal44"
+image = "decals/MI_decal.png"
+position = [-135.3503, -49.5602, -13.6396]
+normal = [-0.0, 0.0037, -1.0]
+size = [75.224, 56.5233]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal45"
+image = "decals/MI_decal.png"
+position = [77.0258, 89.4716, -19.5312]
+normal = [0.3542, -0.0075, -0.9351]
+size = [20.48, 35.845]
+turn_deg = -179.88
+
+[[decal]]
+name = "MI_decal46"
+image = "decals/MI_decal.png"
+position = [95.2052, 89.4313, -12.667]
+normal = [-0.3524, 0.0, 0.9359]
+size = [51.7027, 20.7303]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal47"
+image = "decals/MI_decal.png"
+position = [129.5968, 89.3548, 0.282]
+normal = [-0.3524, 0.0, 0.9359]
+size = [51.7027, 51.2758]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal48"
+image = "decals/MI_decal.png"
+position = [77.0258, 23.3713, -19.5312]
+normal = [0.3542, -0.0075, -0.9351]
+size = [20.48, 54.1898]
+turn_deg = -179.88
+
+[[decal]]
+name = "MI_decal49"
+image = "decals/MI_decal.png"
+position = [95.2052, 23.331, -12.667]
+normal = [-0.3524, 0.0, 0.9359]
+size = [51.7027, 39.0751]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal50"
+image = "decals/MI_decal.png"
+position = [129.5968, 23.2545, 0.282]
+normal = [-0.3524, -0.0, 0.9359]
+size = [51.7027, 69.6206]
+turn_deg = 179.88
+
+[[decal]]
+name = "MI_decal51"
+image = "decals/MI_decal.png"
+position = [84.0031, 33.7933, 150.4417]
+normal = [-1.0, 0.0, 0.0]
+size = [25.6, 25.6]
+turn_deg = 1.41
+
+[[decal]]
+name = "MI_decal52"
+image = "decals/MI_decal.png"
+position = [84.0031, 8.5161, 147.6397]
+normal = [-1.0, 0.0, -0.0]
+size = [25.6, 25.6]
+turn_deg = 1.41
+
+[[decal]]
+name = "MI_decal53"
+image = "decals/MI_decal.png"
+position = [84.0032, 7.3039, 171.6]
+normal = [1.0, -0.0, -0.0014]
+size = [43.8102, 25.6]
+turn_deg = -1.41
+
+[[decal]]
+name = "MI_decal54"
+image = "decals/MI_decal.png"
+position = [84.0032, 34.4083, 178.5116]
+normal = [1.0, -0.0, -0.0014]
+size = [43.8102, 25.6]
+turn_deg = -1.41
+
+[[decal]]
+name = "MI_decal109"
+image = "decals/MI_decal.png"
+position = [84.0031, 25.909, 145.5549]
+normal = [-1.0, 0.0, 0.0]
+size = [43.8102, 25.6]
+turn_deg = 1.41
+
+[[decal]]
+name = "MI_decal110"
+image = "decals/MI_decal.png"
+position = [81.8191, 17.1344, 129.45]
+normal = [-0.6859, 0.7071, -0.1718]
+size = [10.8346, 9.468]
+turn_deg = -0.7
+
+[[decal]]
+name = "MI_decal111"
+image = "decals/MI_decal.png"
+position = [85.1392, 44.3196, 128.4594]
+normal = [-0.904, -0.0, -0.4276]
+size = [16.468, 30.2788]
+turn_deg = -0.66
+
+[[decal]]
+name = "MI_decal112"
+image = "decals/MI_decal.png"
+position = [87.0122, 62.3378, 129.4044]
+normal = [0.9298, 0.0149, 0.3679]
+size = [16.468, 30.2788]
+turn_deg = 0.6
+
+[[decal]]
+name = "MI_decal113"
+image = "decals/MI_decal.png"
+position = [-224.7235, 33.9798, -17.5855]
+normal = [-0.1357, -0.0027, 0.9907]
+size = [8.1461, 13.2823]
+turn_deg = -2.15
+
+[[decal]]
+name = "MI_decal114"
+image = "decals/MI_decal.png"
+position = [-223.4428, 36.4701, -23.5626]
+normal = [0.0001, 1.0, -0.0004]
+size = [25.6, 25.6]
+turn_deg = -97.28
+
+[[decal]]
+name = "MI_decal115"
+image = "decals/MI_decal.png"
+position = [-221.6166, 35.8209, -39.6204]
+normal = [-0.8478, 0.5174, -0.1162]
+size = [25.6, 25.6]
+turn_deg = 0.3
+
+[[decal]]
+name = "MI_decal116"
+image = "decals/MI_decal.png"
+position = [-222.4881, 35.5487, -28.0282]
+normal = [0.8478, 0.5174, 0.1162]
+size = [25.6, 25.6]
+turn_deg = 178.75
+
+[[light]]
+name = "RectLight_LightComponent0"
+kind = "area"
+position = [30.9271, 103.6132, -38.5288]
+color = [0.3968, 0.6724, 1.0]
+lumens = 224399475.256
+shadows = true
+range = 163.84
+look_at = [31.6672, 103.1622, -38.0298]
+size = [70.9821, 67.1626]
+
+[[light]]
+name = "RectLight2_LightComponent0"
+kind = "area"
+position = [-252.674, 32.3707, -51.9997]
+color = [0.4988, 0.6313, 1.0]
+lumens = 3068254.676
+shadows = false
+range = 61.355
+look_at = [-252.6761, 31.4199, -51.6898]
+size = [10.9753, 3.6109]
+
+[[camera]]
+name = "CineCameraActor0_CameraComponent"
+position = [-389.8258, 12.7006, -40.5902]
+forward = [0.64226, 0.1925, 0.74192]

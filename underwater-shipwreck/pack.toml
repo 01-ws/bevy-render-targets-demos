@@ -1,0 +1,172 @@
+format = 1
+
+id = "underwater-shipwreck"
+
+name = "Underwater Shipwreck"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_Underwater_shipwreck) through Blender."
+
+card = "card.jpg"
+
+[page]
+tagline = "A shipwreck among corals on the sea floor, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 -0.40 (window -0.80 to 0.00), compensation +0.00, lights x8333.
+fov_degrees = 49.128
+far = 4000.0
+exposure_ev100 = 12.62
+sky_light = 0.8
+
+[effects]
+
+[effects.grade]
+contrast = 1.2
+
+[sun]
+azimuth_deg = -36.683
+elevation_deg = 23.506
+color = [1.0, 1.0, 1.0]
+
+# The level's height fog (ue_post_process.py): Unreal density 0.02, falloff 0.2, at 0.00 m, lights x8333.
+[effects.haze]
+density = 0.0009609
+height = 0.0
+falloff = 0.01386
+color = [0.0, 0.0, 0.0]
+brightness = 8333.333
+
+[[file]]
+path = "scene.gltf"
+
+[terrain]
+size = [504.0, 504.0]
+heightmap = "terrain2/height.png"
+height_range = [-17.039062, 10.140625]
+centre = [0.0, 0.0]
+chunk = 32.0
+blend = 0.25
+
+[[terrain.layer]]
+name = "floor_01"
+textures = "terrain2/floor_01"
+extension = "png"
+weights = "terrain2/w_floor_01.png"
+metres = 1.0
+
+[[terrain.layer]]
+name = "floor_02"
+textures = "terrain2/floor_02"
+extension = "png"
+weights = "terrain2/w_floor_02.png"
+metres = 2.0
+
+[[terrain.layer]]
+name = "floor_03"
+textures = "terrain2/floor_03"
+extension = "png"
+weights = "terrain2/w_floor_03.png"
+metres = 2.5
+
+[[terrain.layer]]
+name = "floor_04"
+textures = "terrain2/floor_04"
+extension = "png"
+weights = "terrain2/w_floor_04.png"
+metres = 1.6667
+
+[[terrain.layer]]
+name = "floor_05"
+textures = "terrain2/floor_05"
+extension = "png"
+weights = "terrain2/w_floor_05.png"
+metres = 1.6667
+
+[[scatter]]
+table = "scatter/foliage.scatter"
+prototypes = "prototypes.gltf"
+
+[[scatter]]
+table = "scatter/grass.scatter"
+prototypes = "prototypes.gltf"
+
+[[water]]
+centre = [12.487879, 85.0, -3.116689]
+size = [284159.992795, 284160.0]
+clarity = 2.276
+
+[[material]]
+name = "MI_coral_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 0.01
+detail_green_down = true
+
+[[material]]
+name = "MI_coral"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 0.01
+detail_green_down = true
+
+[[material]]
+name = "MI_wood"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 0.01
+detail_green_down = true
+
+[[material]]
+name = "MI_mussels"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 0.01
+detail_green_down = true
+
+[[material]]
+name = "MI_coral1"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 0.01
+detail_green_down = true
+
+[[material]]
+name = "MI_trim"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 0.01
+detail_green_down = true
+
+[[material]]
+name = "MI_sails"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_coral2"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 0.01
+detail_green_down = true
+
+[[camera]]
+name = "CineCameraActor0_CameraComponent"
+position = [46.4597, 18.3936, -42.548]
+forward = [-0.67634, -0.16942, 0.71684]
+
+[[camera]]
+name = "CineCameraActor1_CameraComponent"
+position = [39.1937, 10.4259, -36.7987]
+forward = [-0.66456, -0.10146, 0.74031]
+
+[[camera]]
+name = "CineCameraActor2_CameraComponent"
+position = [42.8456, 11.1502, -37.3446]
+forward = [-0.69781, -0.01092, 0.7162]

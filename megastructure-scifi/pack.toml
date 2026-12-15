@@ -1,0 +1,276 @@
+format = 1
+
+id = "megastructure-scifi"
+
+name = "Megastructure Sci-Fi"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_Showcase_level) through Blender."
+
+card = "card.jpg"
+
+[page]
+tagline = "A sci-fi megastructure adrift in the sky, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 -0.25 (window -0.50 to 0.00), compensation +0.00, lights x33333.
+fov_degrees = 60.0
+far = 4000.0
+exposure_ev100 = 14.77
+sky_light = 7.0
+[sun]
+azimuth_deg = 28.636
+elevation_deg = 16.974
+color = [0.8196, 1.0, 0.9686]
+
+[sun.night]
+# Unreal's exposure (EV100 -0.25, compensation +0.00) with the lamps scaled x33333.
+exposure_ev100 = 14.8
+
+# The level's grade (ue_post_process.py).
+[effects]
+
+[effects.grade]
+contrast = 1.2
+
+# The level's height fog (ue_post_process.py): Unreal density 0.05, falloff 0.6, at 23.10 m, lights x33333.
+[effects.haze]
+density = 0.002402
+height = 23.1
+falloff = 0.04159
+color = [0.0837, 0.1741, 0.1944]
+brightness = 33333.333
+
+[[file]]
+path = "scene.gltf"
+
+[[material]]
+name = "MI_metal_01"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_metal_01_O"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.2
+detail_green_down = true
+
+[[light]]
+name = "RectLight_LightComponent0"
+kind = "area"
+position = [38.5979, 5.9356, 51.8376]
+color = [0.4233, 1.0, 0.9216]
+lumens = 26179938.78
+shadows = true
+range = 61.355
+look_at = [38.2149, 5.2928, 52.501]
+size = [15.6614, 16.2225]
+
+[[light]]
+name = "SpotLight_LightComponent0"
+kind = "spot"
+position = [27.2592, -6.9304, 61.5765]
+color = [1.0, 0.0307, 0.0]
+lumens = 209439510.239
+shadows = true
+range = 17.772
+look_at = [27.2592, -7.4304, 60.7105]
+cone_deg = 56.64
+
+[[light]]
+name = "RectLight2_LightComponent0"
+kind = "area"
+position = [9.2979, 6.6356, 54.8376]
+color = [0.4233, 1.0, 0.9216]
+lumens = 15707963.268
+shadows = false
+range = 61.355
+look_at = [9.7903, 5.9928, 55.4244]
+size = [15.6614, 16.2225]
+
+[[light]]
+name = "RectLight3_LightComponent0"
+kind = "area"
+position = [-99.4, 5.4, 176.9]
+color = [1.0, 0.2086, 0.0]
+lumens = 26179938.78
+shadows = false
+range = 22.661
+look_at = [-99.4, 4.4, 176.9]
+size = [1.5796, 63.9427]
+
+[[light]]
+name = "RectLight4_LightComponent0"
+kind = "area"
+position = [32.7213, -13.3, 71.0]
+color = [1.0, 0.3515, 0.0]
+lumens = 3358124.428
+shadows = true
+range = 5.332
+look_at = [32.7213, -12.3, 71.0]
+size = [2.8974, 0.64]
+
+[[light]]
+name = "RectLight5_LightComponent0"
+kind = "area"
+position = [21.5, -13.3, 71.0]
+color = [1.0, 0.3515, 0.0]
+lumens = 3358124.428
+shadows = true
+range = 5.802
+look_at = [21.5, -12.3, 71.0]
+size = [2.8974, 0.64]
+
+[[light]]
+name = "RectLight6_LightComponent0"
+kind = "area"
+position = [32.259, -13.3, 76.2]
+color = [1.0, 0.3515, 0.0]
+lumens = 2934147.718
+shadows = false
+range = 9.005
+look_at = [32.259, -12.3, 76.2]
+size = [2.8974, 0.64]
+
+[[light]]
+name = "RectLight7_LightComponent0"
+kind = "area"
+position = [19.0, -13.2997, 99.6]
+color = [1.0, 0.3515, 0.0]
+lumens = 2934147.718
+shadows = false
+range = 7.494
+look_at = [19.0, -12.2997, 99.6]
+size = [2.8974, 0.64]
+
+[[light]]
+name = "RectLight8_LightComponent0"
+kind = "area"
+position = [25.4737, -13.2546, 99.965]
+color = [1.0, 0.3515, 0.0]
+lumens = 2934147.718
+shadows = false
+range = 7.494
+look_at = [25.4737, -12.2546, 99.965]
+size = [4.0466, 0.64]
+
+[[light]]
+name = "RectLight9_LightComponent0"
+kind = "area"
+position = [-43.5, 2.6, 177.9]
+color = [1.0, 0.0999, 0.0]
+lumens = 36651914.292
+shadows = false
+range = 17.939
+look_at = [-43.5, 1.6, 177.9]
+size = [14.3434, 1.8633]
+
+[[light]]
+name = "SpotLight2_LightComponent0"
+kind = "spot"
+position = [20.5921, -7.5609, 168.957]
+color = [1.0, 0.0307, 0.0]
+lumens = 209439510.239
+shadows = true
+range = 17.772
+look_at = [20.5921, -8.0609, 168.0909]
+cone_deg = 56.64
+
+[[light]]
+name = "RectLight10_LightComponent0"
+kind = "area"
+position = [-33.0972, -2.8071, 159.079]
+color = [1.0, 0.2051, 0.0]
+lumens = 52359877.56
+shadows = false
+range = 19.217
+look_at = [-33.0972, -1.8071, 159.079]
+size = [20.408, 1.2]
+
+[[light]]
+name = "RectLight11_LightComponent0"
+kind = "area"
+position = [-33.22, -2.0029, 195.4632]
+color = [1.0, 0.2051, 0.0]
+lumens = 52359877.56
+shadows = false
+range = 19.217
+look_at = [-33.22, -1.0029, 195.4632]
+size = [20.408, 1.2]
+
+[[light]]
+name = "RectLight12_LightComponent0"
+kind = "area"
+position = [-97.66, -3.6765, 182.1314]
+color = [0.5149, 0.8308, 1.0]
+lumens = 7954213.696
+shadows = false
+range = 9.309
+look_at = [-97.66, -2.6765, 182.1314]
+size = [0.8108, 16.9511]
+
+[[light]]
+name = "RectLight13_LightComponent0"
+kind = "area"
+position = [-97.66, -3.7217, 171.7232]
+color = [0.5149, 0.8308, 1.0]
+lumens = 7954213.696
+shadows = false
+range = 9.309
+look_at = [-97.66, -2.7217, 171.7232]
+size = [0.8108, 16.9511]
+
+[[light]]
+name = "RectLight15_LightComponent0"
+kind = "area"
+position = [-73.3761, -0.4771, 177.6241]
+color = [1.0, 0.0999, 0.0]
+lumens = 36651914.292
+shadows = false
+range = 10.607
+look_at = [-73.3761, -1.4183, 177.2861]
+size = [4.9176, 1.1141]
+
+[[light]]
+name = "RectLight16_LightComponent0"
+kind = "area"
+position = [-142.5764, 3.7896, 176.9]
+color = [1.0, 0.2086, 0.0]
+lumens = 26179938.78
+shadows = false
+range = 22.661
+look_at = [-142.5764, 2.7896, 176.9]
+size = [1.5057, 21.8162]
+
+[[light]]
+name = "RectLight14_LightComponent0"
+kind = "area"
+position = [-237.3207, -2.5622, 176.3289]
+color = [1.0, 0.0, 0.0]
+lumens = 2094395.102
+shadows = false
+range = 5.292
+look_at = [-236.3207, -2.5622, 176.3289]
+size = [0.2409, 1.1978]
+
+[[camera]]
+name = "Lit from below"
+position = [0.0, 10.0, 140.0]
+look_at = [-80.0, 0.0, 180.0]
+
+[[camera]]
+name = "The red gate"
+position = [60.0, 15.0, 20.0]
+look_at = [20.0, -5.0, 80.0]
+
+[[camera]]
+name = "Under the beams"
+position = [-20.0, 5.0, 40.0]
+look_at = [30.0, 0.0, 90.0]

@@ -1,0 +1,1770 @@
+format = 1
+
+id = "bunker"
+
+name = "Bunker"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_showcase_level) through Blender."
+card = "card.jpg"
+
+[page]
+tagline = "A bunker lit by its own lamps, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 0.00 (window 0.00 to 0.00), compensation +1.00, lights x66667.
+fov_degrees = 53.13
+far = 4000.0
+# Unreal's fixed exposure (EV100 0, +1 bias) with the lamps scaled by 66,667 (2^16) to the
+# engine's sun: 0 + 16 - 1.
+exposure_ev100 = 15.02
+# A bunker: no windows, no sky, no sun, no day and night.
+interior = true
+
+# The hall captured from its middle, as Unreal's captured-scene sky light does: the light
+# its walls and floor throw back, and what the wet floor reflects.
+exposure_range = [0.0, 0.0]
+[probe]
+position = [-2.4, 2.2, -3.8]
+# Matched to Solari's bounce light from Unreal's camera (mean 24 against 31 at 1.0).
+strength = 0.8
+
+[sun]
+azimuth_deg = -32.419
+elevation_deg = 31.0
+color = [1.0, 1.0, 1.0]
+
+# The level's grade (ue_post_process.py).
+[effects]
+
+[effects.grade]
+contrast = 1.15
+
+[[file]]
+path = "scene.gltf"
+
+[terrain]
+size = [504.0, 504.0]
+heightmap = "terrain2/height.png"
+height_range = [0.547907, 41.563532]
+centre = [0.0, 0.0]
+chunk = 32.0
+blend = 0.25
+
+[[terrain.layer]]
+name = "ground_1"
+textures = "terrain2/ground_1"
+extension = "png"
+weights = "terrain2/w_ground_1.png"
+metres = 10.0
+
+[[terrain.layer]]
+name = "ground_2"
+textures = "terrain2/ground_2"
+extension = "png"
+weights = "terrain2/w_ground_2.png"
+metres = 5.0
+
+[[terrain.layer]]
+name = "ground_3"
+textures = "terrain2/ground_3"
+extension = "png"
+weights = "terrain2/w_ground_3.png"
+metres = 5.0
+
+[[terrain.layer]]
+name = "ground_4"
+textures = "terrain2/ground_4"
+extension = "png"
+weights = "terrain2/w_ground_4.png"
+metres = 4.0
+
+[[terrain.layer]]
+name = "ground_5"
+textures = "terrain2/ground_5"
+extension = "png"
+weights = "terrain2/w_ground_5.png"
+metres = 5.0
+
+[[scatter]]
+table = "scatter/foliage.scatter"
+prototypes = "prototypes.gltf"
+
+[[scatter]]
+table = "scatter/grass.scatter"
+prototypes = "prototypes.gltf"
+
+[[material]]
+name = "MI_wall"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_floor"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_ceiling"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_stairs"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_floor_detail"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_crates"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_tree_bark_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5814
+detail_green_down = true
+
+[[material]]
+name = "MI_rock_02"
+detail_normal = "textures/detail/T_rock_detail_N.png"
+detail_metres = 0.9
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_rock_01"
+detail_normal = "textures/detail/T_rock_detail_N.png"
+detail_metres = 0.9
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_entrance"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_machine"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_lamp_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_lamp"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_lamp_03"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_door"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[decal]]
+name = "MI_decal_puddle"
+image = "decals/MI_decal_puddle.png"
+position = [0.8421, 1.1, -0.7346]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -98.35
+
+[[decal]]
+name = "MI_decal_puddle2"
+image = "decals/MI_decal_puddle.png"
+position = [1.8959, 1.1, -8.333]
+normal = [0.0, 1.0, -0.0]
+size = [5.4107, 15.5759]
+turn_deg = -91.82
+
+[[decal]]
+name = "MI_decal_puddle3"
+image = "decals/MI_decal_puddle.png"
+position = [5.8395, 1.1, -5.3166]
+normal = [0.0, 1.0, -0.0]
+size = [2.56, 2.56]
+turn_deg = -98.35
+
+[[decal]]
+name = "MI_decal_rectangle"
+image = "decals/MI_decal_rectangle.png"
+position = [5.076, 1.1, -6.8142]
+normal = [0.0, 1.0, -0.0]
+size = [23.0788, 0.512]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle2"
+image = "decals/MI_decal_rectangle.png"
+position = [5.076, 1.1, -1.2949]
+normal = [0.0, 1.0, -0.0]
+size = [23.0788, 0.512]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_puddle4"
+image = "decals/MI_decal_puddle.png"
+position = [3.4242, 1.1, -6.0234]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle5"
+image = "decals/MI_decal_puddle.png"
+position = [1.9464, 1.1, -4.3858]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle6"
+image = "decals/MI_decal_puddle.png"
+position = [15.5443, 1.1, -6.6039]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle7"
+image = "decals/MI_decal_puddle.png"
+position = [18.8875, 1.1, -7.8098]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle8"
+image = "decals/MI_decal_puddle.png"
+position = [13.6712, 1.1, -7.1112]
+normal = [-0.0, -1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 112.31
+
+[[decal]]
+name = "MI_decal_puddle9"
+image = "decals/MI_decal_puddle.png"
+position = [14.3783, 1.1, -0.9705]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -112.31
+
+[[decal]]
+name = "MI_decal_puddle10"
+image = "decals/MI_decal_puddle.png"
+position = [16.0402, 1.1, -0.3392]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -112.31
+
+[[decal]]
+name = "MI_decal_puddle11"
+image = "decals/MI_decal_puddle.png"
+position = [8.3763, 1.1, -0.3392]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -112.31
+
+[[decal]]
+name = "MI_decal_puddle12"
+image = "decals/MI_decal_puddle.png"
+position = [-63.1579, 1.1, 3.1654]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -98.35
+
+[[decal]]
+name = "MI_decal_puddle13"
+image = "decals/MI_decal_puddle.png"
+position = [-62.1041, 1.1, -4.433]
+normal = [0.0, 1.0, -0.0]
+size = [5.4107, 15.5759]
+turn_deg = -91.82
+
+[[decal]]
+name = "MI_decal_puddle14"
+image = "decals/MI_decal_puddle.png"
+position = [-58.1605, 1.1, -1.4166]
+normal = [0.0, 1.0, -0.0]
+size = [2.56, 2.56]
+turn_deg = -98.35
+
+[[decal]]
+name = "MI_decal_rectangle3"
+image = "decals/MI_decal_rectangle.png"
+position = [-58.924, 1.1, -2.9142]
+normal = [0.0, 1.0, -0.0]
+size = [23.0788, 0.512]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle4"
+image = "decals/MI_decal_rectangle.png"
+position = [-58.924, 1.1, 2.6051]
+normal = [0.0, 1.0, -0.0]
+size = [23.0788, 0.512]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_puddle15"
+image = "decals/MI_decal_puddle.png"
+position = [-60.5758, 1.1, -2.1234]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle16"
+image = "decals/MI_decal_puddle.png"
+position = [-62.0536, 1.1, -0.4858]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle17"
+image = "decals/MI_decal_puddle.png"
+position = [-48.4557, 1.1, -2.7039]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle18"
+image = "decals/MI_decal_puddle.png"
+position = [-45.1125, 1.1, -3.9098]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle19"
+image = "decals/MI_decal_puddle.png"
+position = [-50.3288, 1.096, -3.2112]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -112.31
+
+[[decal]]
+name = "MI_decal_puddle20"
+image = "decals/MI_decal_puddle.png"
+position = [-49.6217, 1.096, 2.9295]
+normal = [-0.0217, 0.9997, -0.0089]
+size = [4.096, 4.096]
+turn_deg = -112.31
+
+[[decal]]
+name = "MI_decal_puddle21"
+image = "decals/MI_decal_puddle.png"
+position = [-47.9598, 1.1, 3.5608]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -112.31
+
+[[decal]]
+name = "MI_decal_puddle22"
+image = "decals/MI_decal_puddle.png"
+position = [-55.6237, 1.1, 3.5608]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -112.31
+
+[[decal]]
+name = "MI_decal_puddle23"
+image = "decals/MI_decal_puddle.png"
+position = [-19.9183, 1.1, -6.1457]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle24"
+image = "decals/MI_decal_puddle.png"
+position = [-24.7259, 1.1, -6.0439]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle25"
+image = "decals/MI_decal_puddle.png"
+position = [-26.0626, 1.1, -5.1764]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle26"
+image = "decals/MI_decal_puddle.png"
+position = [-27.9119, 1.096, -6.4267]
+normal = [0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = -88.35
+
+[[decal]]
+name = "MI_decal_puddle27"
+image = "decals/MI_decal_puddle.png"
+position = [17.3128, 1.1, -2.0973]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle28"
+image = "decals/MI_decal_puddle.png"
+position = [-33.688, 1.1, -5.0845]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle29"
+image = "decals/MI_decal_puddle.png"
+position = [-22.4143, 1.1, 0.3684]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle30"
+image = "decals/MI_decal_puddle.png"
+position = [-19.5535, 1.096, 6.1193]
+normal = [-0.0234, 0.9997, 0.0007]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle31"
+image = "decals/MI_decal_puddle.png"
+position = [-33.8894, 1.1, 12.3848]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle32"
+image = "decals/MI_decal_puddle.png"
+position = [-38.7444, 1.1001, 4.6136]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle33"
+image = "decals/MI_decal_puddle.png"
+position = [-38.3961, 1.1001, 10.5279]
+normal = [0.0, 1.0, -0.0]
+size = [10.24, 10.24]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle34"
+image = "decals/MI_decal_puddle.png"
+position = [-40.7036, 1.1001, 18.227]
+normal = [0.0, 1.0, -0.0]
+size = [10.24, 10.24]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle35"
+image = "decals/MI_decal_puddle.png"
+position = [-30.8743, 1.1, 5.3386]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle36"
+image = "decals/MI_decal_puddle.png"
+position = [-38.9056, 1.096, 1.8094]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle37"
+image = "decals/MI_decal_puddle.png"
+position = [-54.1381, 1.1, -3.3463]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle38"
+image = "decals/MI_decal_puddle.png"
+position = [-51.9774, 1.1, -2.828]
+normal = [0.0, 1.0, -0.0]
+size = [7.68, 7.68]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle39"
+image = "decals/MI_decal_puddle.png"
+position = [-67.8966, 1.1, 2.5955]
+normal = [0.0, 1.0, -0.0]
+size = [7.68, 7.68]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_puddle40"
+image = "decals/MI_decal_puddle.png"
+position = [-110.5189, 1.1, 5.7124]
+normal = [-0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle41"
+image = "decals/MI_decal_puddle.png"
+position = [-105.7113, 1.1, 5.6105]
+normal = [-0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle42"
+image = "decals/MI_decal_puddle.png"
+position = [-104.3746, 1.1, 4.7431]
+normal = [-0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle43"
+image = "decals/MI_decal_puddle.png"
+position = [-102.5253, 1.096, 5.9933]
+normal = [-0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = 91.65
+
+[[decal]]
+name = "MI_decal_puddle44"
+image = "decals/MI_decal_puddle.png"
+position = [-96.7492, 1.1, 4.6511]
+normal = [-0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle45"
+image = "decals/MI_decal_puddle.png"
+position = [-108.0229, 1.1, -0.8017]
+normal = [-0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle46"
+image = "decals/MI_decal_puddle.png"
+position = [-110.8837, 1.1, -6.5526]
+normal = [-0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle47"
+image = "decals/MI_decal_puddle.png"
+position = [-96.5478, 1.1, -12.8181]
+normal = [-0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle48"
+image = "decals/MI_decal_puddle.png"
+position = [-91.6928, 1.1001, -5.0469]
+normal = [-0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle49"
+image = "decals/MI_decal_puddle.png"
+position = [-92.0411, 1.1001, -10.9612]
+normal = [-0.0, 1.0, 0.0]
+size = [10.24, 10.24]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle50"
+image = "decals/MI_decal_puddle.png"
+position = [-89.7336, 1.1001, -18.6604]
+normal = [-0.0, 1.0, 0.0]
+size = [10.24, 10.24]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle51"
+image = "decals/MI_decal_puddle.png"
+position = [-99.5629, 1.1, -5.772]
+normal = [-0.0, 1.0, 0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_puddle52"
+image = "decals/MI_decal_puddle.png"
+position = [-91.5316, 1.096, -2.2428]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = 1.65
+
+[[decal]]
+name = "MI_decal_rectangle5"
+image = "decals/MI_decal_rectangle.png"
+position = [-13.5278, 1.1, -15.5]
+normal = [0.0, 1.0, -0.0]
+size = [14.394, 0.256]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle6"
+image = "decals/MI_decal_rectangle.png"
+position = [-13.5278, 1.1, -15.8415]
+normal = [0.0, 1.0, -0.0]
+size = [14.394, 0.1408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle7"
+image = "decals/MI_decal_rectangle.png"
+position = [-8.8634, 1.1, -12.3192]
+normal = [0.0, 1.0, -0.0]
+size = [5.8878, 0.1408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle8"
+image = "decals/MI_decal_rectangle.png"
+position = [-17.5073, 1.1, -12.3192]
+normal = [0.0, 1.0, -0.0]
+size = [5.8878, 0.1408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle9"
+image = "decals/MI_decal_rectangle.png"
+position = [-34.6793, 1.1, -15.5]
+normal = [0.0, 1.0, -0.0]
+size = [27.374, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle10"
+image = "decals/MI_decal_rectangle.png"
+position = [-22.8732, 1.1001, -15.2351]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle11"
+image = "decals/MI_decal_rectangle.png"
+position = [-27.8651, 1.1001, -15.2351]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle12"
+image = "decals/MI_decal_rectangle.png"
+position = [-32.8521, 1.1, -15.2351]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle13"
+image = "decals/MI_decal_rectangle.png"
+position = [-37.8521, 1.1, -15.2351]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle14"
+image = "decals/MI_decal_rectangle.png"
+position = [-42.8521, 1.1, -15.2351]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle15"
+image = "decals/MI_decal_rectangle.png"
+position = [-34.6793, 1.1, -12.7969]
+normal = [0.0, 1.0, -0.0]
+size = [27.374, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle16"
+image = "decals/MI_decal_rectangle.png"
+position = [-22.8732, 1.1001, -13.1105]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle17"
+image = "decals/MI_decal_rectangle.png"
+position = [-27.8651, 1.1001, -13.1105]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle18"
+image = "decals/MI_decal_rectangle.png"
+position = [-32.8521, 1.1, -13.1105]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle19"
+image = "decals/MI_decal_rectangle.png"
+position = [-37.8521, 1.1, -13.1105]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle20"
+image = "decals/MI_decal_rectangle.png"
+position = [-42.8521, 1.1, -13.1105]
+normal = [0.0, 1.0, -0.0]
+size = [2.845, 0.0857]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle21"
+image = "decals/MI_decal_rectangle.png"
+position = [-19.7546, 1.1, -3.892]
+normal = [0.0, 1.0, -0.0]
+size = [5.3713, 0.3828]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_puddle53"
+image = "decals/MI_decal_puddle.png"
+position = [-19.0042, 1.1, -1.3478]
+normal = [0.0, 1.0, -0.0]
+size = [4.096, 4.096]
+turn_deg = -178.35
+
+[[decal]]
+name = "MI_decal_rectangle22"
+image = "decals/MI_decal_rectangle.png"
+position = [-24.8941, 1.1, 7.1392]
+normal = [0.0, 1.0, -0.0]
+size = [9.3174, 0.2428]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle23"
+image = "decals/MI_decal_rectangle.png"
+position = [-20.4934, 1.1, 2.5596]
+normal = [0.0, 1.0, -0.0]
+size = [9.3174, 0.2428]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_rectangle24"
+image = "decals/MI_decal_rectangle.png"
+position = [-22.2978, 1.1, -4.6176]
+normal = [0.0, 1.0, -0.0]
+size = [4.7359, 0.1075]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle25"
+image = "decals/MI_decal_rectangle.png"
+position = [-27.2978, 1.1, -4.6176]
+normal = [0.0, 1.0, -0.0]
+size = [4.7359, 0.1075]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle26"
+image = "decals/MI_decal_rectangle.png"
+position = [-32.2978, 1.1, -4.6176]
+normal = [0.0, 1.0, -0.0]
+size = [4.7359, 0.1075]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle27"
+image = "decals/MI_decal_rectangle.png"
+position = [-37.2978, 1.1001, -4.6176]
+normal = [0.0, 1.0, -0.0]
+size = [4.7359, 0.1075]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle28"
+image = "decals/MI_decal_rectangle.png"
+position = [-14.7652, 3.3, 20.6298]
+normal = [0.0, 1.0, -0.0]
+size = [0.2442, 7.8557]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle29"
+image = "decals/MI_decal_rectangle.png"
+position = [-12.1165, 3.3, 16.8296]
+normal = [0.0, 1.0, -0.0]
+size = [0.2442, 5.0821]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_rectangle30"
+image = "decals/MI_decal_rectangle.png"
+position = [-21.6875, 3.3, 14.4448]
+normal = [0.0, 1.0, -0.0]
+size = [0.1906, 10.285]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_rectangle31"
+image = "decals/MI_decal_rectangle.png"
+position = [-21.6875, 3.3, 19.8865]
+normal = [0.0, 1.0, -0.0]
+size = [0.1906, 10.285]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_depot_01"
+image = "decals/MI_depot_01.png"
+position = [-108.6009, 5.2584, -25.1971]
+normal = [0.0, 0.0, 1.0]
+size = [7.168, 6.5408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_grunge_01"
+image = "decals/MI_decal_grunge.png"
+position = [-105.0449, 6.2409, -25.1931]
+normal = [0.0, 0.0, 1.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_grunge_2"
+image = "decals/MI_decal_grunge.png"
+position = [-110.7204, 6.4979, -25.1971]
+normal = [0.0, 0.0, 1.0]
+size = [8.1991, 5.5712]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_grunge_3"
+image = "decals/MI_decal_grunge.png"
+position = [-110.7204, 3.0137, -25.1971]
+normal = [0.0, 0.0, 1.0]
+size = [8.1991, 5.5712]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_grunge_4"
+image = "decals/MI_decal_grunge.png"
+position = [-105.275, 3.0137, -25.1971]
+normal = [0.0, 0.0, 1.0]
+size = [8.1991, 5.5712]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle32"
+image = "decals/MI_decal_rectangle.png"
+position = [-108.4054, 4.4729, -25.1971]
+normal = [0.0, 0.0, 1.0]
+size = [10.3424, 0.512]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_rectangle33"
+image = "decals/MI_decal_rectangle.png"
+position = [-108.4054, 6.5552, -25.1971]
+normal = [0.0, 0.0, 1.0]
+size = [10.3424, 0.512]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_depot_2"
+image = "decals/MI_depot_01.png"
+position = [-78.4078, 2.4313, -1.2]
+normal = [0.0, 0.0, 1.0]
+size = [4.096, 4.096]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_depot_3"
+image = "decals/MI_direction.png"
+position = [-78.4078, 3.3347, -1.2]
+normal = [0.0, 0.0, 1.0]
+size = [4.096, 4.096]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_depot_4"
+image = "decals/MI_decal_rectangle.png"
+position = [-78.4078, 2.5664, -1.2]
+normal = [0.0, 0.0, 1.0]
+size = [4.096, 0.8832]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_depot_5"
+image = "decals/MI_decal_rectangle.png"
+position = [-78.4078, 3.5336, -1.2]
+normal = [0.0, 0.0, 1.0]
+size = [4.096, 0.8832]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_grunge"
+image = "decals/MI_decal_grunge.png"
+position = [-77.2994, 4.4726, -1.2]
+normal = [0.0, 0.0, 1.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_grunge2"
+image = "decals/MI_decal_grunge.png"
+position = [-80.5556, 5.1214, -1.2]
+normal = [0.0, 0.0, -1.0]
+size = [9.2976, 5.12]
+turn_deg = 0.0
+
+[[light]]
+night = true
+name = "RectLight_LightComponent0"
+kind = "area"
+position = [-2.4, 4.6, -4.1]
+color = [0.5149, 0.8228, 1.0]
+lumens = 3769911.184
+shadows = false
+range = 10.0
+look_at = [-2.4, 3.6, -4.1]
+size = [2.1229, 10.4704]
+
+[[light]]
+night = true
+name = "RectLight3_LightComponent0"
+kind = "area"
+position = [7.0486, 1.1587, 0.29]
+color = [1.0, 0.2542, 0.0]
+lumens = 1047197.551
+shadows = true
+range = 5.094
+look_at = [7.0486, 2.1587, 0.29]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight4_LightComponent0"
+kind = "area"
+position = [13.9467, 4.3513, -4.1]
+color = [0.521, 0.8148, 1.0]
+lumens = 3769911.184
+shadows = false
+range = 10.0
+look_at = [13.9467, 3.3513, -4.1]
+size = [2.1229, 10.4704]
+
+[[light]]
+night = true
+name = "RectLight6_LightComponent0"
+kind = "area"
+position = [16.9696, 1.2657, 0.29]
+color = [1.0, 0.2542, 0.0]
+lumens = 1675516.082
+shadows = false
+range = 5.094
+look_at = [16.9696, 2.2657, 0.29]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight5_LightComponent0"
+kind = "area"
+position = [7.0486, 1.1542, -8.1693]
+color = [1.0, 0.2542, 0.0]
+lumens = 1047197.551
+shadows = false
+range = 5.094
+look_at = [7.0486, 2.1542, -8.1693]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight7_LightComponent0"
+kind = "area"
+position = [16.9696, 1.2013, -8.1693]
+color = [1.0, 0.2542, 0.0]
+lumens = 1675516.082
+shadows = true
+range = 5.094
+look_at = [16.9696, 2.2013, -8.1693]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight8_LightComponent0"
+kind = "area"
+position = [-2.9178, 1.1742, 0.29]
+color = [1.0, 0.2542, 0.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-2.9178, 2.1742, 0.29]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight9_LightComponent0"
+kind = "area"
+position = [-2.9178, 1.218, -8.1693]
+color = [1.0, 0.2542, 0.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-2.9178, 2.218, -8.1693]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight10_LightComponent0"
+kind = "area"
+position = [-13.1836, 4.7303, 1.4708]
+color = [1.0, 0.1046, 0.0]
+lumens = 2030651.01
+shadows = true
+range = 5.994
+look_at = [-13.1836, 3.7303, 1.4708]
+size = [0.228, 1.4894]
+
+[[light]]
+night = true
+name = "RectLight11_LightComponent0"
+kind = "area"
+position = [-56.9514, 1.1338, 4.19]
+color = [1.0, 0.0075, 0.0]
+lumens = 4188790.205
+shadows = false
+range = 12.0
+look_at = [-56.9514, 2.1338, 4.19]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight13_LightComponent0"
+kind = "area"
+position = [-47.0304, 1.2338, 4.19]
+color = [1.0, 0.3231, 0.0]
+lumens = 4188790.205
+shadows = true
+range = 12.595
+look_at = [-47.0304, 2.2338, 4.19]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight14_LightComponent0"
+kind = "area"
+position = [-56.9514, 1.1816, -3.6273]
+color = [1.0, 0.0075, 0.0]
+lumens = 4188790.205
+shadows = false
+range = 12.0
+look_at = [-56.9514, 2.1816, -3.6273]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight16_LightComponent0"
+kind = "area"
+position = [-66.9178, 1.1338, 4.19]
+color = [1.0, 0.0075, 0.0]
+lumens = 4188790.205
+shadows = false
+range = 12.0
+look_at = [-66.9178, 2.1338, 4.19]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight17_LightComponent0"
+kind = "area"
+position = [-66.9178, 1.1338, -4.2693]
+color = [1.0, 0.0075, 0.0]
+lumens = 4188790.205
+shadows = false
+range = 12.0
+look_at = [-66.9178, 2.1338, -4.2693]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight12_LightComponent0"
+kind = "area"
+position = [-22.5, 4.6, -3.4]
+color = [0.5149, 0.8228, 1.0]
+lumens = 5235987.756
+shadows = true
+range = 10.0
+look_at = [-22.5, 3.6, -3.4]
+size = [2.1229, 10.4704]
+
+[[light]]
+night = true
+name = "RectLight18_LightComponent0"
+kind = "area"
+position = [-33.3, 4.6, -3.4]
+color = [0.5149, 0.8228, 1.0]
+lumens = 5235987.756
+shadows = true
+range = 10.0
+look_at = [-33.3, 3.6, -3.4]
+size = [2.0664, 7.9291]
+
+[[light]]
+night = true
+name = "RectLight19_LightComponent0"
+kind = "area"
+position = [-23.1174, 1.1338, -5.1229]
+color = [1.0, 0.5972, 0.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-23.1174, 2.1338, -5.1229]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight20_LightComponent0"
+kind = "area"
+position = [-28.6376, 1.1338, -5.1229]
+color = [1.0, 0.5972, 0.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-28.6376, 2.1338, -5.1229]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight21_LightComponent0"
+kind = "area"
+position = [-33.6914, 1.1338, -5.1229]
+color = [1.0, 0.5972, 0.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-33.6914, 2.1338, -5.1229]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight24_LightComponent0"
+kind = "area"
+position = [26.9395, 1.3068, -1.67]
+color = [1.0, 0.5333, 0.0]
+lumens = 1675516.082
+shadows = false
+range = 5.094
+look_at = [26.9395, 2.3068, -1.67]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight25_LightComponent0"
+kind = "area"
+position = [27.009, 1.1996, -6.2576]
+color = [1.0, 0.5333, 0.0]
+lumens = 1675516.082
+shadows = false
+range = 5.094
+look_at = [27.009, 2.1996, -6.2576]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight26_LightComponent0"
+kind = "area"
+position = [30.5467, 1.1863, -6.464]
+color = [1.0, 0.2195, 0.0]
+lumens = 1508402.457
+shadows = true
+range = 4.798
+look_at = [30.5467, 2.1863, -6.464]
+size = [0.45, 1.2577]
+
+[[light]]
+night = true
+name = "RectLight27_LightComponent0"
+kind = "area"
+position = [-26.524, 6.2949, 15.1561]
+color = [0.5711, 0.7084, 1.0]
+lumens = 5737034.218
+shadows = false
+range = 5.492
+look_at = [-26.524, 5.2949, 15.1561]
+size = [2.1229, 7.1843]
+
+[[light]]
+night = true
+name = "RectLight29_LightComponent0"
+kind = "area"
+position = [-17.2169, 6.7351, 16.4455]
+color = [0.3813, 0.6867, 1.0]
+lumens = 5737034.218
+shadows = false
+range = 12.0
+look_at = [-17.2169, 5.7351, 16.4455]
+size = [2.1229, 7.1843]
+
+[[light]]
+night = true
+name = "RectLight30_LightComponent0"
+kind = "area"
+position = [-25.9645, 6.1063, 4.8773]
+color = [0.9131, 0.9823, 1.0]
+lumens = 3859723.363
+shadows = false
+range = 12.0
+look_at = [-25.9645, 5.1063, 4.8773]
+size = [2.1229, 7.1843]
+
+[[light]]
+night = true
+name = "RectLight22_LightComponent0"
+kind = "area"
+position = [-24.0249, 3.41, 13.3889]
+color = [1.0, 0.5972, 0.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-24.0249, 4.41, 13.3889]
+size = [0.2742, 2.1277]
+
+[[light]]
+night = true
+name = "RectLight23_LightComponent0"
+kind = "area"
+position = [-19.8639, 3.391, 13.4574]
+color = [1.0, 0.5972, 0.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-19.8639, 4.391, 13.4574]
+size = [0.2649, 2.0311]
+
+[[light]]
+night = true
+name = "RectLight28_LightComponent0"
+kind = "area"
+position = [-24.3759, 3.405, 20.4188]
+color = [1.0, 0.5972, 0.0]
+lumens = 3141592.654
+shadows = true
+range = 5.094
+look_at = [-24.3759, 4.405, 20.4188]
+size = [0.2649, 1.5]
+
+[[light]]
+night = true
+name = "RectLight32_LightComponent0"
+kind = "area"
+position = [-19.6489, 3.405, 20.4188]
+color = [1.0, 0.5972, 0.0]
+lumens = 3141592.654
+shadows = true
+range = 5.094
+look_at = [-19.6489, 4.405, 20.4188]
+size = [0.2649, 1.5]
+
+[[light]]
+night = true
+name = "RectLight31_LightComponent0"
+kind = "area"
+position = [-38.4376, 1.1338, 7.4771]
+color = [1.0, 0.5972, 0.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-38.4376, 2.1338, 7.4771]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight33_LightComponent0"
+kind = "area"
+position = [-38.4376, 1.1338, 14.9771]
+color = [1.0, 0.5972, 0.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-38.4376, 2.1338, 14.9771]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight34_LightComponent0"
+kind = "area"
+position = [-38.4376, 1.1338, 20.8771]
+color = [1.0, 0.5972, 0.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-38.4376, 2.1338, 20.8771]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight35_LightComponent0"
+kind = "area"
+position = [-34.7416, 1.1787, 15.0691]
+color = [1.0, 0.5972, 0.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-34.7416, 2.1787, 15.0691]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight36_LightComponent0"
+kind = "area"
+position = [-34.8078, 1.1919, 20.8771]
+color = [1.0, 0.5972, 0.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-34.8078, 2.1919, 20.8771]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight37_LightComponent0"
+kind = "area"
+position = [-35.1787, 6.4015, 9.4076]
+color = [0.9131, 0.9823, 1.0]
+lumens = 3141592.654
+shadows = false
+range = 12.0
+look_at = [-35.1787, 5.4015, 9.4076]
+size = [2.1229, 7.1843]
+
+[[light]]
+night = true
+name = "RectLight15_LightComponent0"
+kind = "area"
+position = [-27.1, 4.6, -14.1]
+color = [0.5149, 0.8228, 1.0]
+lumens = 3141592.654
+shadows = true
+range = 10.0
+look_at = [-27.1, 3.6, -14.1]
+size = [2.1229, 10.4704]
+
+[[light]]
+night = true
+name = "RectLight38_LightComponent0"
+kind = "area"
+position = [-41.8, 4.6, -14.1]
+color = [0.5149, 0.8228, 1.0]
+lumens = 3141592.654
+shadows = true
+range = 10.0
+look_at = [-41.8, 3.6, -14.1]
+size = [2.1229, 10.4704]
+
+[[light]]
+night = true
+name = "RectLight39_LightComponent0"
+kind = "area"
+position = [-43.7304, 1.1338, -12.61]
+color = [1.0, 0.3231, 0.0]
+lumens = 2513274.123
+shadows = false
+range = 5.0
+look_at = [-43.7304, 2.1338, -12.61]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight40_LightComponent0"
+kind = "area"
+position = [-28.5304, 1.1338, -12.5317]
+color = [1.0, 0.3231, 0.0]
+lumens = 2513274.123
+shadows = false
+range = 5.0
+look_at = [-28.5304, 2.1338, -12.5317]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight41_LightComponent0"
+kind = "area"
+position = [-43.7304, 1.1338, -15.8787]
+color = [1.0, 0.3231, 0.0]
+lumens = 2513274.123
+shadows = false
+range = 5.0
+look_at = [-43.7304, 2.1338, -15.8787]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight42_LightComponent0"
+kind = "area"
+position = [-28.5304, 1.1338, -15.8787]
+color = [1.0, 0.3231, 0.0]
+lumens = 2513274.123
+shadows = false
+range = 5.0
+look_at = [-28.5304, 2.1338, -15.8787]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight43_LightComponent0"
+kind = "area"
+position = [-13.1836, 4.5784, -9.2739]
+color = [1.0, 0.1046, 0.0]
+lumens = 2030651.01
+shadows = true
+range = 5.994
+look_at = [-13.1836, 3.5784, -9.2739]
+size = [0.228, 1.4894]
+
+[[light]]
+night = true
+name = "RectLight44_LightComponent0"
+kind = "area"
+position = [-13.3021, 4.6, -14.4176]
+color = [0.5149, 0.8228, 1.0]
+lumens = 5235987.756
+shadows = true
+range = 10.0
+look_at = [-13.3021, 3.6, -14.4176]
+size = [2.1229, 10.4704]
+
+[[light]]
+night = true
+name = "RectLight45_LightComponent0"
+kind = "area"
+position = [30.5467, 1.1863, -1.8156]
+color = [1.0, 0.2195, 0.0]
+lumens = 1508402.457
+shadows = true
+range = 4.798
+look_at = [30.5467, 2.1863, -1.8156]
+size = [0.45, 1.2577]
+
+[[light]]
+night = true
+name = "RectLight46_LightComponent0"
+kind = "area"
+position = [-117.2536, 4.7303, -1.9042]
+color = [1.0, 0.1046, 0.0]
+lumens = 2030651.01
+shadows = true
+range = 5.994
+look_at = [-117.2536, 3.7303, -1.9042]
+size = [0.228, 1.4894]
+
+[[light]]
+night = true
+name = "RectLight47_LightComponent0"
+kind = "area"
+position = [-107.9372, 4.6, 2.9667]
+color = [0.5149, 0.8228, 1.0]
+lumens = 5235987.756
+shadows = true
+range = 10.0
+look_at = [-107.9372, 3.6, 2.9667]
+size = [2.1229, 10.4704]
+
+[[light]]
+night = true
+name = "RectLight48_LightComponent0"
+kind = "area"
+position = [-97.1372, 4.6, 2.9667]
+color = [0.5149, 0.8228, 1.0]
+lumens = 5235987.756
+shadows = true
+range = 10.0
+look_at = [-97.1372, 3.6, 2.9667]
+size = [2.1229, 10.4704]
+
+[[light]]
+night = true
+name = "RectLight49_LightComponent0"
+kind = "area"
+position = [-107.3198, 1.1338, 4.6895]
+color = [0.8632, 0.956, 1.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-107.3198, 2.1338, 4.6895]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight50_LightComponent0"
+kind = "area"
+position = [-101.7996, 1.1338, 4.6895]
+color = [0.8632, 0.956, 1.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-101.7996, 2.1338, 4.6895]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight51_LightComponent0"
+kind = "area"
+position = [-96.7458, 1.1338, 4.6895]
+color = [0.8632, 0.956, 1.0]
+lumens = 1466076.572
+shadows = false
+range = 5.094
+look_at = [-96.7458, 2.1338, 4.6895]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight52_LightComponent0"
+kind = "area"
+position = [-103.9132, 6.2949, -15.5895]
+color = [0.5711, 0.7084, 1.0]
+lumens = 5737034.218
+shadows = false
+range = 5.492
+look_at = [-103.9132, 5.2949, -15.5895]
+size = [2.1229, 7.1843]
+
+[[light]]
+night = true
+name = "RectLight53_LightComponent0"
+kind = "area"
+position = [-113.2203, 6.7351, -16.8789]
+color = [0.3813, 0.6867, 1.0]
+lumens = 5737034.218
+shadows = false
+range = 12.0
+look_at = [-113.2203, 5.7351, -16.8789]
+size = [2.1229, 7.1843]
+
+[[light]]
+night = true
+name = "RectLight54_LightComponent0"
+kind = "area"
+position = [-109.3727, 4.6231, -2.7106]
+color = [0.6724, 0.7605, 1.0]
+lumens = 5235987.756
+shadows = true
+range = 5.693
+look_at = [-109.3727, 3.6231, -2.7106]
+size = [0.8468, 5.2442]
+
+[[light]]
+night = true
+name = "RectLight57_LightComponent0"
+kind = "area"
+position = [-106.0613, 3.405, -24.217]
+color = [0.4564, 0.6724, 1.0]
+lumens = 3141592.654
+shadows = true
+range = 5.094
+look_at = [-106.0613, 4.405, -24.217]
+size = [0.2649, 1.5]
+
+[[light]]
+night = true
+name = "RectLight58_LightComponent0"
+kind = "area"
+position = [-110.7883, 3.405, -24.217]
+color = [0.4564, 0.6724, 1.0]
+lumens = 3141592.654
+shadows = true
+range = 5.094
+look_at = [-110.7883, 4.405, -24.217]
+size = [0.2649, 1.5]
+
+[[light]]
+night = true
+name = "RectLight59_LightComponent0"
+kind = "area"
+position = [-91.9996, 1.1338, -7.9105]
+color = [1.0, 0.5972, 0.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-91.9996, 2.1338, -7.9105]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight60_LightComponent0"
+kind = "area"
+position = [-91.9996, 1.1338, -15.4105]
+color = [0.3968, 0.7011, 1.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-91.9996, 2.1338, -15.4105]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight61_LightComponent0"
+kind = "area"
+position = [-91.9996, 1.1338, -21.3105]
+color = [0.3968, 0.7011, 1.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-91.9996, 2.1338, -21.3105]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight62_LightComponent0"
+kind = "area"
+position = [-98.3272, 1.1787, -15.5025]
+color = [0.2874, 0.5395, 1.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-98.3272, 2.1787, -15.5025]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight63_LightComponent0"
+kind = "area"
+position = [-98.261, 1.1919, -21.3105]
+color = [0.2874, 0.5395, 1.0]
+lumens = 4404264.571
+shadows = false
+range = 10.493
+look_at = [-98.261, 2.1919, -21.3105]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight64_LightComponent0"
+kind = "area"
+position = [-95.2585, 6.4015, -9.8409]
+color = [0.9131, 0.9823, 1.0]
+lumens = 3141592.654
+shadows = false
+range = 12.0
+look_at = [-95.2585, 5.4015, -9.8409]
+size = [2.1229, 7.1843]
+
+[[light]]
+night = true
+name = "RectLight65_LightComponent0"
+kind = "area"
+position = [-117.2536, 4.6782, 8.612]
+color = [1.0, 0.1046, 0.0]
+lumens = 2030651.01
+shadows = true
+range = 5.994
+look_at = [-117.2536, 3.6782, 8.612]
+size = [0.228, 1.4894]
+
+[[light]]
+night = true
+name = "RectLight66_LightComponent0"
+kind = "area"
+position = [-82.1014, 4.7338, -0.1693]
+color = [1.0, 0.1046, 0.0]
+lumens = 1047197.551
+shadows = false
+range = 7.02
+look_at = [-82.1014, 3.7338, -0.1693]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight67_LightComponent0"
+kind = "area"
+position = [-74.5178, 4.7338, -0.1693]
+color = [1.0, 0.6376, 0.1651]
+lumens = 2094395.102
+shadows = false
+range = 7.02
+look_at = [-74.5178, 3.7338, -0.1693]
+size = [0.2649, 2.7411]
+
+[[light]]
+night = true
+name = "RectLight68_LightComponent0"
+kind = "area"
+position = [-101.6585, 6.2015, -7.2409]
+color = [0.9131, 0.9823, 1.0]
+lumens = 3141592.654
+shadows = false
+range = 12.0
+look_at = [-101.6585, 5.2015, -7.2409]
+size = [2.1229, 7.1843]
+
+[[camera]]
+name = "CineCameraActor0_CameraComponent"
+position = [6.9845, 2.0734, -3.4866]
+forward = [-0.99809, -0.04989, 0.03645]
+
+[[camera]]
+name = "Down the hall"
+position = [-9.0, 2.0, -3.6]
+look_at = [6.0, 1.6, -3.4]

@@ -1,0 +1,209 @@
+format = 1
+
+id = "asian-sanctuary"
+
+name = "Asian Sanctuary"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_showcase_level) through Blender."
+
+card = "card.jpg"
+
+[page]
+tagline = "A temple garden of cherry trees and ponds, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 0.00 (window 0.00 to 0.00), compensation +0.80, lights x7143.
+fov_degrees = 60.0
+far = 4000.0
+exposure_ev100 = 12.0
+sky_light = 0.4
+
+[effects]
+vignette = 0.25
+
+[effects.grade]
+contrast = 1.25
+gamma = 0.95
+saturation = 0.8
+
+[sun]
+azimuth_deg = 60.368
+elevation_deg = 28.585
+color = [1.0, 0.9526, 0.9198]
+
+# The level's height fog (ue_post_process.py): Unreal density 0.04, falloff 0.2, at -1.28 m, lights x7143.
+[effects.haze]
+density = 0.001922
+height = -1.277
+falloff = 0.01386
+color = [0.1206, 0.2731, 0.6094]
+brightness = 7142.857
+
+# The level's HDRI Backdrop (ue_hdri_sky.py): hdri_T_hdri.hdr, intensity 0.70, yaw 136.8 in Unreal, lights x7143; its sun (68% of the floor's light from the sky) is left out of the light, the [sun] is that light; the level's height fog is laid over it as seen from 0.0 m.
+[sky]
+hdri = "sky/hdri_T_hdri.ktx2"
+light = "sky/hdri_T_hdri_light.ktx2"
+brightness = 5000.0
+yaw_deg = -136.795
+
+[[file]]
+path = "scene.gltf"
+
+[terrain]
+size = [1016.0, 1016.0]
+heightmap = "terrain2/height.png"
+height_range = [-0.875, 18.742188]
+centre = [0.0, 0.0]
+chunk = 32.0
+blend = 0.25
+
+[[terrain.layer]]
+name = "ground_1"
+textures = "terrain2/ground_1"
+extension = "png"
+weights = "terrain2/w_ground_1.png"
+metres = 2.0
+
+[[terrain.layer]]
+name = "ground_2"
+textures = "terrain2/ground_2"
+extension = "png"
+weights = "terrain2/w_ground_2.png"
+metres = 33.3333
+
+[[terrain.layer]]
+name = "ground_3"
+textures = "terrain2/ground_3"
+extension = "png"
+weights = "terrain2/w_ground_3.png"
+metres = 33.3333
+
+[[terrain.layer]]
+name = "ground_4"
+textures = "terrain2/ground_4"
+extension = "png"
+weights = "terrain2/w_ground_4.png"
+metres = 5.0
+
+[[terrain.layer]]
+name = "ground_5"
+textures = "terrain2/ground_5"
+extension = "png"
+weights = "terrain2/w_ground_5.png"
+metres = 5.2221
+
+[[scatter]]
+table = "scatter/foliage.scatter"
+prototypes = "prototypes.gltf"
+
+[[scatter]]
+table = "scatter/grass.scatter"
+prototypes = "prototypes.gltf"
+
+[[water]]
+centre = [0.0, 0.64, 0.0]
+size = [800.0, 800.0]
+color = [0.1765, 0.2619, 0.3133]
+clarity = 1.72
+
+[[material]]
+name = "MI_tree_bark"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5814
+detail_green_down = true
+
+[[material]]
+name = "MI_small_rock"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 1.6667
+detail_green_down = true
+
+[[material]]
+name = "MI_ground_bricks"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.7143
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_plank_red_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1429
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_plank_red"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1429
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_plank_classic"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.0833
+detail_green_down = true
+
+[[material]]
+name = "MI_wall"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.0833
+detail_green_down = true
+
+[[material]]
+name = "MI_window"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_roof"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 1.6921
+detail_green_down = true
+
+[[material]]
+name = "MI_roof_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_stones"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1562
+detail_green_down = true
+
+[[camera]]
+name = "The red bridge"
+position = [12.1, 2.7, 11.5]
+look_at = [11.0, 4.0, -12.0]
+
+[[camera]]
+name = "The lily pond"
+position = [-21.8, 2.7, 12.3]
+look_at = [-11.0, 4.0, 37.0]
+
+[[camera]]
+name = "Up to the temple"
+position = [99.7, 2.7, -53.1]
+look_at = [145.0, 20.0, -80.0]
+
+[[camera]]
+name = "The cherry path"
+position = [53.9, 2.7, 21.4]
+look_at = [11.0, 4.0, -12.0]

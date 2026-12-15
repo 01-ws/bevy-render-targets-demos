@@ -1,0 +1,168 @@
+format = 1
+
+id = "old-windmill"
+
+name = "Old Windmill"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_old_windmilll) through Blender."
+
+card = "card.jpg"
+
+[page]
+tagline = "Old windmills over an emerald stream, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 -0.50 (window -1.00 to 0.00), compensation +0.80, lights x9091.
+fov_degrees = 41.112
+far = 4000.0
+exposure_ev100 = 11.85
+sky_light = 0.6
+[sun]
+azimuth_deg = -108.69
+elevation_deg = 28.729
+color = [1.0, 0.9878, 0.9795]
+
+# The level's grade (ue_post_process.py).
+[effects]
+vignette = 0.25
+
+[effects.grade]
+contrast = 1.275
+gamma = 0.95
+saturation = 1.08
+
+# The level's height fog (ue_post_process.py): Unreal density 0.03, falloff 0.2, at -18.68 m, lights x9091.
+[effects.haze]
+density = 0.001441
+height = -18.679
+falloff = 0.01386
+color = [0.1648, 0.245, 0.4219]
+brightness = 9090.909
+
+[[file]]
+path = "scene.gltf"
+
+[terrain]
+size = [504.0, 504.0]
+heightmap = "terrain2/height.png"
+height_range = [-3.046875, 41.695312]
+centre = [0.0, 0.0]
+chunk = 32.0
+blend = 0.25
+
+[[terrain.layer]]
+name = "ground_1"
+textures = "terrain2/ground_1"
+extension = "png"
+weights = "terrain2/w_ground_1.png"
+metres = 5.0
+
+[[terrain.layer]]
+name = "ground_2"
+textures = "terrain2/ground_2"
+extension = "png"
+weights = "terrain2/w_ground_2.png"
+metres = 2.0
+
+[[terrain.layer]]
+name = "ground_3"
+textures = "terrain2/ground_3"
+extension = "png"
+weights = "terrain2/w_ground_3.png"
+metres = 2.0
+
+[[terrain.layer]]
+name = "ground_4"
+textures = "terrain2/ground_4"
+extension = "png"
+weights = "terrain2/w_ground_4.png"
+metres = 3.3333
+
+[[terrain.layer]]
+name = "ground_5"
+textures = "terrain2/ground_5"
+extension = "png"
+weights = "terrain2/w_ground_5.png"
+metres = 2.5
+
+[[scatter]]
+table = "scatter/foliage.scatter"
+prototypes = "prototypes.gltf"
+
+[[scatter]]
+table = "scatter/grass.scatter"
+prototypes = "prototypes.gltf"
+
+[[water]]
+centre = [-47.230329, -0.046389, -15.176926]
+size = [400.0, 400.000006]
+color = [0.1555, 0.2993, 0.1759]
+clarity = 0.127
+[[material]]
+name = "MI_tree_bark_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5814
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_fence"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.2
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_plank"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_roof_tiles"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.3333
+detail_green_down = true
+
+[[material]]
+name = "MI_windmill_system"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_small_props"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_ground_detail"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 1.0463
+detail_green_down = true
+
+[[camera]]
+name = "CineCameraActor0_CameraComponent"
+position = [58.1302, 14.7089, 44.7936]
+forward = [-0.19594, -0.18318, -0.96335]
+
+[[camera]]
+name = "CineCameraActor1_CameraComponent"
+position = [13.3907, 1.1982, -15.4182]
+forward = [0.7025, 0.23886, 0.6704]
+
+[[camera]]
+name = "CineCameraActor2_CameraComponent"
+position = [29.3537, 6.3881, -0.3632]
+forward = [0.66892, 0.25902, 0.69674]

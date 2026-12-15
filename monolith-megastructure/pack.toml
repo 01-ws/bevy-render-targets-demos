@@ -1,0 +1,686 @@
+format = 1
+
+id = "monolith-megastructure"
+
+name = "Monolith Megastructure"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_showcase_level) through Blender."
+
+card = "card.jpg"
+
+[page]
+tagline = "Black monoliths lit by red light strips, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 0.00 (window 0.00 to 0.00), compensation +0.20, lights x20000.
+fov_degrees = 68.402
+far = 4000.0
+exposure_ev100 = 14.09
+sky_light = 1.6
+[sun]
+azimuth_deg = 65.148
+elevation_deg = 15.671
+color = [0.9105, 0.9215, 1.0]
+
+[sun.night]
+# Unreal's exposure (EV100 0.00, compensation +0.20) with the lamps scaled x20000.
+exposure_ev100 = 14.1
+
+# The level's grade (ue_post_process.py).
+[effects]
+
+[effects.grade]
+contrast = 1.2
+
+# The level's height fog (ue_post_process.py): Unreal density 0.03, falloff 0.22, at 16.71 m, lights x20000.
+[effects.haze]
+density = 0.001441
+height = 16.711
+falloff = 0.01525
+color = [0.3259, 0.4306, 0.3992]
+brightness = 20000.0
+second = { density = 0.0001441, height = -3.217, falloff = 0.1224 }
+
+[[file]]
+path = "scene.gltf"
+
+[terrain]
+size = [504.0, 504.0]
+heightmap = "terrain2/height.png"
+height_range = [-1.742188, 35.710938]
+centre = [0.0, 0.0]
+chunk = 32.0
+blend = 0.25
+
+[[terrain.layer]]
+name = "landscape"
+textures = "terrain2/landscape"
+extension = "png"
+weights = "terrain2/w_landscape.png"
+metres = 20.0
+
+[[scatter]]
+table = "scatter/foliage.scatter"
+prototypes = "prototypes.gltf"
+
+[[material]]
+name = "MI_wall"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.9939
+detail_strength = 1.5398
+detail_green_down = true
+
+[[material]]
+name = "MI_wall_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.9939
+detail_strength = 2.67
+detail_green_down = true
+
+[[material]]
+name = "MI_wall_03"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.9939
+detail_strength = 1.5398
+detail_green_down = true
+
+[[material]]
+name = "MI_floor"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.9939
+detail_strength = 1.5398
+detail_green_down = true
+
+[[material]]
+name = "MI_red_emissive"
+detail_normal = "textures/detail/T_rock_detail_N.png"
+detail_metres = 0.8
+detail_strength = 1.25
+detail_green_down = true
+
+[[material]]
+name = "MI_trim"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.9939
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_wall_red_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.9939
+detail_strength = 1.5398
+detail_green_down = true
+
+[[material]]
+name = "MI_wire"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 5.9939
+detail_strength = 0.154
+detail_green_down = true
+
+[[material]]
+name = "MI_small_rock"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 2.9399
+detail_strength = 1.6667
+detail_green_down = true
+
+[[material]]
+name = "MI_stones"
+detail_normal = "textures/detail/T_rock_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1562
+detail_green_down = true
+
+[[material]]
+name = "MI_ground_detail"
+detail_normal = "textures/detail/T_rock_detail_N.png"
+detail_metres = 0.8
+detail_strength = 2.0
+detail_green_down = true
+
+[[light]]
+name = "RectLight_LightComponent0"
+kind = "area"
+position = [-1.58, 51.1268, 23.5584]
+color = [1.0, 1.0, 1.0]
+lumens = 75398223.686
+shadows = false
+range = 46.653
+look_at = [-1.5253, 50.9003, 22.5859]
+size = [37.518, 41.7074]
+
+[[light]]
+name = "RectLight2_LightComponent0"
+kind = "area"
+position = [-0.78, 54.2281, -31.0416]
+color = [0.8632, 1.0, 0.956]
+lumens = 94247779.608
+shadows = false
+range = 62.519
+look_at = [-0.78, 53.2281, -31.0416]
+size = [8.8253, 41.7074]
+
+[[light]]
+name = "RectLight3_LightComponent0"
+kind = "area"
+position = [5.9676, 16.661, -17.1588]
+color = [1.0, 0.0865, 0.0]
+lumens = 12566370.614
+shadows = true
+range = 10.042
+look_at = [5.9676, 17.5818, -16.7689]
+size = [0.7477, 15.4189]
+
+[[light]]
+name = "RectLight4_LightComponent0"
+kind = "area"
+position = [-7.38, 16.7116, -17.1374]
+color = [1.0, 0.0865, 0.0]
+lumens = 12566370.614
+shadows = true
+range = 10.042
+look_at = [-7.38, 17.6325, -16.7475]
+size = [0.7477, 15.4189]
+
+[[light]]
+name = "RectLight5_LightComponent0"
+kind = "area"
+position = [10.7827, 15.2628, 14.007]
+color = [0.6514, 1.0, 0.855]
+lumens = 31415926.536
+shadows = false
+range = 25.0
+look_at = [10.7827, 16.2628, 14.007]
+size = [2.0636, 15.4189]
+
+[[light]]
+name = "RectLight6_LightComponent0"
+kind = "area"
+position = [-13.88, 15.3899, 14.007]
+color = [0.6514, 1.0, 0.855]
+lumens = 31415926.536
+shadows = false
+range = 25.0
+look_at = [-13.88, 16.3899, 14.007]
+size = [2.0636, 15.4189]
+
+[[light]]
+name = "RectLight7_LightComponent0"
+kind = "area"
+position = [40.7415, 14.7627, 28.3796]
+color = [0.6308, 1.0, 0.8228]
+lumens = 53407075.111
+shadows = false
+range = 36.171
+look_at = [40.7476, 13.7627, 28.3796]
+size = [2.1626, 24.3992]
+
+[[light]]
+name = "RectLight10_LightComponent0"
+kind = "area"
+position = [-7.7541, 24.805, -45.5353]
+color = [1.0, 0.0, 0.0075]
+lumens = 15707963.268
+shadows = true
+range = 14.314
+look_at = [-7.7541, 25.7259, -45.1454]
+size = [0.7477, 15.4189]
+
+[[light]]
+name = "RectLight11_LightComponent0"
+kind = "area"
+position = [-1.18, 56.0125, -80.5416]
+color = [0.7011, 1.0, 0.9647]
+lumens = 94247779.608
+shadows = false
+range = 62.519
+look_at = [-1.18, 55.0125, -80.5416]
+size = [8.8253, 41.7074]
+
+[[light]]
+name = "RectLight12_LightComponent0"
+kind = "area"
+position = [-15.18, 17.3803, -106.893]
+color = [1.0, 0.0865, 0.0]
+lumens = 94247779.608
+shadows = false
+range = 50.331
+look_at = [-15.18, 18.379, -106.8415]
+size = [11.2135, 50.2274]
+
+[[light]]
+name = "RectLight13_LightComponent0"
+kind = "area"
+position = [9.02, 17.3803, -108.093]
+color = [1.0, 0.0865, 0.0]
+lumens = 94247779.608
+shadows = false
+range = 50.331
+look_at = [9.02, 18.379, -108.0415]
+size = [8.8256, 48.9027]
+
+[[light]]
+name = "RectLight15_LightComponent0"
+kind = "area"
+position = [-1.18, 50.328, -122.2165]
+color = [0.4743, 0.7553, 0.8388]
+lumens = 53407075.111
+shadows = false
+range = 62.519
+look_at = [-1.18, 49.328, -122.2165]
+size = [8.8253, 41.7074]
+
+[[light]]
+name = "RectLight16_LightComponent0"
+kind = "area"
+position = [-1.18, 52.828, -207.8416]
+color = [1.0, 1.0, 1.0]
+lumens = 75398223.686
+shadows = false
+range = 62.519
+look_at = [-1.18, 51.828, -207.8416]
+size = [8.8253, 41.7074]
+
+[[light]]
+name = "RectLight17_LightComponent0"
+kind = "area"
+position = [-13.18, 23.1803, -197.393]
+color = [1.0, 0.0865, 0.0]
+lumens = 50265482.457
+shadows = false
+range = 35.0
+look_at = [-13.18, 24.179, -197.3415]
+size = [8.8256, 48.9027]
+
+[[light]]
+name = "RectLight18_LightComponent0"
+kind = "area"
+position = [10.92, 23.1803, -197.393]
+color = [1.0, 0.0865, 0.0]
+lumens = 50265482.457
+shadows = false
+range = 35.0
+look_at = [10.92, 24.179, -197.3415]
+size = [8.8256, 48.9027]
+
+[[light]]
+name = "RectLight19_LightComponent0"
+kind = "area"
+position = [-1.78, 101.95, -252.7382]
+color = [0.7011, 1.0, 0.9647]
+lumens = 116238928.183
+shadows = false
+range = 81.571
+look_at = [-1.78, 100.95, -252.7382]
+size = [8.3674, 37.554]
+
+[[light]]
+name = "RectLight21_LightComponent0"
+kind = "area"
+position = [4.2576, 51.9765, -284.8679]
+color = [0.5251, 0.7553, 0.8963]
+lumens = 15707963.268
+shadows = false
+range = 62.519
+look_at = [4.2576, 50.9765, -284.8679]
+size = [1.4125, 24.9249]
+
+[[light]]
+name = "RectLight22_LightComponent0"
+kind = "area"
+position = [0.32, 59.9281, -344.5416]
+color = [1.0, 0.013, 0.0]
+lumens = 94247779.608
+shadows = false
+range = 55.285
+look_at = [0.32, 59.9281, -343.5416]
+size = [8.3674, 37.554]
+
+[[light]]
+name = "RectLight23_LightComponent0"
+kind = "area"
+position = [-1.18, 47.4281, -257.1416]
+color = [0.5972, 1.0, 0.8963]
+lumens = 31415926.536
+shadows = false
+range = 62.519
+look_at = [-1.18, 46.4281, -257.1416]
+size = [5.7267, 14.6835]
+
+[[light]]
+name = "RectLight24_LightComponent0"
+kind = "area"
+position = [58.1209, 38.4044, -265.0709]
+color = [0.7305, 1.0, 0.9647]
+lumens = 53407075.111
+shadows = false
+range = 22.753
+look_at = [58.1209, 39.4044, -265.0709]
+size = [0.6613, 27.9415]
+
+[[light]]
+name = "RectLight25_LightComponent0"
+kind = "area"
+position = [49.2057, 38.4044, -262.4809]
+color = [0.7305, 1.0, 0.9647]
+lumens = 53407075.111
+shadows = false
+range = 22.753
+look_at = [49.2057, 39.4044, -262.4809]
+size = [0.6613, 22.7678]
+
+[[light]]
+name = "RectLight26_LightComponent0"
+kind = "area"
+position = [-24.7802, 30.3544, -340.5515]
+color = [0.521, 1.0, 0.7991]
+lumens = 113097335.529
+shadows = false
+range = 35.0
+look_at = [-24.7802, 31.3531, -340.5001]
+size = [14.5403, 31.4978]
+
+[[light]]
+name = "RectLight27_LightComponent0"
+kind = "area"
+position = [27.2047, 30.3544, -340.5515]
+color = [0.521, 1.0, 0.7991]
+lumens = 113097335.529
+shadows = false
+range = 35.0
+look_at = [27.2047, 31.3531, -340.5001]
+size = [14.5403, 31.4978]
+
+[[light]]
+name = "RectLight28_LightComponent0"
+kind = "area"
+position = [-7.1578, 51.9765, -284.8679]
+color = [0.5251, 0.7553, 0.8963]
+lumens = 15707963.268
+shadows = false
+range = 62.519
+look_at = [-7.1578, 50.9765, -284.8679]
+size = [1.4125, 24.9249]
+
+[[light]]
+name = "RectLight14_LightComponent0"
+kind = "area"
+position = [-1.18, 70.328, -135.9416]
+color = [0.8714, 1.0, 0.9911]
+lumens = 94247779.608
+shadows = false
+range = 62.519
+look_at = [-1.1627, 71.3279, -135.9416]
+size = [8.8253, 41.7074]
+
+[[light]]
+name = "RectLight20_LightComponent0"
+kind = "area"
+position = [42.32, 1.6803, 74.907]
+color = [1.0, 1.0, 1.0]
+lumens = 53407075.111
+shadows = false
+range = 36.171
+look_at = [42.32, 2.6803, 74.907]
+size = [2.1626, 24.3992]
+
+[[light]]
+name = "RectLight29_LightComponent0"
+kind = "area"
+position = [-35.98, 1.3803, 74.907]
+color = [1.0, 1.0, 1.0]
+lumens = 53407075.111
+shadows = false
+range = 36.171
+look_at = [-35.98, 2.3803, 74.907]
+size = [2.1626, 24.3992]
+
+[[light]]
+name = "RectLight8_LightComponent0"
+kind = "area"
+position = [-42.5268, 14.548, 27.807]
+color = [0.6308, 1.0, 0.8228]
+lumens = 53407075.111
+shadows = false
+range = 36.171
+look_at = [-42.5207, 13.548, 27.807]
+size = [2.1626, 24.3992]
+
+[[light]]
+name = "RectLight30_LightComponent0"
+kind = "area"
+position = [5.12, 22.028, 64.5584]
+color = [0.9911, 1.0, 1.0]
+lumens = 75398223.686
+shadows = false
+range = 46.653
+look_at = [5.12, 21.028, 64.5584]
+size = [17.209, 34.2699]
+
+[[light]]
+name = "RectLight31_LightComponent0"
+kind = "area"
+position = [58.0057, 38.1287, -307.3233]
+color = [0.7305, 1.0, 0.9647]
+lumens = 53407075.111
+shadows = false
+range = 22.753
+look_at = [58.0057, 39.1287, -307.3233]
+size = [0.6613, 11.1298]
+
+[[light]]
+name = "RectLight32_LightComponent0"
+kind = "area"
+position = [95.8057, 47.753, -237.2894]
+color = [0.7305, 1.0, 0.9647]
+lumens = 53407075.111
+shadows = false
+range = 28.236
+look_at = [95.8057, 48.753, -237.2894]
+size = [0.6613, 24.9672]
+
+[[light]]
+name = "RectLight33_LightComponent0"
+kind = "area"
+position = [120.3057, 47.7287, -236.7464]
+color = [0.7305, 1.0, 0.9647]
+lumens = 53407075.111
+shadows = false
+range = 48.856
+look_at = [120.3057, 48.7287, -236.7464]
+size = [0.6613, 24.9672]
+
+[[light]]
+name = "RectLight34_LightComponent0"
+kind = "area"
+position = [54.0057, 38.1287, -227.6808]
+color = [1.0, 0.0742, 0.0]
+lumens = 21991148.575
+shadows = false
+range = 19.571
+look_at = [54.0057, 39.1287, -227.6808]
+size = [0.6613, 8.2277]
+
+[[light]]
+name = "RectLight35_LightComponent0"
+kind = "area"
+position = [149.1057, 47.7287, -236.0464]
+color = [0.7305, 1.0, 0.9647]
+lumens = 53407075.111
+shadows = false
+range = 48.856
+look_at = [149.1057, 48.7287, -236.0464]
+size = [0.6613, 24.9672]
+
+[[light]]
+name = "RectLight36_LightComponent0"
+kind = "area"
+position = [44.5, 113.9, -3.6]
+color = [1.0, 0.1248, 0.0]
+lumens = 31415926.536
+shadows = false
+range = 28.167
+look_at = [44.5, 112.9, -3.6]
+size = [24.0388, 2.1367]
+
+[[light]]
+name = "RectLight37_LightComponent0"
+kind = "area"
+position = [-69.2, 141.8, -46.2]
+color = [1.0, 0.1248, 0.0]
+lumens = 31415926.536
+shadows = false
+range = 28.167
+look_at = [-69.2, 140.8, -46.2]
+size = [24.0388, 2.1367]
+
+[[light]]
+name = "RectLight38_LightComponent0"
+kind = "area"
+position = [233.22, 80.2803, -208.793]
+color = [1.0, 0.0865, 0.0]
+lumens = 219911485.751
+shadows = false
+range = 85.0
+look_at = [232.22, 80.2803, -208.793]
+size = [2.4819, 69.3942]
+
+[[light]]
+name = "RectLight39_LightComponent0"
+kind = "area"
+position = [233.22, 80.2803, -254.593]
+color = [1.0, 0.0865, 0.0]
+lumens = 219911485.751
+shadows = false
+range = 85.0
+look_at = [232.22, 80.2803, -254.593]
+size = [2.4819, 69.3942]
+
+[[light]]
+name = "RectLight40_LightComponent0"
+kind = "area"
+position = [-1.3585, 79.8416, 8.2796]
+color = [0.6308, 1.0, 0.8228]
+lumens = 157079632.679
+shadows = false
+range = 61.355
+look_at = [-1.3524, 78.8416, 8.2796]
+size = [3.2238, 82.1494]
+
+[[light]]
+name = "RectLight41_LightComponent0"
+kind = "area"
+position = [9.62, 38.4803, -64.393]
+color = [1.0, 0.0, 0.0048]
+lumens = 94247779.608
+shadows = true
+range = 14.064
+look_at = [8.62, 38.4803, -64.393]
+size = [1.4113, 48.9027]
+
+[[light]]
+name = "RectLight42_LightComponent0"
+kind = "area"
+position = [-10.78, 38.4803, -64.393]
+color = [1.0, 0.0, 0.0048]
+lumens = 94247779.608
+shadows = true
+range = 14.064
+look_at = [-9.78, 38.4803, -64.393]
+size = [1.4113, 48.9027]
+
+[[light]]
+name = "RectLight43_LightComponent0"
+kind = "area"
+position = [6.3498, 24.805, -45.5353]
+color = [1.0, 0.0, 0.0075]
+lumens = 15707963.268
+shadows = true
+range = 14.314
+look_at = [6.3498, 25.7259, -45.1454]
+size = [0.7477, 15.4189]
+
+[[light]]
+name = "RectLight9_LightComponent0"
+kind = "area"
+position = [6.4143, 7.5997, 14.82]
+color = [0.6514, 1.0, 0.855]
+lumens = 9424777.961
+shadows = false
+range = 25.0
+look_at = [6.4143, 8.5041, 15.2467]
+size = [0.7746, 14.7735]
+
+[[light]]
+name = "RectLight44_LightComponent0"
+kind = "area"
+position = [-7.7742, 7.2531, 14.82]
+color = [0.6514, 1.0, 0.855]
+lumens = 9424777.961
+shadows = false
+range = 25.0
+look_at = [-7.7742, 8.1575, 15.2467]
+size = [0.7746, 14.7735]
+
+[[light]]
+name = "RectLight45_LightComponent0"
+kind = "area"
+position = [23.6198, 52.6817, -311.2938]
+color = [0.5251, 0.7553, 0.8963]
+lumens = 31415926.536
+shadows = false
+range = 33.02
+look_at = [23.6198, 51.6817, -311.2938]
+size = [1.4125, 24.9249]
+
+[[light]]
+name = "RectLight46_LightComponent0"
+kind = "area"
+position = [62.0772, 50.5778, -238.6492]
+color = [0.7305, 1.0, 0.9647]
+lumens = 53407075.111
+shadows = false
+range = 19.139
+look_at = [63.0772, 50.5778, -238.6492]
+size = [0.6613, 8.5272]
+
+[[light]]
+name = "RectLight47_LightComponent0"
+kind = "area"
+position = [-0.6345, 17.4876, 16.1652]
+color = [0.6514, 1.0, 0.855]
+lumens = 94247779.608
+shadows = false
+range = 25.0
+look_at = [-0.6274, 16.5443, 15.8334]
+size = [12.9616, 15.4189]
+
+[[light]]
+name = "RectLight48_LightComponent0"
+kind = "area"
+position = [-1.6436, 24.9298, -15.6884]
+color = [1.0, 0.0, 0.0044]
+lumens = 94247779.608
+shadows = false
+range = 25.0
+look_at = [-1.6364, 23.9865, -16.0201]
+size = [4.8187, 14.2527]
+
+[[camera]]
+name = "CineCameraActor0_CameraComponent"
+position = [169.3627, 52.7862, -235.6378]
+forward = [0.99808, 0.05599, 0.02664]
+
+# Added for the menu card: Unreal's only camera sits low in the corridor; this one is
+# raised 60 m above it, looking down the corridor to the monolith.
+[[camera]]
+name = "Above the corridor"
+position = [169.4, 112.8, -235.6]
+look_at = [300.0, 60.0, -232.0]

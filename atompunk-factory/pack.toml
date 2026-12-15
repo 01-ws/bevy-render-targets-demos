@@ -1,0 +1,7556 @@
+format = 1
+
+id = "atompunk-factory"
+
+name = "Atompunk Factory"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_Atompunk) through Blender."
+
+card = "card.jpg"
+
+[page]
+tagline = "A retro-futurist rocket factory, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 0.80 (window 0.60 to 1.00), compensation +1.00, lights x6667.
+fov_degrees = 57.471
+far = 4000.0
+exposure_ev100 = 12.5
+sky_light = 0.2
+
+# The level's grade (ue_post_process.py).
+[effects]
+vignette = 0.25
+
+[effects.grade]
+contrast = 1.2
+
+[sun]
+azimuth_deg = 90.622
+elevation_deg = 28.714
+color = [1.0, 1.0, 1.0]
+
+[sun.night]
+# Unreal's exposure (EV100 0.80, compensation +1.00) with the lamps scaled x6667.
+exposure_ev100 = 12.5
+
+# The level's height fog (ue_post_process.py): Unreal density 0.01, falloff 0.2, at 7.16 m, lights x6667.
+[effects.haze]
+density = 0.0004805
+height = 7.165
+falloff = 0.01386
+color = [0.2321, 0.3389, 0.4271]
+brightness = 6666.667
+
+[[file]]
+path = "scene.gltf"
+
+[terrain]
+size = [2667.0, 1778.0]
+heightmap = "terrain2/height.png"
+height_range = [-14.522188, 26.7825]
+centre = [444.5, -254.0]
+chunk = 32.0
+blend = 0.25
+
+[[terrain.layer]]
+name = "ground_1"
+textures = "terrain2/ground_1"
+extension = "png"
+weights = "terrain2/w_ground_1.png"
+metres = 1.25
+
+[[terrain.layer]]
+name = "ground_2"
+textures = "terrain2/ground_2"
+extension = "png"
+weights = "terrain2/w_ground_2.png"
+metres = 5.0
+
+[[terrain.layer]]
+name = "ground_3"
+textures = "terrain2/ground_3"
+extension = "png"
+weights = "terrain2/w_ground_3.png"
+metres = 3.3333
+
+[[terrain.layer]]
+name = "ground_4"
+textures = "terrain2/ground_4"
+extension = "png"
+weights = "terrain2/w_ground_4.png"
+metres = 3.3333
+
+[[scatter]]
+table = "scatter/grass.scatter"
+prototypes = "prototypes.gltf"
+
+[[material]]
+name = "MI_concrete"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 6.928
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_module_01"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 6.928
+detail_strength = 2.0
+detail_green_down = true
+
+[[material]]
+name = "MI_pipe_03"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_metal_pannel"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 6.928
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_metal_pannel2"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 6.928
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_metal_pannel3"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 6.928
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_pipe_01"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.8621
+detail_strength = 2.9863
+detail_green_down = true
+
+[[material]]
+name = "MI_pipe_02"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.3659
+detail_strength = 2.0
+detail_green_down = true
+
+[[material]]
+name = "MI_chimney_01"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 6.928
+detail_strength = 2.0
+detail_green_down = true
+
+[[material]]
+name = "MI_pipe_06"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.8621
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_pipe_04"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.8621
+detail_strength = 2.9863
+detail_green_down = true
+
+[[material]]
+name = "MI_electric_pole"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 0.3956
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_sign"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.8621
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_metal_pannel4"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 6.928
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_trim1"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 6.928
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_rocket"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.8621
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_contener"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.644
+detail_strength = 0.125
+detail_green_down = true
+
+[[material]]
+name = "MI_crates"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.644
+detail_strength = 0.125
+detail_green_down = true
+
+[[material]]
+name = "MI_trim_02_B1"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 1.6667
+detail_green_down = true
+
+[[material]]
+name = "MI_floor_interior"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_trim_02"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 0.8
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_security_sign"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.8621
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_floor_interior1"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_trim_02_C"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 0.8
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_table"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_furniture"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_street_lamp"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_lamp"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_street_props"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_street_props2"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_desk"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_computer"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_desk_collectible"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_pipe_small"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.5141
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_street_props1"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_pipe_05"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.8621
+detail_strength = 2.9863
+detail_green_down = true
+
+[[material]]
+name = "MI_rocket_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 6.7715
+detail_strength = 0.5679
+detail_green_down = true
+
+[[material]]
+name = "MI_metal_pannel5"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 6.928
+detail_strength = 2.5
+detail_green_down = true
+
+[[material]]
+name = "MI_Retro_chair"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 0.05
+detail_green_down = true
+
+[[material]]
+name = "MI_contener_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.644
+detail_strength = 0.125
+detail_green_down = true
+
+[[material]]
+name = "MI_reactor_strucure"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 1.7925
+detail_strength = 1.0
+detail_green_down = true
+
+[[material]]
+name = "MI_pipe_03B"
+detail_normal = "textures/detail/T_detail__02_N.png"
+detail_metres = 3.8592
+detail_strength = 1.0
+detail_green_down = true
+
+[[decal]]
+name = "MI_decal_color"
+image = "decals/MI_decal_color1.png"
+position = [25.8811, 0.5, -7.8287]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color2"
+image = "decals/MI_decal_color1.png"
+position = [25.8811, 0.5, -12.3056]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color3"
+image = "decals/MI_decal_color1.png"
+position = [25.8811, 0.5, -16.8698]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = 0.0
+
+[[decal]]
+name = "MI_decal_color4"
+image = "decals/MI_decal_color1.png"
+position = [25.8811, 0.5, -28.0283]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color5"
+image = "decals/MI_decal_color1.png"
+position = [25.8811, 0.5, -32.5051]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color6"
+image = "decals/MI_decal_color1.png"
+position = [25.8811, 0.5, -37.0693]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = 0.0
+
+[[decal]]
+name = "MI_decal_color7"
+image = "decals/MI_decal_color1.png"
+position = [37.6618, 0.5, -33.0221]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color8"
+image = "decals/MI_decal_color1.png"
+position = [33.1849, 0.5, -33.0221]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color9"
+image = "decals/MI_decal_color1.png"
+position = [28.6207, 0.5, -33.0221]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_color10"
+image = "decals/MI_decal_color1.png"
+position = [54.3273, 0.5, -33.0222]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color11"
+image = "decals/MI_decal_color1.png"
+position = [49.8505, 0.5, -33.0221]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color12"
+image = "decals/MI_decal_color1.png"
+position = [45.2863, 0.5, -33.0221]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_color13"
+image = "decals/MI_decal_color1.png"
+position = [54.3273, 0.5, -14.5222]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color14"
+image = "decals/MI_decal_color1.png"
+position = [49.8505, 0.5, -14.5221]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color15"
+image = "decals/MI_decal_color1.png"
+position = [45.2863, 0.5, -14.5221]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_color16"
+image = "decals/MI_decal_color1.png"
+position = [37.9811, 0.5, -7.8287]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color17"
+image = "decals/MI_decal_color1.png"
+position = [37.9811, 0.5, -12.3056]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color18"
+image = "decals/MI_decal_color1.png"
+position = [37.9811, 0.5, -16.8698]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = 0.0
+
+[[decal]]
+name = "MI_decal_color19"
+image = "decals/MI_decal_color2.png"
+position = [3.7, 0.47, -20.1]
+normal = [0.0, 1.0, -0.0]
+size = [34.6201, 34.6201]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color21"
+image = "decals/MI_decal_color3.png"
+position = [25.328, 4.8, 15.0293]
+normal = [0.0001, -0.5714, -0.8207]
+size = [15.0916, 18.8532]
+turn_deg = -147.51
+
+[[decal]]
+name = "MI_decal_color22"
+image = "decals/MI_decal_color3.png"
+position = [22.5578, 18.9, 14.021]
+normal = [-0.9415, 0.0014, -0.3369]
+size = [15.0916, 18.8532]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color23"
+image = "decals/MI_decal_color3.png"
+position = [-11.156, 14.9998, 69.9085]
+normal = [0.1251, 0.001, -0.9921]
+size = [21.5991, 25.3607]
+turn_deg = -89.98
+
+[[decal]]
+name = "MI_decal_color20"
+image = "decals/MI_decal_color2.png"
+position = [22.9, 0.47, 25.6]
+normal = [0.0, 1.0, -0.0]
+size = [34.6201, 34.6201]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color24"
+image = "decals/MI_decal_color2.png"
+position = [27.4, 0.47, -0.9]
+normal = [0.0, 1.0, -0.0]
+size = [34.6201, 34.6201]
+turn_deg = 159.13
+
+[[decal]]
+name = "MI_decal_color25"
+image = "decals/MI_decal_color1.png"
+position = [14.5811, 0.5, 19.1944]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color26"
+image = "decals/MI_decal_color1.png"
+position = [14.5811, 0.5, 60.5944]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color28"
+image = "decals/MI_decal_color5.png"
+position = [-0.2, 0.47, 33.1]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color29"
+image = "decals/MI_decal_color5.png"
+position = [-0.2, 0.47, -0.6]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color30"
+image = "decals/MI_decal_color5.png"
+position = [-14.1, 0.47, 13.8]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 64.44
+
+[[decal]]
+name = "MI_decal_color27"
+image = "decals/MI_decal_color1.png"
+position = [11.5811, 0.5, 19.1944]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color31"
+image = "decals/MI_decal_color1.png"
+position = [11.5811, 0.5, 57.2944]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color32"
+image = "decals/MI_decal_color1.png"
+position = [-15.2189, 0.5, 35.7944]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color33"
+image = "decals/MI_decal_color1.png"
+position = [-11.7189, 0.5, 35.7944]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color34"
+image = "decals/MI_decal_color.png"
+position = [-2.4, 0.5, 23.9]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color39"
+image = "decals/MI_decal_color1.png"
+position = [28.9032, 0.5, -68.4014]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color40"
+image = "decals/MI_decal_color1.png"
+position = [25.9032, 0.5, -68.4014]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color41"
+image = "decals/MI_decal_color5.png"
+position = [9.6387, 0.47, -45.8842]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color42"
+image = "decals/MI_decal_color5.png"
+position = [8.3636, 0.47, -78.338]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color43"
+image = "decals/MI_decal_color2.png"
+position = [37.4058, 0.47, -58.1179]
+normal = [0.0, 1.0, -0.0]
+size = [34.6201, 34.6201]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color44"
+image = "decals/MI_decal_color2.png"
+position = [7.2982, 0.47, -44.7794]
+normal = [0.0, 1.0, -0.0]
+size = [34.6201, 34.6201]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color45"
+image = "decals/MI_decal_color2.png"
+position = [7.2982, 0.47, -78.3636]
+normal = [0.0, 1.0, -0.0]
+size = [34.6201, 34.6201]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color46"
+image = "decals/MI_decal_color2.png"
+position = [45.0044, 0.47, -78.3636]
+normal = [0.0, 1.0, -0.0]
+size = [34.6201, 34.6201]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color50"
+image = "decals/MI_decal_color6.png"
+position = [229.6128, 9.4792, -132.9883]
+normal = [-0.0, -0.0, -1.0]
+size = [1.8588, 44.1892]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color51"
+image = "decals/MI_decal_color6.png"
+position = [229.6128, 6.2422, -132.9883]
+normal = [-0.0, -0.0, -1.0]
+size = [0.883, 44.1892]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color52"
+image = "decals/MI_decal_color6.png"
+position = [229.6128, 3.4583, -132.9883]
+normal = [-0.0, -0.0, -1.0]
+size = [0.883, 44.1892]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color54"
+image = "decals/MI_decal_color5.png"
+position = [179.719, 0.47, -94.8389]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color55"
+image = "decals/MI_decal_color1.png"
+position = [191.5001, 0.5, -108.7445]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color56"
+image = "decals/MI_decal_color1.png"
+position = [178.4967, 0.5, -108.7445]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color57"
+image = "decals/MI_decal_color2.png"
+position = [202.4202, 0.5, -103.4913]
+normal = [0.0, 1.0, -0.0]
+size = [25.6, 25.6]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color58"
+image = "decals/MI_decal_color2.png"
+position = [202.4202, 0.496, -81.764]
+normal = [0.0, 1.0, 0.0]
+size = [25.6, 25.6]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color59"
+image = "decals/MI_decal_color2.png"
+position = [202.4202, 0.5, -124.2397]
+normal = [0.0, 1.0, -0.0]
+size = [25.6, 25.6]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color60"
+image = "decals/MI_decal_color2.png"
+position = [182.5525, 0.5, -99.7147]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color61"
+image = "decals/MI_decal_color2.png"
+position = [181.7014, 0.5, -32.6]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color62"
+image = "decals/MI_decal_color5.png"
+position = [195.3167, 0.47, -57.9816]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color63"
+image = "decals/MI_decal_color7.png"
+position = [209.9305, 21.9086, -121.1904]
+normal = [1.0, 0.0, 0.0]
+size = [40.96, 40.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color64"
+image = "decals/MI_decal_color7.png"
+position = [209.9305, 21.1664, -122.8828]
+normal = [1.0, 0.0, 0.0]
+size = [40.96, 40.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color65"
+image = "decals/MI_decal_color7.png"
+position = [209.9305, -3.0175, -122.8828]
+normal = [1.0, 0.0, 0.0]
+size = [40.96, 40.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color66"
+image = "decals/MI_decal_color7.png"
+position = [159.8808, -3.0175, -122.8828]
+normal = [1.0, 0.0, 0.0]
+size = [40.96, 40.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color67"
+image = "decals/MI_decal_color7.png"
+position = [159.8876, 18.4673, -122.8828]
+normal = [-1.0, 0.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal_color68"
+image = "decals/MI_decal_color7.png"
+position = [159.8877, 17.3042, -121.9583]
+normal = [-1.0, 0.0, 0.0]
+size = [40.96, 40.96]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal_color1"
+image = "decals/MI_decal_color1.png"
+position = [179.4006, 0.5125, -199.6086]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color69"
+image = "decals/MI_decal_color1.png"
+position = [169.4006, 0.5125, -199.6085]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color70"
+image = "decals/MI_decal_color1.png"
+position = [159.4006, 0.5125, -199.6085]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color71"
+image = "decals/MI_decal_color1.png"
+position = [149.4009, 0.5125, -199.6085]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color72"
+image = "decals/MI_decal_color1.png"
+position = [139.4011, 0.5125, -199.6085]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color73"
+image = "decals/MI_decal_color1.png"
+position = [129.4011, 0.5125, -199.6085]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color74"
+image = "decals/MI_decal_color1.png"
+position = [119.4011, 0.5125, -199.6083]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color75"
+image = "decals/MI_decal_color1.png"
+position = [109.4011, 0.5125, -199.6084]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color76"
+image = "decals/MI_decal_color1.png"
+position = [99.4014, 0.5125, -199.6084]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color77"
+image = "decals/MI_decal_color1.png"
+position = [89.4014, 0.5125, -199.6084]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color78"
+image = "decals/MI_decal_color1.png"
+position = [79.4014, 0.5125, -199.6084]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color79"
+image = "decals/MI_decal_color1.png"
+position = [69.4014, 0.5125, -199.6084]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color80"
+image = "decals/MI_decal_color1.png"
+position = [59.4014, 0.5125, -199.6084]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color81"
+image = "decals/MI_decal_color1.png"
+position = [49.4017, 0.5125, -199.6084]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color82"
+image = "decals/MI_decal_color1.png"
+position = [39.4017, 0.5125, -199.6084]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color83"
+image = "decals/MI_decal_color1.png"
+position = [29.4017, 0.5125, -199.6084]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color84"
+image = "decals/MI_decal_color1.png"
+position = [19.4022, 0.5125, -199.6083]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color85"
+image = "decals/MI_decal_color1.png"
+position = [9.4022, 0.5125, -199.6083]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color86"
+image = "decals/MI_decal_color1.png"
+position = [-0.5983, 0.5125, -199.6077]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color87"
+image = "decals/MI_decal_color1.png"
+position = [-10.5978, 0.5125, -199.6083]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color88"
+image = "decals/MI_decal_color1.png"
+position = [-20.5978, 0.5125, -199.6082]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color89"
+image = "decals/MI_decal_color1.png"
+position = [-30.5978, 0.5125, -199.6082]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color90"
+image = "decals/MI_decal_color1.png"
+position = [-40.5978, 0.5125, -199.6082]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color91"
+image = "decals/MI_decal_color1.png"
+position = [-50.5978, 0.5125, -199.6083]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color92"
+image = "decals/MI_decal_color1.png"
+position = [-60.5978, 0.5125, -199.6082]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color93"
+image = "decals/MI_decal_color1.png"
+position = [-70.5978, 0.5125, -199.6082]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color94"
+image = "decals/MI_decal_color1.png"
+position = [-80.5978, 0.5125, -199.6082]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color95"
+image = "decals/MI_decal_color1.png"
+position = [-90.5972, 0.5125, -199.6082]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color96"
+image = "decals/MI_decal_color1.png"
+position = [-100.5972, 0.5125, -199.6082]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color97"
+image = "decals/MI_decal_color1.png"
+position = [-110.5972, 0.5125, -199.6081]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color98"
+image = "decals/MI_decal_color1.png"
+position = [-120.5972, 0.5125, -199.6081]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color99"
+image = "decals/MI_decal_color1.png"
+position = [-130.5972, 0.5125, -199.6081]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color100"
+image = "decals/MI_decal_color1.png"
+position = [-140.5961, 0.5125, -199.6081]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color101"
+image = "decals/MI_decal_color1.png"
+position = [-150.5961, 0.5125, -199.6081]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color102"
+image = "decals/MI_decal_color1.png"
+position = [-160.5961, 0.5125, -199.608]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color103"
+image = "decals/MI_decal_color1.png"
+position = [-170.5961, 0.5125, -199.608]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color104"
+image = "decals/MI_decal_color1.png"
+position = [-180.5961, 0.5125, -199.608]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color105"
+image = "decals/MI_decal_color1.png"
+position = [-190.5961, 0.5125, -199.608]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color106"
+image = "decals/MI_decal_color1.png"
+position = [-200.5961, 0.5125, -199.608]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color107"
+image = "decals/MI_decal_color1.png"
+position = [-210.5961, 0.5125, -199.6079]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color108"
+image = "decals/MI_decal_color1.png"
+position = [-220.5961, 0.5125, -199.608]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color109"
+image = "decals/MI_decal_color1.png"
+position = [-230.5961, 0.5125, -199.6079]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color110"
+image = "decals/MI_decal_color1.png"
+position = [-240.5961, 0.5125, -199.6079]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color111"
+image = "decals/MI_decal_color1.png"
+position = [-250.5961, 0.5125, -199.6079]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color112"
+image = "decals/MI_decal_color1.png"
+position = [-260.5961, 0.5125, -199.6079]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color113"
+image = "decals/MI_decal_color1.png"
+position = [-270.5961, 0.5125, -199.6079]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color114"
+image = "decals/MI_decal_color1.png"
+position = [-280.5961, 0.5125, -199.6079]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color115"
+image = "decals/MI_decal_color1.png"
+position = [-290.5961, 0.5125, -199.6078]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color116"
+image = "decals/MI_decal_color1.png"
+position = [-300.5961, 0.5125, -199.6078]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color117"
+image = "decals/MI_decal_color1.png"
+position = [-310.5961, 0.5125, -199.6078]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color118"
+image = "decals/MI_decal_color1.png"
+position = [-320.5961, 0.5125, -199.6078]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color119"
+image = "decals/MI_decal_color1.png"
+position = [-330.5959, 0.5125, -199.6078]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color120"
+image = "decals/MI_decal_color1.png"
+position = [-340.5959, 0.5125, -199.6078]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color121"
+image = "decals/MI_decal_color1.png"
+position = [-350.5959, 0.5125, -199.6078]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color122"
+image = "decals/MI_decal_color1.png"
+position = [-360.5948, 0.5125, -199.6077]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color123"
+image = "decals/MI_decal_color1.png"
+position = [-370.5948, 0.5125, -199.6077]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color124"
+image = "decals/MI_decal_color1.png"
+position = [-380.5948, 0.5125, -199.6077]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color125"
+image = "decals/MI_decal_color1.png"
+position = [-390.5948, 0.5125, -199.6077]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color126"
+image = "decals/MI_decal_color1.png"
+position = [-400.5948, 0.5125, -199.6077]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color127"
+image = "decals/MI_decal_color1.png"
+position = [-410.5948, 0.5125, -199.6077]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color128"
+image = "decals/MI_decal_color1.png"
+position = [-420.5948, 0.5125, -199.6077]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color129"
+image = "decals/MI_decal_color1.png"
+position = [-430.5948, 0.5125, -199.6076]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color130"
+image = "decals/MI_decal_color1.png"
+position = [-440.5948, 0.5125, -199.6076]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color131"
+image = "decals/MI_decal_color1.png"
+position = [-450.5948, 0.5125, -199.6076]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color132"
+image = "decals/MI_decal_color1.png"
+position = [-460.5948, 0.5125, -199.6076]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color133"
+image = "decals/MI_decal_color1.png"
+position = [-470.5927, 0.5125, -199.6076]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color134"
+image = "decals/MI_decal_color1.png"
+position = [-480.5927, 0.5125, -199.6076]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color135"
+image = "decals/MI_decal_color1.png"
+position = [-490.5927, 0.5125, -199.6075]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color136"
+image = "decals/MI_decal_color1.png"
+position = [-500.5927, 0.5125, -199.6075]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color137"
+image = "decals/MI_decal_color1.png"
+position = [-510.5927, 0.5125, -199.6075]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color138"
+image = "decals/MI_decal_color1.png"
+position = [-520.5927, 0.5125, -199.6075]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color139"
+image = "decals/MI_decal_color1.png"
+position = [-530.5927, 0.5125, -199.6075]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color140"
+image = "decals/MI_decal_color1.png"
+position = [-540.5927, 0.5125, -199.6075]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color141"
+image = "decals/MI_decal_color1.png"
+position = [-550.5927, 0.5125, -199.6074]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color142"
+image = "decals/MI_decal_color1.png"
+position = [-560.5927, 0.5125, -199.6074]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color143"
+image = "decals/MI_decal_color1.png"
+position = [-570.5927, 0.5125, -199.6074]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color144"
+image = "decals/MI_decal_color1.png"
+position = [-580.5927, 0.5125, -199.6074]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color145"
+image = "decals/MI_decal_color1.png"
+position = [-590.5927, 0.5125, -199.6073]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color146"
+image = "decals/MI_decal_color1.png"
+position = [-600.5927, 0.5125, -199.6074]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color147"
+image = "decals/MI_decal_color1.png"
+position = [-610.5927, 0.5125, -199.6073]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color148"
+image = "decals/MI_decal_color1.png"
+position = [-620.5927, 0.5125, -199.6073]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color149"
+image = "decals/MI_decal_color1.png"
+position = [-630.5927, 0.5125, -199.6073]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color150"
+image = "decals/MI_decal_color1.png"
+position = [-640.5927, 0.5125, -199.6073]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color151"
+image = "decals/MI_decal_color1.png"
+position = [-650.5927, 0.5125, -199.6073]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color152"
+image = "decals/MI_decal_color1.png"
+position = [-660.5912, 0.5125, -199.6073]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color153"
+image = "decals/MI_decal_color1.png"
+position = [-670.5912, 0.5125, -199.6073]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color154"
+image = "decals/MI_decal_color1.png"
+position = [-680.5912, 0.5125, -199.6072]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color155"
+image = "decals/MI_decal_color1.png"
+position = [-690.5912, 0.5125, -199.6072]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color156"
+image = "decals/MI_decal_color1.png"
+position = [-700.5912, 0.5125, -199.6072]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color157"
+image = "decals/MI_decal_color1.png"
+position = [-710.5912, 0.5125, -199.6072]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color228"
+image = "decals/MI_decal_color1.png"
+position = [379.3986, 0.5125, -199.609]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color229"
+image = "decals/MI_decal_color1.png"
+position = [369.3986, 0.5125, -199.6089]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color230"
+image = "decals/MI_decal_color1.png"
+position = [359.3986, 0.5125, -199.6089]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color231"
+image = "decals/MI_decal_color1.png"
+position = [349.3997, 0.5125, -199.6089]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color232"
+image = "decals/MI_decal_color1.png"
+position = [339.3997, 0.5125, -199.6089]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color233"
+image = "decals/MI_decal_color1.png"
+position = [329.3997, 0.5125, -199.6089]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color234"
+image = "decals/MI_decal_color1.png"
+position = [319.3995, 0.5125, -199.6088]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color235"
+image = "decals/MI_decal_color1.png"
+position = [309.3995, 0.5125, -199.6088]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color236"
+image = "decals/MI_decal_color1.png"
+position = [299.3995, 0.5125, -199.6088]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color237"
+image = "decals/MI_decal_color1.png"
+position = [289.3995, 0.5125, -199.6088]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color238"
+image = "decals/MI_decal_color1.png"
+position = [279.3995, 0.5125, -199.6088]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color239"
+image = "decals/MI_decal_color1.png"
+position = [269.4, 0.5125, -199.6088]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color240"
+image = "decals/MI_decal_color1.png"
+position = [259.4, 0.5125, -199.6087]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color241"
+image = "decals/MI_decal_color1.png"
+position = [249.4, 0.5125, -199.6087]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color242"
+image = "decals/MI_decal_color1.png"
+position = [239.4, 0.5125, -199.6087]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color243"
+image = "decals/MI_decal_color1.png"
+position = [229.4006, 0.5125, -199.6087]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color244"
+image = "decals/MI_decal_color1.png"
+position = [219.4006, 0.5125, -199.6086]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color245"
+image = "decals/MI_decal_color1.png"
+position = [209.4006, 0.5125, -199.6086]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color246"
+image = "decals/MI_decal_color1.png"
+position = [199.4006, 0.5125, -199.6086]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color247"
+image = "decals/MI_decal_color1.png"
+position = [189.4006, 0.5125, -199.6086]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 2.56]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color248"
+image = "decals/MI_decal_color1.png"
+position = [179.401, 0.5125, -190.0241]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color249"
+image = "decals/MI_decal_color1.png"
+position = [169.401, 0.5088, -190.024]
+normal = [-0.0, 1.0, 0.0032]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color250"
+image = "decals/MI_decal_color1.png"
+position = [159.401, 0.5088, -190.024]
+normal = [0.0, 1.0, 0.0032]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color251"
+image = "decals/MI_decal_color1.png"
+position = [149.4012, 0.5125, -190.024]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color252"
+image = "decals/MI_decal_color1.png"
+position = [139.4016, 0.5125, -190.024]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color253"
+image = "decals/MI_decal_color1.png"
+position = [129.4016, 0.5125, -190.024]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color254"
+image = "decals/MI_decal_color1.png"
+position = [119.4016, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color255"
+image = "decals/MI_decal_color1.png"
+position = [109.4016, 0.5125, -190.0239]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color256"
+image = "decals/MI_decal_color1.png"
+position = [99.4019, 0.5125, -190.0239]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color257"
+image = "decals/MI_decal_color1.png"
+position = [89.4019, 0.5125, -190.0239]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color258"
+image = "decals/MI_decal_color1.png"
+position = [79.4019, 0.5125, -190.0239]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color259"
+image = "decals/MI_decal_color1.png"
+position = [69.4019, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color260"
+image = "decals/MI_decal_color1.png"
+position = [59.4019, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color261"
+image = "decals/MI_decal_color1.png"
+position = [49.4021, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color262"
+image = "decals/MI_decal_color1.png"
+position = [39.4021, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color263"
+image = "decals/MI_decal_color1.png"
+position = [29.4021, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color264"
+image = "decals/MI_decal_color1.png"
+position = [19.4026, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color265"
+image = "decals/MI_decal_color1.png"
+position = [9.4026, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color266"
+image = "decals/MI_decal_color1.png"
+position = [-0.5979, 0.5125, -190.0232]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color267"
+image = "decals/MI_decal_color1.png"
+position = [-10.5974, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color268"
+image = "decals/MI_decal_color1.png"
+position = [-20.5974, 0.5125, -190.0237]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color269"
+image = "decals/MI_decal_color1.png"
+position = [-30.5974, 0.5125, -190.0237]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color270"
+image = "decals/MI_decal_color1.png"
+position = [-40.5974, 0.5125, -190.0237]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color271"
+image = "decals/MI_decal_color1.png"
+position = [-50.5974, 0.5125, -190.0238]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color272"
+image = "decals/MI_decal_color1.png"
+position = [-60.5974, 0.5125, -190.0237]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color273"
+image = "decals/MI_decal_color1.png"
+position = [-70.5974, 0.5125, -190.0237]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color274"
+image = "decals/MI_decal_color1.png"
+position = [-80.5974, 0.5125, -190.0237]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color275"
+image = "decals/MI_decal_color1.png"
+position = [-90.5968, 0.5125, -190.0237]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color276"
+image = "decals/MI_decal_color1.png"
+position = [-100.5968, 0.5125, -190.0236]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color277"
+image = "decals/MI_decal_color1.png"
+position = [-110.5968, 0.5125, -190.0236]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color278"
+image = "decals/MI_decal_color1.png"
+position = [-120.5968, 0.5125, -190.0236]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color279"
+image = "decals/MI_decal_color1.png"
+position = [-130.5968, 0.5125, -190.0236]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color280"
+image = "decals/MI_decal_color1.png"
+position = [-140.5957, 0.5125, -190.0236]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color281"
+image = "decals/MI_decal_color1.png"
+position = [-150.5957, 0.5125, -190.0236]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color282"
+image = "decals/MI_decal_color1.png"
+position = [-160.5957, 0.5125, -190.0235]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color283"
+image = "decals/MI_decal_color1.png"
+position = [-170.5957, 0.5125, -190.0235]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color284"
+image = "decals/MI_decal_color1.png"
+position = [-180.5957, 0.5125, -190.0235]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color285"
+image = "decals/MI_decal_color1.png"
+position = [-190.5957, 0.5125, -190.0235]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color286"
+image = "decals/MI_decal_color1.png"
+position = [-200.5957, 0.5125, -190.0235]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color287"
+image = "decals/MI_decal_color1.png"
+position = [-210.5957, 0.5125, -190.0234]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color288"
+image = "decals/MI_decal_color1.png"
+position = [-220.5957, 0.5125, -190.0234]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color289"
+image = "decals/MI_decal_color1.png"
+position = [-230.5957, 0.5125, -190.0234]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color290"
+image = "decals/MI_decal_color1.png"
+position = [-240.5957, 0.5125, -190.0234]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color291"
+image = "decals/MI_decal_color1.png"
+position = [-250.5957, 0.5125, -190.0234]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color292"
+image = "decals/MI_decal_color1.png"
+position = [-260.5957, 0.5125, -190.0233]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color293"
+image = "decals/MI_decal_color1.png"
+position = [-270.5957, 0.5125, -190.0234]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color294"
+image = "decals/MI_decal_color1.png"
+position = [-280.5957, 0.5125, -190.0233]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color295"
+image = "decals/MI_decal_color1.png"
+position = [-290.5957, 0.5125, -190.0233]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color296"
+image = "decals/MI_decal_color1.png"
+position = [-300.5957, 0.5125, -190.0233]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color297"
+image = "decals/MI_decal_color1.png"
+position = [-310.5957, 0.5125, -190.0233]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color298"
+image = "decals/MI_decal_color1.png"
+position = [-320.5957, 0.5125, -190.0233]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color299"
+image = "decals/MI_decal_color1.png"
+position = [-330.5965, 0.5125, -190.0233]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color300"
+image = "decals/MI_decal_color1.png"
+position = [-340.5965, 0.5125, -190.0233]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color301"
+image = "decals/MI_decal_color1.png"
+position = [-350.5965, 0.5125, -190.0232]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color302"
+image = "decals/MI_decal_color1.png"
+position = [-360.5954, 0.5125, -190.0232]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color303"
+image = "decals/MI_decal_color1.png"
+position = [-370.5954, 0.5125, -190.0232]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color304"
+image = "decals/MI_decal_color1.png"
+position = [-380.5954, 0.5125, -190.0232]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color305"
+image = "decals/MI_decal_color1.png"
+position = [-390.5954, 0.5125, -190.0232]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color306"
+image = "decals/MI_decal_color1.png"
+position = [-400.5954, 0.5125, -190.0232]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color307"
+image = "decals/MI_decal_color1.png"
+position = [-410.5954, 0.5125, -190.0232]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color308"
+image = "decals/MI_decal_color1.png"
+position = [-420.5954, 0.5125, -190.0231]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color309"
+image = "decals/MI_decal_color1.png"
+position = [-430.5954, 0.5125, -190.0231]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color310"
+image = "decals/MI_decal_color1.png"
+position = [-440.5954, 0.5125, -190.0231]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color311"
+image = "decals/MI_decal_color1.png"
+position = [-450.5954, 0.5125, -190.0231]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color312"
+image = "decals/MI_decal_color1.png"
+position = [-460.5954, 0.5125, -190.0231]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color313"
+image = "decals/MI_decal_color1.png"
+position = [-470.5932, 0.5125, -190.0231]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color314"
+image = "decals/MI_decal_color1.png"
+position = [-480.5932, 0.5125, -190.0231]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color315"
+image = "decals/MI_decal_color1.png"
+position = [-490.5932, 0.5125, -190.023]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color316"
+image = "decals/MI_decal_color1.png"
+position = [-500.5932, 0.5125, -190.023]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color317"
+image = "decals/MI_decal_color1.png"
+position = [-510.5932, 0.5125, -190.023]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color318"
+image = "decals/MI_decal_color1.png"
+position = [-520.5933, 0.5125, -190.023]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color319"
+image = "decals/MI_decal_color1.png"
+position = [-530.5933, 0.5125, -190.023]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color320"
+image = "decals/MI_decal_color1.png"
+position = [-540.5933, 0.5125, -190.0229]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color321"
+image = "decals/MI_decal_color1.png"
+position = [-550.5933, 0.5125, -190.0229]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color322"
+image = "decals/MI_decal_color1.png"
+position = [-560.5933, 0.5125, -190.0229]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color323"
+image = "decals/MI_decal_color1.png"
+position = [-570.5933, 0.5125, -190.0229]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color324"
+image = "decals/MI_decal_color1.png"
+position = [-580.5933, 0.5125, -190.0229]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color325"
+image = "decals/MI_decal_color1.png"
+position = [-590.5933, 0.5125, -190.0228]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color326"
+image = "decals/MI_decal_color1.png"
+position = [-600.5933, 0.5125, -190.0229]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color327"
+image = "decals/MI_decal_color1.png"
+position = [-610.5933, 0.5125, -190.0228]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color328"
+image = "decals/MI_decal_color1.png"
+position = [-620.5933, 0.5125, -190.0228]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color329"
+image = "decals/MI_decal_color1.png"
+position = [-630.5933, 0.5125, -190.0228]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color330"
+image = "decals/MI_decal_color1.png"
+position = [-640.5933, 0.5125, -190.0228]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color331"
+image = "decals/MI_decal_color1.png"
+position = [-650.5933, 0.5125, -190.0228]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color332"
+image = "decals/MI_decal_color1.png"
+position = [-660.5912, 0.5125, -190.0228]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color333"
+image = "decals/MI_decal_color1.png"
+position = [-670.5912, 0.5125, -190.0227]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color334"
+image = "decals/MI_decal_color1.png"
+position = [-680.5912, 0.5125, -190.0227]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color335"
+image = "decals/MI_decal_color1.png"
+position = [-690.5912, 0.5125, -190.0227]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color336"
+image = "decals/MI_decal_color1.png"
+position = [-700.5912, 0.5125, -190.0227]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color337"
+image = "decals/MI_decal_color1.png"
+position = [-710.5912, 0.5125, -190.0227]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color408"
+image = "decals/MI_decal_color1.png"
+position = [379.3981, 0.5125, -190.0244]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color409"
+image = "decals/MI_decal_color1.png"
+position = [369.3981, 0.5125, -190.0244]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color410"
+image = "decals/MI_decal_color1.png"
+position = [359.3981, 0.5125, -190.0244]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color411"
+image = "decals/MI_decal_color1.png"
+position = [349.3992, 0.5125, -190.0244]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color412"
+image = "decals/MI_decal_color1.png"
+position = [339.3992, 0.5125, -190.0243]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color413"
+image = "decals/MI_decal_color1.png"
+position = [329.3992, 0.5125, -190.0243]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color414"
+image = "decals/MI_decal_color1.png"
+position = [319.3999, 0.5125, -190.0243]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color415"
+image = "decals/MI_decal_color1.png"
+position = [309.3999, 0.5125, -190.0243]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color416"
+image = "decals/MI_decal_color1.png"
+position = [299.3999, 0.5125, -190.0243]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color417"
+image = "decals/MI_decal_color1.png"
+position = [289.3999, 0.5125, -190.0243]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color418"
+image = "decals/MI_decal_color1.png"
+position = [279.3999, 0.5125, -190.0243]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color419"
+image = "decals/MI_decal_color1.png"
+position = [269.4005, 0.5125, -190.0242]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color420"
+image = "decals/MI_decal_color1.png"
+position = [259.4005, 0.5125, -190.0242]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color421"
+image = "decals/MI_decal_color1.png"
+position = [249.4005, 0.5125, -190.0242]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color422"
+image = "decals/MI_decal_color1.png"
+position = [239.4005, 0.5125, -190.0242]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color423"
+image = "decals/MI_decal_color1.png"
+position = [229.401, 0.5125, -190.0241]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color424"
+image = "decals/MI_decal_color1.png"
+position = [219.401, 0.5125, -190.0241]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color425"
+image = "decals/MI_decal_color1.png"
+position = [209.401, 0.5125, -190.0241]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color426"
+image = "decals/MI_decal_color1.png"
+position = [199.401, 0.5125, -190.0241]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color427"
+image = "decals/MI_decal_color1.png"
+position = [189.401, 0.5125, -190.0241]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color608"
+image = "decals/MI_decal_color1.png"
+position = [183.446, 0.5125, -191.1791]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color609"
+image = "decals/MI_decal_color1.png"
+position = [173.446, 0.5125, -191.179]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color610"
+image = "decals/MI_decal_color1.png"
+position = [163.446, 0.5125, -191.179]
+normal = [0.0, 1.0, 0.0032]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color611"
+image = "decals/MI_decal_color1.png"
+position = [153.4463, 0.5125, -191.1791]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color612"
+image = "decals/MI_decal_color1.png"
+position = [143.4466, 0.5125, -191.179]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color613"
+image = "decals/MI_decal_color1.png"
+position = [133.4466, 0.5125, -191.179]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color614"
+image = "decals/MI_decal_color1.png"
+position = [123.4466, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color615"
+image = "decals/MI_decal_color1.png"
+position = [113.4466, 0.5125, -191.179]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color616"
+image = "decals/MI_decal_color1.png"
+position = [103.4469, 0.5125, -191.179]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color617"
+image = "decals/MI_decal_color1.png"
+position = [93.4469, 0.5125, -191.1789]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color618"
+image = "decals/MI_decal_color1.png"
+position = [83.4469, 0.5125, -191.1789]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color619"
+image = "decals/MI_decal_color1.png"
+position = [73.4469, 0.5125, -191.1789]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color620"
+image = "decals/MI_decal_color1.png"
+position = [63.4468, 0.5125, -191.1789]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color621"
+image = "decals/MI_decal_color1.png"
+position = [53.4471, 0.5125, -191.1789]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color622"
+image = "decals/MI_decal_color1.png"
+position = [43.4471, 0.5125, -191.1789]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color623"
+image = "decals/MI_decal_color1.png"
+position = [33.4471, 0.5125, -191.1789]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color624"
+image = "decals/MI_decal_color1.png"
+position = [23.4477, 0.5125, -191.1789]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color625"
+image = "decals/MI_decal_color1.png"
+position = [13.4477, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color626"
+image = "decals/MI_decal_color1.png"
+position = [3.4471, 0.5125, -191.1782]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color627"
+image = "decals/MI_decal_color1.png"
+position = [-6.5523, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color628"
+image = "decals/MI_decal_color1.png"
+position = [-16.5523, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color629"
+image = "decals/MI_decal_color1.png"
+position = [-26.5523, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color630"
+image = "decals/MI_decal_color1.png"
+position = [-36.5523, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color631"
+image = "decals/MI_decal_color1.png"
+position = [-46.5523, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color632"
+image = "decals/MI_decal_color1.png"
+position = [-56.5523, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color633"
+image = "decals/MI_decal_color1.png"
+position = [-66.5523, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color634"
+image = "decals/MI_decal_color1.png"
+position = [-76.5523, 0.5125, -191.1788]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color635"
+image = "decals/MI_decal_color1.png"
+position = [-86.5518, 0.5125, -191.1787]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color636"
+image = "decals/MI_decal_color1.png"
+position = [-96.5518, 0.5125, -191.1787]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color637"
+image = "decals/MI_decal_color1.png"
+position = [-106.5518, 0.5125, -191.1786]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color638"
+image = "decals/MI_decal_color1.png"
+position = [-116.5518, 0.5125, -191.1786]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color639"
+image = "decals/MI_decal_color1.png"
+position = [-126.5518, 0.5125, -191.1786]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color640"
+image = "decals/MI_decal_color1.png"
+position = [-136.5507, 0.5125, -191.1786]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color641"
+image = "decals/MI_decal_color1.png"
+position = [-146.5507, 0.5125, -191.1786]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color642"
+image = "decals/MI_decal_color1.png"
+position = [-156.5507, 0.5125, -191.1786]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color643"
+image = "decals/MI_decal_color1.png"
+position = [-166.5507, 0.5125, -191.1786]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color644"
+image = "decals/MI_decal_color1.png"
+position = [-176.5507, 0.5125, -191.1786]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color645"
+image = "decals/MI_decal_color1.png"
+position = [-186.5507, 0.5125, -191.1785]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color646"
+image = "decals/MI_decal_color1.png"
+position = [-196.5507, 0.5125, -191.1785]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color647"
+image = "decals/MI_decal_color1.png"
+position = [-206.5507, 0.5125, -191.1785]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color648"
+image = "decals/MI_decal_color1.png"
+position = [-216.5507, 0.5125, -191.1785]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color649"
+image = "decals/MI_decal_color1.png"
+position = [-226.5507, 0.5125, -191.1785]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color650"
+image = "decals/MI_decal_color1.png"
+position = [-236.5507, 0.5125, -191.1784]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color651"
+image = "decals/MI_decal_color1.png"
+position = [-246.5507, 0.5125, -191.1784]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color652"
+image = "decals/MI_decal_color1.png"
+position = [-256.5507, 0.5125, -191.1784]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color653"
+image = "decals/MI_decal_color1.png"
+position = [-266.5507, 0.5125, -191.1784]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color654"
+image = "decals/MI_decal_color1.png"
+position = [-276.5507, 0.5125, -191.1784]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color655"
+image = "decals/MI_decal_color1.png"
+position = [-286.5507, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color656"
+image = "decals/MI_decal_color1.png"
+position = [-296.5507, 0.5125, -191.1784]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color657"
+image = "decals/MI_decal_color1.png"
+position = [-306.5507, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color658"
+image = "decals/MI_decal_color1.png"
+position = [-316.5507, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color659"
+image = "decals/MI_decal_color1.png"
+position = [-326.5515, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color660"
+image = "decals/MI_decal_color1.png"
+position = [-336.5516, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color661"
+image = "decals/MI_decal_color1.png"
+position = [-346.5516, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color662"
+image = "decals/MI_decal_color1.png"
+position = [-356.5505, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color663"
+image = "decals/MI_decal_color1.png"
+position = [-366.5505, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color664"
+image = "decals/MI_decal_color1.png"
+position = [-376.5505, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color665"
+image = "decals/MI_decal_color1.png"
+position = [-386.5505, 0.5125, -191.1783]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color666"
+image = "decals/MI_decal_color1.png"
+position = [-396.5505, 0.5125, -191.1782]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color667"
+image = "decals/MI_decal_color1.png"
+position = [-406.5505, 0.5125, -191.1782]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color668"
+image = "decals/MI_decal_color1.png"
+position = [-416.5505, 0.5125, -191.1782]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color669"
+image = "decals/MI_decal_color1.png"
+position = [-426.5505, 0.5125, -191.1781]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color670"
+image = "decals/MI_decal_color1.png"
+position = [-436.5505, 0.5125, -191.1781]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color671"
+image = "decals/MI_decal_color1.png"
+position = [-446.5505, 0.5125, -191.1781]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color672"
+image = "decals/MI_decal_color1.png"
+position = [-456.5505, 0.5125, -191.1781]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color673"
+image = "decals/MI_decal_color1.png"
+position = [-466.5483, 0.5125, -191.1781]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color674"
+image = "decals/MI_decal_color1.png"
+position = [-476.5483, 0.5125, -191.1781]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color675"
+image = "decals/MI_decal_color1.png"
+position = [-486.5483, 0.5125, -191.1781]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color676"
+image = "decals/MI_decal_color1.png"
+position = [-496.5483, 0.5125, -191.178]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color677"
+image = "decals/MI_decal_color1.png"
+position = [-506.5483, 0.5125, -191.178]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color678"
+image = "decals/MI_decal_color1.png"
+position = [-516.5483, 0.5125, -191.178]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color679"
+image = "decals/MI_decal_color1.png"
+position = [-526.5483, 0.5125, -191.178]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color680"
+image = "decals/MI_decal_color1.png"
+position = [-536.5483, 0.5125, -191.178]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color681"
+image = "decals/MI_decal_color1.png"
+position = [-546.5483, 0.5125, -191.1779]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color682"
+image = "decals/MI_decal_color1.png"
+position = [-556.5483, 0.5125, -191.1779]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color683"
+image = "decals/MI_decal_color1.png"
+position = [-566.5483, 0.5125, -191.1779]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color684"
+image = "decals/MI_decal_color1.png"
+position = [-576.5483, 0.5125, -191.1779]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color685"
+image = "decals/MI_decal_color1.png"
+position = [-586.5483, 0.5125, -191.1779]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color686"
+image = "decals/MI_decal_color1.png"
+position = [-596.5483, 0.5125, -191.1779]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color687"
+image = "decals/MI_decal_color1.png"
+position = [-606.5483, 0.5125, -191.1779]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color688"
+image = "decals/MI_decal_color1.png"
+position = [-616.5483, 0.5125, -191.1778]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color689"
+image = "decals/MI_decal_color1.png"
+position = [-626.5483, 0.5125, -191.1778]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color690"
+image = "decals/MI_decal_color1.png"
+position = [-636.5483, 0.5125, -191.1778]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color691"
+image = "decals/MI_decal_color1.png"
+position = [-646.5483, 0.5125, -191.1778]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color692"
+image = "decals/MI_decal_color1.png"
+position = [-656.5464, 0.5125, -191.1778]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color693"
+image = "decals/MI_decal_color1.png"
+position = [-666.5464, 0.5125, -191.1778]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color694"
+image = "decals/MI_decal_color1.png"
+position = [-676.5464, 0.5125, -191.1777]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color695"
+image = "decals/MI_decal_color1.png"
+position = [-686.5464, 0.5125, -191.1777]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color696"
+image = "decals/MI_decal_color1.png"
+position = [-696.5464, 0.5125, -191.1777]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color697"
+image = "decals/MI_decal_color1.png"
+position = [-706.5464, 0.5125, -191.1777]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color768"
+image = "decals/MI_decal_color1.png"
+position = [383.443, 0.5125, -191.1795]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color769"
+image = "decals/MI_decal_color1.png"
+position = [373.443, 0.5125, -191.1795]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color770"
+image = "decals/MI_decal_color1.png"
+position = [363.443, 0.5125, -191.1794]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color771"
+image = "decals/MI_decal_color1.png"
+position = [353.4441, 0.5125, -191.1794]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color772"
+image = "decals/MI_decal_color1.png"
+position = [343.4441, 0.5125, -191.1794]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color773"
+image = "decals/MI_decal_color1.png"
+position = [333.4441, 0.5125, -191.1794]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color774"
+image = "decals/MI_decal_color1.png"
+position = [323.4449, 0.5125, -191.1793]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color775"
+image = "decals/MI_decal_color1.png"
+position = [313.4449, 0.5125, -191.1794]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color776"
+image = "decals/MI_decal_color1.png"
+position = [303.4449, 0.5125, -191.1794]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color777"
+image = "decals/MI_decal_color1.png"
+position = [293.4449, 0.5125, -191.1794]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color778"
+image = "decals/MI_decal_color1.png"
+position = [283.4449, 0.5125, -191.1793]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color779"
+image = "decals/MI_decal_color1.png"
+position = [273.4455, 0.5125, -191.1793]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color780"
+image = "decals/MI_decal_color1.png"
+position = [263.4455, 0.5125, -191.1792]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color781"
+image = "decals/MI_decal_color1.png"
+position = [253.4455, 0.5125, -191.1793]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color782"
+image = "decals/MI_decal_color1.png"
+position = [243.4455, 0.5125, -191.1792]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color783"
+image = "decals/MI_decal_color1.png"
+position = [233.446, 0.5125, -191.1792]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color784"
+image = "decals/MI_decal_color1.png"
+position = [223.446, 0.5125, -191.1792]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color785"
+image = "decals/MI_decal_color1.png"
+position = [213.446, 0.5125, -191.1791]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color786"
+image = "decals/MI_decal_color1.png"
+position = [203.446, 0.5125, -191.1791]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color787"
+image = "decals/MI_decal_color1.png"
+position = [193.446, 0.5125, -191.1792]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color788"
+image = "decals/MI_decal_color1.png"
+position = [179.4009, 0.5125, -207.9943]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color789"
+image = "decals/MI_decal_color1.png"
+position = [169.4009, 0.5125, -207.9941]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color790"
+image = "decals/MI_decal_color1.png"
+position = [159.4009, 0.5125, -207.9942]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color791"
+image = "decals/MI_decal_color1.png"
+position = [149.4012, 0.5125, -207.9942]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color792"
+image = "decals/MI_decal_color1.png"
+position = [139.4014, 0.5125, -207.9942]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color793"
+image = "decals/MI_decal_color1.png"
+position = [129.4014, 0.5125, -207.9942]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color794"
+image = "decals/MI_decal_color1.png"
+position = [119.4014, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color795"
+image = "decals/MI_decal_color1.png"
+position = [109.4014, 0.5125, -207.9941]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color796"
+image = "decals/MI_decal_color1.png"
+position = [99.4017, 0.5125, -207.9941]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color797"
+image = "decals/MI_decal_color1.png"
+position = [89.4017, 0.5125, -207.9941]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color798"
+image = "decals/MI_decal_color1.png"
+position = [79.4017, 0.5125, -207.9941]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color799"
+image = "decals/MI_decal_color1.png"
+position = [69.4017, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color800"
+image = "decals/MI_decal_color1.png"
+position = [59.4017, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color801"
+image = "decals/MI_decal_color1.png"
+position = [49.402, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color802"
+image = "decals/MI_decal_color1.png"
+position = [39.402, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color803"
+image = "decals/MI_decal_color1.png"
+position = [29.402, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color804"
+image = "decals/MI_decal_color1.png"
+position = [19.4025, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color805"
+image = "decals/MI_decal_color1.png"
+position = [9.4025, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color806"
+image = "decals/MI_decal_color1.png"
+position = [-0.598, 0.5125, -207.9934]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color807"
+image = "decals/MI_decal_color1.png"
+position = [-10.5975, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color808"
+image = "decals/MI_decal_color1.png"
+position = [-20.5975, 0.5125, -207.9939]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color809"
+image = "decals/MI_decal_color1.png"
+position = [-30.5975, 0.5125, -207.9939]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color810"
+image = "decals/MI_decal_color1.png"
+position = [-40.5975, 0.5125, -207.9939]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color811"
+image = "decals/MI_decal_color1.png"
+position = [-50.5975, 0.5125, -207.994]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color812"
+image = "decals/MI_decal_color1.png"
+position = [-60.5975, 0.5125, -207.9939]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color813"
+image = "decals/MI_decal_color1.png"
+position = [-70.5975, 0.5125, -207.9939]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color814"
+image = "decals/MI_decal_color1.png"
+position = [-80.5975, 0.5125, -207.9939]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color815"
+image = "decals/MI_decal_color1.png"
+position = [-90.5969, 0.5125, -207.9939]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color816"
+image = "decals/MI_decal_color1.png"
+position = [-100.5969, 0.5125, -207.9938]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color817"
+image = "decals/MI_decal_color1.png"
+position = [-110.5969, 0.5125, -207.9938]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color818"
+image = "decals/MI_decal_color1.png"
+position = [-120.5969, 0.5125, -207.9938]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color819"
+image = "decals/MI_decal_color1.png"
+position = [-130.5969, 0.5125, -207.9938]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color820"
+image = "decals/MI_decal_color1.png"
+position = [-140.5958, 0.5125, -207.9938]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color821"
+image = "decals/MI_decal_color1.png"
+position = [-150.5958, 0.5125, -207.9938]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color822"
+image = "decals/MI_decal_color1.png"
+position = [-160.5958, 0.5125, -207.9937]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color823"
+image = "decals/MI_decal_color1.png"
+position = [-170.5958, 0.5125, -207.9937]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color824"
+image = "decals/MI_decal_color1.png"
+position = [-180.5958, 0.5125, -207.9937]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color825"
+image = "decals/MI_decal_color1.png"
+position = [-190.5958, 0.5125, -207.9937]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color826"
+image = "decals/MI_decal_color1.png"
+position = [-200.5958, 0.5125, -207.9937]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color827"
+image = "decals/MI_decal_color1.png"
+position = [-210.5958, 0.5125, -207.9936]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color828"
+image = "decals/MI_decal_color1.png"
+position = [-220.5958, 0.5125, -207.9936]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color829"
+image = "decals/MI_decal_color1.png"
+position = [-230.5958, 0.5125, -207.9936]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color830"
+image = "decals/MI_decal_color1.png"
+position = [-240.5958, 0.5125, -207.9936]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color831"
+image = "decals/MI_decal_color1.png"
+position = [-250.5958, 0.5125, -207.9936]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color832"
+image = "decals/MI_decal_color1.png"
+position = [-260.5958, 0.5125, -207.9935]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color833"
+image = "decals/MI_decal_color1.png"
+position = [-270.5958, 0.5125, -207.9936]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color834"
+image = "decals/MI_decal_color1.png"
+position = [-280.5958, 0.5125, -207.9935]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color835"
+image = "decals/MI_decal_color1.png"
+position = [-290.5958, 0.5125, -207.9935]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color836"
+image = "decals/MI_decal_color1.png"
+position = [-300.5958, 0.5125, -207.9935]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color837"
+image = "decals/MI_decal_color1.png"
+position = [-310.5958, 0.5125, -207.9935]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color838"
+image = "decals/MI_decal_color1.png"
+position = [-320.5958, 0.5125, -207.9935]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color839"
+image = "decals/MI_decal_color1.png"
+position = [-330.5966, 0.5125, -207.9935]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color840"
+image = "decals/MI_decal_color1.png"
+position = [-340.5966, 0.5125, -207.9935]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color841"
+image = "decals/MI_decal_color1.png"
+position = [-350.5966, 0.5125, -207.9934]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color842"
+image = "decals/MI_decal_color1.png"
+position = [-360.5955, 0.5125, -207.9934]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color843"
+image = "decals/MI_decal_color1.png"
+position = [-370.5955, 0.5125, -207.9934]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color844"
+image = "decals/MI_decal_color1.png"
+position = [-380.5955, 0.5125, -207.9934]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color845"
+image = "decals/MI_decal_color1.png"
+position = [-390.5955, 0.5125, -207.9934]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color846"
+image = "decals/MI_decal_color1.png"
+position = [-400.5955, 0.5125, -207.9934]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color847"
+image = "decals/MI_decal_color1.png"
+position = [-410.5955, 0.5125, -207.9934]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color848"
+image = "decals/MI_decal_color1.png"
+position = [-420.5955, 0.5125, -207.9933]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color849"
+image = "decals/MI_decal_color1.png"
+position = [-430.5955, 0.5125, -207.9933]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color850"
+image = "decals/MI_decal_color1.png"
+position = [-440.5955, 0.5125, -207.9933]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color851"
+image = "decals/MI_decal_color1.png"
+position = [-450.5955, 0.5125, -207.9933]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color852"
+image = "decals/MI_decal_color1.png"
+position = [-460.5955, 0.5125, -207.9933]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color853"
+image = "decals/MI_decal_color1.png"
+position = [-470.5934, 0.5125, -207.9933]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color854"
+image = "decals/MI_decal_color1.png"
+position = [-480.5934, 0.5125, -207.9933]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color855"
+image = "decals/MI_decal_color1.png"
+position = [-490.5934, 0.5125, -207.9932]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color856"
+image = "decals/MI_decal_color1.png"
+position = [-500.5934, 0.5125, -207.9932]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color857"
+image = "decals/MI_decal_color1.png"
+position = [-510.5934, 0.5125, -207.9932]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color858"
+image = "decals/MI_decal_color1.png"
+position = [-520.5934, 0.5125, -207.9932]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color859"
+image = "decals/MI_decal_color1.png"
+position = [-530.5934, 0.5125, -207.9932]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color860"
+image = "decals/MI_decal_color1.png"
+position = [-540.5934, 0.5125, -207.9931]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color861"
+image = "decals/MI_decal_color1.png"
+position = [-550.5934, 0.5125, -207.9931]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color862"
+image = "decals/MI_decal_color1.png"
+position = [-560.5934, 0.5125, -207.9931]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color863"
+image = "decals/MI_decal_color1.png"
+position = [-570.5934, 0.5125, -207.9931]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color864"
+image = "decals/MI_decal_color1.png"
+position = [-580.5934, 0.5125, -207.9931]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color865"
+image = "decals/MI_decal_color1.png"
+position = [-590.5934, 0.5125, -207.993]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color866"
+image = "decals/MI_decal_color1.png"
+position = [-600.5934, 0.5125, -207.9931]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color867"
+image = "decals/MI_decal_color1.png"
+position = [-610.5934, 0.5125, -207.993]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color868"
+image = "decals/MI_decal_color1.png"
+position = [-620.5934, 0.5125, -207.993]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color869"
+image = "decals/MI_decal_color1.png"
+position = [-630.5934, 0.5125, -207.993]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color870"
+image = "decals/MI_decal_color1.png"
+position = [-640.5934, 0.5125, -207.993]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color871"
+image = "decals/MI_decal_color1.png"
+position = [-650.5934, 0.5125, -207.993]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color872"
+image = "decals/MI_decal_color1.png"
+position = [-660.5914, 0.5125, -207.993]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color873"
+image = "decals/MI_decal_color1.png"
+position = [-670.5914, 0.5125, -207.9929]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color874"
+image = "decals/MI_decal_color1.png"
+position = [-680.5914, 0.5125, -207.9929]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color875"
+image = "decals/MI_decal_color1.png"
+position = [-690.5914, 0.5125, -207.9929]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color876"
+image = "decals/MI_decal_color1.png"
+position = [-700.5914, 0.5125, -207.9929]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color877"
+image = "decals/MI_decal_color1.png"
+position = [-710.5914, 0.5125, -207.9929]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color948"
+image = "decals/MI_decal_color1.png"
+position = [379.3979, 0.5125, -207.9946]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color949"
+image = "decals/MI_decal_color1.png"
+position = [369.3979, 0.5125, -207.9946]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color950"
+image = "decals/MI_decal_color1.png"
+position = [359.3979, 0.5125, -207.9946]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color951"
+image = "decals/MI_decal_color1.png"
+position = [349.399, 0.5125, -207.9945]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color952"
+image = "decals/MI_decal_color1.png"
+position = [339.399, 0.5125, -207.9945]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color953"
+image = "decals/MI_decal_color1.png"
+position = [329.399, 0.5125, -207.9945]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color954"
+image = "decals/MI_decal_color1.png"
+position = [319.3998, 0.5125, -207.9945]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color955"
+image = "decals/MI_decal_color1.png"
+position = [309.3998, 0.5125, -207.9945]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color956"
+image = "decals/MI_decal_color1.png"
+position = [299.3998, 0.5125, -207.9945]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color957"
+image = "decals/MI_decal_color1.png"
+position = [289.3998, 0.5125, -207.9945]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color958"
+image = "decals/MI_decal_color1.png"
+position = [279.3998, 0.5125, -207.9945]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color959"
+image = "decals/MI_decal_color1.png"
+position = [269.4003, 0.5125, -207.9944]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color960"
+image = "decals/MI_decal_color1.png"
+position = [259.4003, 0.5125, -207.9944]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color961"
+image = "decals/MI_decal_color1.png"
+position = [249.4003, 0.5125, -207.9944]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color962"
+image = "decals/MI_decal_color1.png"
+position = [239.4003, 0.5125, -207.9944]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color963"
+image = "decals/MI_decal_color1.png"
+position = [229.4009, 0.5125, -207.9943]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color964"
+image = "decals/MI_decal_color1.png"
+position = [219.4009, 0.5125, -207.9943]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color965"
+image = "decals/MI_decal_color1.png"
+position = [209.4009, 0.5125, -207.9943]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color966"
+image = "decals/MI_decal_color1.png"
+position = [199.4009, 0.5125, -207.9943]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color967"
+image = "decals/MI_decal_color1.png"
+position = [189.4009, 0.5125, -207.9943]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color968"
+image = "decals/MI_decal_color1.png"
+position = [183.4459, 0.5125, -209.1493]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color969"
+image = "decals/MI_decal_color1.png"
+position = [173.4459, 0.5125, -209.1492]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color970"
+image = "decals/MI_decal_color1.png"
+position = [163.4459, 0.5125, -209.1492]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color971"
+image = "decals/MI_decal_color1.png"
+position = [153.4462, 0.5125, -209.1492]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color972"
+image = "decals/MI_decal_color1.png"
+position = [143.4465, 0.5125, -209.1492]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color973"
+image = "decals/MI_decal_color1.png"
+position = [133.4465, 0.5125, -209.1492]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color974"
+image = "decals/MI_decal_color1.png"
+position = [123.4465, 0.5125, -209.149]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color975"
+image = "decals/MI_decal_color1.png"
+position = [113.4465, 0.5125, -209.1491]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color976"
+image = "decals/MI_decal_color1.png"
+position = [103.4468, 0.5125, -209.1491]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color977"
+image = "decals/MI_decal_color1.png"
+position = [93.4468, 0.5125, -209.1491]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color978"
+image = "decals/MI_decal_color1.png"
+position = [83.4468, 0.5125, -209.1491]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color979"
+image = "decals/MI_decal_color1.png"
+position = [73.4468, 0.5125, -209.149]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color980"
+image = "decals/MI_decal_color1.png"
+position = [63.4468, 0.5125, -209.1491]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color981"
+image = "decals/MI_decal_color1.png"
+position = [53.447, 0.5125, -209.1491]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color982"
+image = "decals/MI_decal_color1.png"
+position = [43.447, 0.5125, -209.1491]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color983"
+image = "decals/MI_decal_color1.png"
+position = [33.447, 0.5125, -209.149]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color984"
+image = "decals/MI_decal_color1.png"
+position = [23.4476, 0.5125, -209.149]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color985"
+image = "decals/MI_decal_color1.png"
+position = [13.4475, 0.5125, -209.149]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color986"
+image = "decals/MI_decal_color1.png"
+position = [3.447, 0.5125, -209.1484]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color987"
+image = "decals/MI_decal_color1.png"
+position = [-6.5525, 0.5125, -209.149]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color988"
+image = "decals/MI_decal_color1.png"
+position = [-16.5525, 0.5125, -209.149]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color989"
+image = "decals/MI_decal_color1.png"
+position = [-26.5524, 0.5125, -209.149]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color990"
+image = "decals/MI_decal_color1.png"
+position = [-36.5524, 0.5125, -209.1489]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color991"
+image = "decals/MI_decal_color1.png"
+position = [-46.5524, 0.5125, -209.149]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color992"
+image = "decals/MI_decal_color1.png"
+position = [-56.5524, 0.5125, -209.1489]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color993"
+image = "decals/MI_decal_color1.png"
+position = [-66.5524, 0.5125, -209.1489]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color994"
+image = "decals/MI_decal_color1.png"
+position = [-76.5524, 0.5125, -209.1489]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color995"
+image = "decals/MI_decal_color1.png"
+position = [-86.5519, 0.5125, -209.1489]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color996"
+image = "decals/MI_decal_color1.png"
+position = [-96.5519, 0.5125, -209.1489]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color997"
+image = "decals/MI_decal_color1.png"
+position = [-106.5519, 0.5125, -209.1488]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color998"
+image = "decals/MI_decal_color1.png"
+position = [-116.5519, 0.5125, -209.1488]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color999"
+image = "decals/MI_decal_color1.png"
+position = [-126.5519, 0.5125, -209.1488]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1000"
+image = "decals/MI_decal_color1.png"
+position = [-136.5508, 0.5125, -209.1488]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1001"
+image = "decals/MI_decal_color1.png"
+position = [-146.5508, 0.5125, -209.1488]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1002"
+image = "decals/MI_decal_color1.png"
+position = [-156.5508, 0.5125, -209.1487]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1003"
+image = "decals/MI_decal_color1.png"
+position = [-166.5508, 0.5125, -209.1487]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1004"
+image = "decals/MI_decal_color1.png"
+position = [-176.5508, 0.5125, -209.1487]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1005"
+image = "decals/MI_decal_color1.png"
+position = [-186.5508, 0.5125, -209.1487]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1006"
+image = "decals/MI_decal_color1.png"
+position = [-196.5508, 0.5125, -209.1487]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1007"
+image = "decals/MI_decal_color1.png"
+position = [-206.5508, 0.5125, -209.1487]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1008"
+image = "decals/MI_decal_color1.png"
+position = [-216.5508, 0.5125, -209.1487]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1009"
+image = "decals/MI_decal_color1.png"
+position = [-226.5508, 0.5125, -209.1486]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1010"
+image = "decals/MI_decal_color1.png"
+position = [-236.5508, 0.5125, -209.1486]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1011"
+image = "decals/MI_decal_color1.png"
+position = [-246.5508, 0.5125, -209.1486]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1012"
+image = "decals/MI_decal_color1.png"
+position = [-256.5508, 0.5125, -209.1486]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1013"
+image = "decals/MI_decal_color1.png"
+position = [-266.5508, 0.5125, -209.1486]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1014"
+image = "decals/MI_decal_color1.png"
+position = [-276.5508, 0.5125, -209.1486]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1015"
+image = "decals/MI_decal_color1.png"
+position = [-286.5508, 0.5125, -209.1485]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1016"
+image = "decals/MI_decal_color1.png"
+position = [-296.5508, 0.5125, -209.1485]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1017"
+image = "decals/MI_decal_color1.png"
+position = [-306.5508, 0.5125, -209.1485]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1018"
+image = "decals/MI_decal_color1.png"
+position = [-316.5508, 0.5125, -209.1485]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1019"
+image = "decals/MI_decal_color1.png"
+position = [-326.5516, 0.5125, -209.1485]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1020"
+image = "decals/MI_decal_color1.png"
+position = [-336.5517, 0.5125, -209.1485]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1021"
+image = "decals/MI_decal_color1.png"
+position = [-346.5517, 0.5125, -209.1485]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1022"
+image = "decals/MI_decal_color1.png"
+position = [-356.5506, 0.5125, -209.1484]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1023"
+image = "decals/MI_decal_color1.png"
+position = [-366.5506, 0.5125, -209.1484]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1024"
+image = "decals/MI_decal_color1.png"
+position = [-376.5506, 0.5125, -209.1485]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1025"
+image = "decals/MI_decal_color1.png"
+position = [-386.5506, 0.5125, -209.1484]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1026"
+image = "decals/MI_decal_color1.png"
+position = [-396.5506, 0.5125, -209.1484]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1027"
+image = "decals/MI_decal_color1.png"
+position = [-406.5506, 0.5125, -209.1484]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1028"
+image = "decals/MI_decal_color1.png"
+position = [-416.5506, 0.5125, -209.1483]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1029"
+image = "decals/MI_decal_color1.png"
+position = [-426.5506, 0.5125, -209.1483]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1030"
+image = "decals/MI_decal_color1.png"
+position = [-436.5506, 0.5125, -209.1483]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1031"
+image = "decals/MI_decal_color1.png"
+position = [-446.5506, 0.5125, -209.1483]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1032"
+image = "decals/MI_decal_color1.png"
+position = [-456.5506, 0.5125, -209.1483]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1033"
+image = "decals/MI_decal_color1.png"
+position = [-466.5485, 0.5125, -209.1483]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1034"
+image = "decals/MI_decal_color1.png"
+position = [-476.5485, 0.5125, -209.1483]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1035"
+image = "decals/MI_decal_color1.png"
+position = [-486.5485, 0.5125, -209.1483]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1036"
+image = "decals/MI_decal_color1.png"
+position = [-496.5485, 0.5125, -209.1482]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1037"
+image = "decals/MI_decal_color1.png"
+position = [-506.5485, 0.5125, -209.1482]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1038"
+image = "decals/MI_decal_color1.png"
+position = [-516.5485, 0.5125, -209.1482]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1039"
+image = "decals/MI_decal_color1.png"
+position = [-526.5485, 0.5125, -209.1482]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1040"
+image = "decals/MI_decal_color1.png"
+position = [-536.5485, 0.5125, -209.1482]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1041"
+image = "decals/MI_decal_color1.png"
+position = [-546.5485, 0.5125, -209.1481]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1042"
+image = "decals/MI_decal_color1.png"
+position = [-556.5485, 0.5125, -209.1481]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1043"
+image = "decals/MI_decal_color1.png"
+position = [-566.5485, 0.5125, -209.1481]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1044"
+image = "decals/MI_decal_color1.png"
+position = [-576.5485, 0.5125, -209.1481]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1045"
+image = "decals/MI_decal_color1.png"
+position = [-586.5485, 0.5125, -209.148]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1046"
+image = "decals/MI_decal_color1.png"
+position = [-596.5485, 0.5125, -209.1481]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1047"
+image = "decals/MI_decal_color1.png"
+position = [-606.5485, 0.5125, -209.148]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1048"
+image = "decals/MI_decal_color1.png"
+position = [-616.5485, 0.5125, -209.148]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1049"
+image = "decals/MI_decal_color1.png"
+position = [-626.5485, 0.5125, -209.148]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1050"
+image = "decals/MI_decal_color1.png"
+position = [-636.5485, 0.5125, -209.148]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1051"
+image = "decals/MI_decal_color1.png"
+position = [-646.5485, 0.5125, -209.148]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1052"
+image = "decals/MI_decal_color1.png"
+position = [-656.5465, 0.5125, -209.148]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1053"
+image = "decals/MI_decal_color1.png"
+position = [-666.5465, 0.5125, -209.148]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1054"
+image = "decals/MI_decal_color1.png"
+position = [-676.5465, 0.5125, -209.1479]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1055"
+image = "decals/MI_decal_color1.png"
+position = [-686.5465, 0.5125, -209.1479]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1056"
+image = "decals/MI_decal_color1.png"
+position = [-696.5465, 0.5125, -209.1479]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1057"
+image = "decals/MI_decal_color1.png"
+position = [-706.5465, 0.5125, -209.1479]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1128"
+image = "decals/MI_decal_color1.png"
+position = [383.4428, 0.5125, -209.1497]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1129"
+image = "decals/MI_decal_color1.png"
+position = [373.4428, 0.5125, -209.1496]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1130"
+image = "decals/MI_decal_color1.png"
+position = [363.4428, 0.5125, -209.1496]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1131"
+image = "decals/MI_decal_color1.png"
+position = [353.4439, 0.5125, -209.1496]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1132"
+image = "decals/MI_decal_color1.png"
+position = [343.4439, 0.5125, -209.1496]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1133"
+image = "decals/MI_decal_color1.png"
+position = [333.4439, 0.5125, -209.1496]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1134"
+image = "decals/MI_decal_color1.png"
+position = [323.4448, 0.5125, -209.1495]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1135"
+image = "decals/MI_decal_color1.png"
+position = [313.4448, 0.5125, -209.1495]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1136"
+image = "decals/MI_decal_color1.png"
+position = [303.4448, 0.5125, -209.1495]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1137"
+image = "decals/MI_decal_color1.png"
+position = [293.4448, 0.5125, -209.1495]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1138"
+image = "decals/MI_decal_color1.png"
+position = [283.4448, 0.5125, -209.1495]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1139"
+image = "decals/MI_decal_color1.png"
+position = [273.4454, 0.5125, -209.1495]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1140"
+image = "decals/MI_decal_color1.png"
+position = [263.4454, 0.5125, -209.1494]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1141"
+image = "decals/MI_decal_color1.png"
+position = [253.4454, 0.5125, -209.1494]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1142"
+image = "decals/MI_decal_color1.png"
+position = [243.4454, 0.5125, -209.1494]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1143"
+image = "decals/MI_decal_color1.png"
+position = [233.4459, 0.5125, -209.1494]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1144"
+image = "decals/MI_decal_color1.png"
+position = [223.4459, 0.5125, -209.1493]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1145"
+image = "decals/MI_decal_color1.png"
+position = [213.4459, 0.5125, -209.1493]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1146"
+image = "decals/MI_decal_color1.png"
+position = [203.4459, 0.5125, -209.1493]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color1147"
+image = "decals/MI_decal_color1.png"
+position = [193.4459, 0.5125, -209.1494]
+normal = [-0.0, 1.0, -0.0]
+size = [1.536, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color428"
+image = "decals/MI_decal_color5.png"
+position = [180.2344, 0.47, -155.5674]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color429"
+image = "decals/MI_decal_color2.png"
+position = [183.0679, 0.5001, -160.4432]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color430"
+image = "decals/MI_decal_color5.png"
+position = [186.5079, 0.5051, -187.0357]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color431"
+image = "decals/MI_decal_color8.png"
+position = [186.5079, 0.5001, -143.7821]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color432"
+image = "decals/MI_decal_color1.png"
+position = [191.5001, 0.5, -62.5188]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color433"
+image = "decals/MI_decal_color1.png"
+position = [178.4967, 0.5, -62.5188]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color434"
+image = "decals/MI_decal_color1.png"
+position = [191.5001, 0.5, -18.9831]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color435"
+image = "decals/MI_decal_color1.png"
+position = [178.4967, 0.5, -18.9831]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color436"
+image = "decals/MI_decal_color1.png"
+position = [145.1687, 0.5, -11.2618]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 75.7541]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color437"
+image = "decals/MI_decal_color1.png"
+position = [129.4995, 0.5, -90.2754]
+normal = [0.0, 1.0, -0.0]
+size = [5.1493, 41.0578]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color438"
+image = "decals/MI_decal_color1.png"
+position = [162.9233, 0.5, -90.2754]
+normal = [0.0, 1.0, -0.0]
+size = [5.1493, 35.3761]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color439"
+image = "decals/MI_decal_color1.png"
+position = [129.4995, 0.5, -45.0534]
+normal = [0.0, 1.0, -0.0]
+size = [5.1493, 41.0578]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color440"
+image = "decals/MI_decal_color1.png"
+position = [162.9233, 0.5, -45.0534]
+normal = [0.0, 1.0, -0.0]
+size = [5.1493, 35.3761]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color441"
+image = "decals/MI_decal_color1.png"
+position = [156.9807, 0.5, -70.8235]
+normal = [0.0, 1.0, -0.0]
+size = [32.0358, 10.8821]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color442"
+image = "decals/MI_decal_color1.png"
+position = [140.9233, 0.5, -101.1754]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color443"
+image = "decals/MI_decal_color1.png"
+position = [158.2233, 0.5, -101.1754]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color444"
+image = "decals/MI_decal_color1.png"
+position = [158.2233, 0.5, -93.5754]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color445"
+image = "decals/MI_decal_color1.png"
+position = [141.4233, 0.5, -93.5754]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color446"
+image = "decals/MI_decal_color1.png"
+position = [162.9233, 0.5, -39.2534]
+normal = [0.0, 1.0, -0.0]
+size = [5.1493, 35.3761]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color447"
+image = "decals/MI_decal_color1.png"
+position = [131.8233, 0.5, -39.2533]
+normal = [0.0, 1.0, -0.0]
+size = [5.1493, 35.3761]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color448"
+image = "decals/MI_decal_color1.png"
+position = [171.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color449"
+image = "decals/MI_decal_color1.png"
+position = [166.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color450"
+image = "decals/MI_decal_color1.png"
+position = [161.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color451"
+image = "decals/MI_decal_color1.png"
+position = [156.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color452"
+image = "decals/MI_decal_color1.png"
+position = [151.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color453"
+image = "decals/MI_decal_color1.png"
+position = [146.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color454"
+image = "decals/MI_decal_color1.png"
+position = [141.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color455"
+image = "decals/MI_decal_color1.png"
+position = [136.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color456"
+image = "decals/MI_decal_color1.png"
+position = [131.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color457"
+image = "decals/MI_decal_color1.png"
+position = [126.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color458"
+image = "decals/MI_decal_color1.png"
+position = [121.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color459"
+image = "decals/MI_decal_color1.png"
+position = [116.8, 0.5, -26.0]
+normal = [0.0, 1.0, -0.0]
+size = [1.828, 3.335]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color460"
+image = "decals/MI_decal_color1.png"
+position = [111.5967, 0.5, -30.5831]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color461"
+image = "decals/MI_decal_color4.png"
+position = [155.6, 0.5, -21.5]
+normal = [0.0, 1.0, -0.0]
+size = [20.6908, 20.6908]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color462"
+image = "decals/MI_decal_color2.png"
+position = [139.5137, 0.5, -30.1417]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -140.0
+
+[[decal]]
+name = "MI_decal_color463"
+image = "decals/MI_decal_color2.png"
+position = [120.88, 0.5, -30.0519]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -100.0
+
+[[decal]]
+name = "MI_decal_color464"
+image = "decals/MI_decal_color2.png"
+position = [87.9749, 0.4966, -47.6489]
+normal = [0.0023, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color465"
+image = "decals/MI_decal_color2.png"
+position = [87.9749, 0.496, -3.9818]
+normal = [0.0013, 1.0, 0.0]
+size = [76.8, 76.8]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color466"
+image = "decals/MI_decal_color1.png"
+position = [105.9613, 0.5, -93.5753]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color467"
+image = "decals/MI_decal_color1.png"
+position = [105.9613, 0.5, -96.3039]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color468"
+image = "decals/MI_decal_color1.png"
+position = [113.0148, 0.5, -99.222]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color469"
+image = "decals/MI_decal_color1.png"
+position = [104.284, 0.5, -100.6302]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color470"
+image = "decals/MI_decal_color1.png"
+position = [99.1443, 0.5, -100.6302]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color471"
+image = "decals/MI_decal_color1.png"
+position = [105.9613, 0.5, -107.6117]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color472"
+image = "decals/MI_decal_color1.png"
+position = [105.9613, 0.5, -110.0693]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color473"
+image = "decals/MI_decal_color4.png"
+position = [110.8241, 0.5, -93.669]
+normal = [0.0, 1.0, -0.0]
+size = [25.6, 25.6]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color474"
+image = "decals/MI_decal_color4.png"
+position = [101.6564, 0.5, -96.415]
+normal = [0.0, 1.0, -0.0]
+size = [25.6, 25.6]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color475"
+image = "decals/MI_decal_color4.png"
+position = [101.6564, 0.479, -107.784]
+normal = [0.0, -1.0, 0.0]
+size = [25.6, 25.6]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal_color476"
+image = "decals/MI_decal_color5.png"
+position = [111.1383, 0.5, -101.1909]
+normal = [0.0, 1.0, -0.0]
+size = [15.36, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color477"
+image = "decals/MI_decal_color5.png"
+position = [98.7274, 0.4999, -95.4783]
+normal = [-0.0136, 0.9998, 0.0136]
+size = [15.36, 15.36]
+turn_deg = -90.01
+
+[[decal]]
+name = "MI_decal_color478"
+image = "decals/MI_decal_color5.png"
+position = [98.7274, 0.5, -108.7371]
+normal = [0.0, 1.0, -0.0]
+size = [15.36, 15.36]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color479"
+image = "decals/MI_decal_color1.png"
+position = [104.9351, 0.5, -24.7097]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 33.3412]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color480"
+image = "decals/MI_decal_color1.png"
+position = [95.633, 0.4991, -24.7097]
+normal = [0.0, 1.0, 0.0013]
+size = [2.7478, 33.3412]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color481"
+image = "decals/MI_decal_color1.png"
+position = [90.3216, 0.5, -30.4482]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 33.3412]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color482"
+image = "decals/MI_decal_color1.png"
+position = [90.3216, 0.5, -15.9894]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 33.3412]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color483"
+image = "decals/MI_decal_color6.png"
+position = [116.5199, 0.5, -26.1929]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 20.619]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color484"
+image = "decals/MI_decal_color6.png"
+position = [108.5954, 0.5, -26.1929]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 20.619]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color485"
+image = "decals/MI_decal_color6.png"
+position = [101.2207, 0.5, -26.1929]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 20.619]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color486"
+image = "decals/MI_decal_color6.png"
+position = [124.269, 0.5, -14.224]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 20.619]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color487"
+image = "decals/MI_decal_color6.png"
+position = [168.0481, 0.5, -14.224]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 20.619]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color488"
+image = "decals/MI_decal_color6.png"
+position = [124.269, 0.5, -35.9111]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 20.619]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color489"
+image = "decals/MI_decal_color6.png"
+position = [168.0481, 0.5, -35.9111]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 20.619]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color490"
+image = "decals/MI_decal_color8.png"
+position = [157.6686, 0.4986, -113.8817]
+normal = [-0.0013, 1.0, 0.0013]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color491"
+image = "decals/MI_decal_color8.png"
+position = [171.6762, 0.5, -48.0199]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color492"
+image = "decals/MI_decal_color8.png"
+position = [134.8899, 0.5, -24.8197]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color493"
+image = "decals/MI_decal_color8.png"
+position = [102.0787, 0.5, -30.2538]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color494"
+image = "decals/MI_decal_color8.png"
+position = [68.65, 0.5, -19.8488]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color495"
+image = "decals/MI_decal_color8.png"
+position = [201.5052, 0.5, -6.1898]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color496"
+image = "decals/MI_decal_color8.png"
+position = [202.2883, 0.5, -111.5846]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color497"
+image = "decals/MI_decal_color1.png"
+position = [172.0423, 0.5, -108.7445]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color498"
+image = "decals/MI_decal_color1.png"
+position = [197.0905, 0.5, -108.7445]
+normal = [0.0, 1.0, -0.0]
+size = [2.7478, 47.1035]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color499"
+image = "decals/MI_decal_color9.png"
+position = [181.066, 0.5, -24.8193]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 28.2844]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color500"
+image = "decals/MI_decal_color9.png"
+position = [181.066, 0.5, 3.8589]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 28.2844]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color501"
+image = "decals/MI_decal_color6.png"
+position = [182.9541, 0.5, -124.8992]
+normal = [0.0, 1.0, -0.0]
+size = [6.354, 53.0323]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color502"
+image = "decals/MI_decal_color6.png"
+position = [182.9541, 0.5, -117.5489]
+normal = [0.0, 1.0, -0.0]
+size = [6.354, 53.0323]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color503"
+image = "decals/MI_decal_color9.png"
+position = [102.3026, 0.5, -108.7403]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 28.2844]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_color504"
+image = "decals/MI_decal_color9.png"
+position = [102.3026, 0.5, -93.8612]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 28.2844]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_color505"
+image = "decals/MI_decal_color9.png"
+position = [71.1228, 0.5, -37.5826]
+normal = [0.0, 1.0, -0.0]
+size = [3.2478, 20.619]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color506"
+image = "decals/MI_decal_color9.png"
+position = [83.4285, 0.5, -18.1119]
+normal = [0.0, 1.0, -0.0]
+size = [3.2478, 20.619]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color507"
+image = "decals/MI_decal_color6.png"
+position = [182.9541, 0.5, -117.5489]
+normal = [0.0, 1.0, -0.0]
+size = [6.354, 53.0323]
+turn_deg = -90.0
+
+[[decal]]
+name = "T_decal_water"
+image = "decals/MI_decal_water.png"
+position = [159.6452, 11.0667, -34.486]
+normal = [0.0, -0.3827, 0.9239]
+size = [5.12, 5.12]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal_Caution"
+image = "decals/MI_decal_Caution.png"
+position = [150.8637, 9.8834, -48.4254]
+normal = [0.0, -0.2334, -0.9724]
+size = [5.12, 5.12]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal_Caution2"
+image = "decals/MI_starship_factory.png"
+position = [188.3902, 9.8834, -48.4254]
+normal = [0.0, -0.2334, -0.9724]
+size = [15.36, 15.36]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_starship_factory"
+image = "decals/MI_starship_factory1.png"
+position = [184.7288, 0.5, -118.6137]
+normal = [0.0, 1.0, -0.0]
+size = [15.36, 15.36]
+turn_deg = -0.0
+
+[[decal]]
+name = "MI_decal_color508"
+image = "decals/MI_decal_color1.png"
+position = [170.4868, 1.5, -175.4802]
+normal = [0.0, 1.0, 0.0]
+size = [5.12, 3.3032]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color509"
+image = "decals/MI_decal_color1.png"
+position = [174.2251, 1.5, -175.4802]
+normal = [0.0, 1.0, 0.0]
+size = [5.12, 3.3032]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color510"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5051, -187.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color511"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5001, -177.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color512"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5001, -172.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color513"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5001, -167.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color514"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5051, -182.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color515"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5001, -157.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color516"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5001, -152.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color517"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5001, -147.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color518"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5001, -162.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color519"
+image = "decals/MI_decal_color5.png"
+position = [196.1309, 0.5, -160.8643]
+normal = [-0.0, -1.0, 0.0]
+size = [40.96, 40.96]
+turn_deg = -0.68
+
+[[decal]]
+name = "MI_decal_color520"
+image = "decals/MI_decal_color5.png"
+position = [186.2843, 0.5, -78.6876]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color521"
+image = "decals/MI_decal_color3.png"
+position = [192.9689, 0.5, -17.805]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color522"
+image = "decals/MI_decal_color3.png"
+position = [198.1328, 0.5, -17.805]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color523"
+image = "decals/MI_decal_color3.png"
+position = [203.0596, 0.499, -17.805]
+normal = [0.0023, 1.0, -0.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color524"
+image = "decals/MI_decal_color6.png"
+position = [182.9541, 0.5, -107.5673]
+normal = [0.0, 1.0, -0.0]
+size = [6.354, 53.0323]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color525"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5001, -142.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color526"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5051, -137.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color527"
+image = "decals/MI_decal_color1.png"
+position = [185.3395, 0.5051, -132.0477]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color528"
+image = "decals/MI_decal_color1.png"
+position = [90.9613, 0.5, -93.5752]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color529"
+image = "decals/MI_decal_color1.png"
+position = [90.9613, 0.5, -96.3039]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color530"
+image = "decals/MI_decal_color1.png"
+position = [98.0148, 0.5, -99.222]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color531"
+image = "decals/MI_decal_color1.png"
+position = [89.284, 0.5, -100.6302]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color532"
+image = "decals/MI_decal_color1.png"
+position = [84.1443, 0.5, -100.6301]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color533"
+image = "decals/MI_decal_color1.png"
+position = [90.9613, 0.5, -107.6117]
+normal = [0.0, 1.0, -0.0]
+size = [1.5469, 16.0212]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color534"
+image = "decals/MI_decal_color5.png"
+position = [85.6202, 0.5, -94.6614]
+normal = [0.0, 1.0, -0.0]
+size = [15.36, 15.36]
+turn_deg = 180.0
+
+[[decal]]
+name = "MI_decal_color535"
+image = "decals/MI_decal_color9.png"
+position = [70.0133, 0.5, -95.3757]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 28.2844]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_color536"
+image = "decals/MI_decal_color9.png"
+position = [70.0133, 0.5, -106.743]
+normal = [0.0, 1.0, -0.0]
+size = [5.12, 28.2844]
+turn_deg = 90.0
+
+[[decal]]
+name = "MI_decal_color537"
+image = "decals/MI_decal_color5.png"
+position = [60.5565, 0.47, -101.7566]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = -2.65
+
+[[decal]]
+name = "MI_decal_color538"
+image = "decals/MI_decal_color6.png"
+position = [20.5541, 0.5, -80.8673]
+normal = [0.0, 1.0, -0.0]
+size = [6.354, 53.0323]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color539"
+image = "decals/MI_decal_color6.png"
+position = [20.5541, 0.5, -58.0673]
+normal = [0.0, 1.0, -0.0]
+size = [6.354, 53.0323]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color540"
+image = "decals/MI_decal_color6.png"
+position = [20.5541, 0.5, -39.0673]
+normal = [0.0, 1.0, -0.0]
+size = [6.354, 53.0323]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color541"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 46.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color542"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 56.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color543"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 61.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color544"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 66.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color545"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 51.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color546"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 76.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color547"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 81.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color548"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 86.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color549"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 71.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color550"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 91.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color551"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 96.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color552"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 101.1907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color553"
+image = "decals/MI_decal_color5.png"
+position = [190.0458, 0.47, 40.9128]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color554"
+image = "decals/MI_decal_color2.png"
+position = [192.8793, 0.5, 36.0369]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color555"
+image = "decals/MI_decal_color8.png"
+position = [196.3193, 0.4976, 52.698]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color556"
+image = "decals/MI_decal_color5.png"
+position = [187.804, 0.47, 69.6885]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color557"
+image = "decals/MI_decal_color2.png"
+position = [190.6375, 0.4976, 64.8127]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color558"
+image = "decals/MI_decal_color8.png"
+position = [194.0775, 0.4976, 81.4738]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color559"
+image = "decals/MI_decal_color5.png"
+position = [186.8424, 0.47, 106.0104]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color560"
+image = "decals/MI_decal_color2.png"
+position = [189.6759, 0.4976, 101.1345]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color561"
+image = "decals/MI_decal_color8.png"
+position = [193.1159, 0.4976, 117.7957]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color562"
+image = "decals/MI_decal_color5.png"
+position = [189.3651, 0.47, 131.8521]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color563"
+image = "decals/MI_decal_color2.png"
+position = [192.1986, 0.4976, 126.9761]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color564"
+image = "decals/MI_decal_color8.png"
+position = [195.6385, 0.4976, 143.6373]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color565"
+image = "decals/MI_decal_color5.png"
+position = [189.3651, 0.47, 160.5099]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color566"
+image = "decals/MI_decal_color2.png"
+position = [192.1986, 0.4976, 155.6341]
+normal = [0.0, 1.0, -0.0]
+size = [76.8, 76.8]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color567"
+image = "decals/MI_decal_color8.png"
+position = [195.6385, 0.4976, 172.2952]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color568"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 106.6907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color569"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 116.6907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color570"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 121.6907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color571"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 126.6907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color572"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 111.6907]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color573"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 136.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color574"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 141.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color575"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 146.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color576"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 131.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color577"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 151.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color578"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 156.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color579"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 161.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color580"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 166.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color581"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 176.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color582"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 181.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color583"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 186.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color584"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 171.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color585"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 196.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color586"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 201.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color587"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 206.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color588"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 191.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color589"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 211.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color590"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 216.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color591"
+image = "decals/MI_decal_color1.png"
+position = [190.2377, 0.4976, 221.6908]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color592"
+image = "decals/MI_decal_color6.png"
+position = [188.6601, 0.5, 30.8725]
+normal = [0.0, 1.0, -0.0]
+size = [14.6685, 45.7745]
+turn_deg = -90.0
+
+[[decal]]
+name = "MI_decal_color593"
+image = "decals/MI_decal_color9.png"
+position = [167.3593, 0.5, -4.0082]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color594"
+image = "decals/MI_decal_color9.png"
+position = [162.3593, 0.5, -4.0082]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color595"
+image = "decals/MI_decal_color9.png"
+position = [157.3593, 0.5, -4.0082]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color596"
+image = "decals/MI_decal_color9.png"
+position = [152.3593, 0.4941, -4.0082]
+normal = [0.0028, 1.0, 0.0005]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color597"
+image = "decals/MI_decal_color9.png"
+position = [147.3593, 0.5, -4.0082]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color598"
+image = "decals/MI_decal_color9.png"
+position = [142.3593, 0.5, -4.0082]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color599"
+image = "decals/MI_decal_color9.png"
+position = [137.3593, 0.5, -4.0082]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color600"
+image = "decals/MI_decal_color9.png"
+position = [132.3593, 0.5, -4.0082]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color601"
+image = "decals/MI_decal_color9.png"
+position = [127.3593, 0.5, -4.0082]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color602"
+image = "decals/MI_decal_color9.png"
+position = [122.3593, 0.5, -4.0082]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color603"
+image = "decals/MI_decal_color9.png"
+position = [167.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color604"
+image = "decals/MI_decal_color9.png"
+position = [162.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color605"
+image = "decals/MI_decal_color9.png"
+position = [157.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color606"
+image = "decals/MI_decal_color9.png"
+position = [152.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color607"
+image = "decals/MI_decal_color9.png"
+position = [147.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1148"
+image = "decals/MI_decal_color9.png"
+position = [142.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1149"
+image = "decals/MI_decal_color9.png"
+position = [137.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1150"
+image = "decals/MI_decal_color9.png"
+position = [132.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1151"
+image = "decals/MI_decal_color9.png"
+position = [127.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1152"
+image = "decals/MI_decal_color9.png"
+position = [122.3593, 0.5, 13.8047]
+normal = [0.0, 1.0, -0.0]
+size = [0.3502, 8.96]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1153"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -125.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1154"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -115.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1155"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -110.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1156"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -105.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1157"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -120.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1158"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -95.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1159"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -90.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1160"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -85.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1161"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -100.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1162"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -80.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1163"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -75.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1164"
+image = "decals/MI_decal_color1.png"
+position = [185.3527, 0.5, -70.5221]
+normal = [0.0, 1.0, -0.0]
+size = [1.9456, 3.3408]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1165"
+image = "decals/MI_decal_color8.png"
+position = [8.6785, 0.5, -23.7133]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color1166"
+image = "decals/MI_decal_color8.png"
+position = [45.6547, 0.5, 15.5196]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color1167"
+image = "decals/MI_decal_color8.png"
+position = [-3.4314, 0.5, -20.3144]
+normal = [0.0, 1.0, -0.0]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[decal]]
+name = "MI_decal_color1168"
+image = "decals/MI_decal_color1.png"
+position = [140.9539, 0.5, -70.8235]
+normal = [0.0, 1.0, -0.0]
+size = [32.0358, 10.8821]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color1169"
+image = "decals/MI_decal_color8.png"
+position = [110.5517, 0.4891, -55.771]
+normal = [-0.0044, 1.0, 0.0001]
+size = [40.96, 40.96]
+turn_deg = 0.68
+
+[[light]]
+name = "RectLight5_LightComponent0"
+kind = "area"
+position = [4.0387, 7.6, -71.2627]
+color = [1.0, 1.0, 1.0]
+lumens = 1945195.337
+shadows = true
+range = 17.02
+look_at = [4.0387, 6.6, -71.2627]
+size = [16.1743, 0.64]
+
+[[light]]
+name = "RectLight6_LightComponent0"
+kind = "area"
+position = [206.0302, 4.0686, -90.6381]
+color = [1.0, 1.0, 1.0]
+lumens = 417204.225
+shadows = false
+range = 8.0
+look_at = [206.0302, 3.0686, -90.6381]
+size = [7.8961, 0.64]
+
+[[light]]
+name = "RectLight8_LightComponent0"
+kind = "area"
+position = [148.4, 2.9, -108.434]
+color = [1.0, 0.9015, 0.8371]
+lumens = 253364.89
+shadows = true
+range = 10.493
+look_at = [148.4, 1.9, -108.434]
+size = [0.64, 11.1727]
+
+[[light]]
+name = "RectLight10_LightComponent0"
+kind = "area"
+position = [172.3989, 3.0276, -93.1593]
+color = [1.0, 0.1427, 0.0]
+lumens = 539358.431
+shadows = true
+range = 10.0
+look_at = [172.3989, 2.0276, -93.1593]
+size = [0.64, 4.5411]
+
+[[light]]
+night = true
+name = "SM_street_lamp3_SpotLight"
+kind = "spot"
+position = [180.2645, 7.5468, -186.8082]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [180.2645, 6.5468, -186.8082]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "SM_street_lamp2_SpotLight"
+kind = "spot"
+position = [180.2645, 7.5468, -165.2385]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [180.2645, 6.5468, -165.2385]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "SM_street_lamp_SpotLight"
+kind = "spot"
+position = [180.2645, 7.5468, -145.1847]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [180.2645, 6.5468, -145.1847]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "SM_street_lamp4_SpotLight"
+kind = "spot"
+position = [190.6372, 7.5468, -145.1847]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [190.6372, 6.5468, -145.1847]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "SM_street_lamp5_SpotLight"
+kind = "spot"
+position = [190.6372, 7.5468, -166.7543]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [190.6372, 6.5468, -166.7543]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "SM_street_lamp6_SpotLight"
+kind = "spot"
+position = [190.6372, 7.5468, -186.8082]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [190.6372, 6.5468, -186.8082]
+cone_deg = 36.416
+
+[[light]]
+name = "PointLight_LightComponent0"
+kind = "point"
+position = [155.3963, 2.6171, -110.3257]
+color = [1.0, 0.772, 0.6289]
+lumens = 167551.608
+shadows = true
+range = 3.637
+
+[[light]]
+name = "PointLight2_LightComponent0"
+kind = "point"
+position = [147.0972, 2.3845, -82.4266]
+color = [1.0, 0.6359, 0.4212]
+lumens = 167551.608
+shadows = true
+range = 7.714
+
+[[light]]
+name = "RectLight11_LightComponent0"
+kind = "area"
+position = [154.0108, 3.942, -82.6748]
+color = [1.0, 1.0, 1.0]
+lumens = 238899.332
+shadows = true
+range = 9.154
+look_at = [154.0108, 2.942, -82.6748]
+size = [1.1949, 9.5589]
+
+[[light]]
+night = true
+name = "BP_street_lamp_SpotLight"
+kind = "spot"
+position = [163.3112, 7.5417, -93.0779]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [163.3112, 6.5417, -93.0779]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp2_SpotLight"
+kind = "spot"
+position = [138.4811, 7.5417, -93.0779]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [138.4811, 6.5417, -93.0779]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp4_SpotLight"
+kind = "spot"
+position = [189.9567, 7.5417, -96.3095]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [189.9567, 6.5417, -96.3095]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp5_SpotLight"
+kind = "spot"
+position = [189.9058, 7.5417, -73.7265]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [189.9058, 6.5417, -73.7265]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp6_SpotLight"
+kind = "spot"
+position = [189.9567, 7.5417, -33.3095]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [189.9567, 6.5417, -33.3095]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp7_SpotLight"
+kind = "spot"
+position = [189.9567, 7.5417, -4.636]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [189.9567, 6.5417, -4.636]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp8_SpotLight"
+kind = "spot"
+position = [202.0415, 7.5417, -70.1357]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [202.0415, 6.5417, -70.1357]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp9_SpotLight"
+kind = "spot"
+position = [142.9907, 7.5417, -33.5754]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [142.9907, 6.5417, -33.5754]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp10_SpotLight"
+kind = "spot"
+position = [107.6683, 7.5417, -33.5754]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [107.6683, 6.5417, -33.5754]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp11_SpotLight"
+kind = "spot"
+position = [158.8907, 7.5417, -33.5754]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [158.8907, 6.5417, -33.5754]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp12_SpotLight"
+kind = "spot"
+position = [158.8907, 7.5417, -15.1754]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [158.8907, 6.5417, -15.1754]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp13_SpotLight"
+kind = "spot"
+position = [136.4907, 7.5417, -15.1754]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [136.4907, 6.5417, -15.1754]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp14_SpotLight"
+kind = "spot"
+position = [110.1314, 7.5417, -15.1754]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [110.1314, 6.5417, -15.1754]
+cone_deg = 36.416
+
+[[light]]
+name = "RectLight9_LightComponent0"
+kind = "area"
+position = [165.9822, 4.0686, -179.1168]
+color = [1.0, 0.8835, 0.8077]
+lumens = 417204.225
+shadows = true
+range = 7.053
+look_at = [165.9822, 3.0686, -179.1168]
+size = [7.8961, 0.64]
+
+[[light]]
+name = "RectLight12_LightComponent0"
+kind = "area"
+position = [165.9822, 4.0686, -170.3657]
+color = [1.0, 0.6531, 0.4466]
+lumens = 417204.225
+shadows = true
+range = 8.0
+look_at = [165.9822, 3.0686, -170.3657]
+size = [7.8961, 0.64]
+
+[[light]]
+name = "RectLight13_LightComponent0"
+kind = "area"
+position = [17.4472, 9.8157, -81.0246]
+color = [1.0, 1.0, 1.0]
+lumens = 3351032.164
+shadows = false
+range = 17.02
+look_at = [17.4472, 8.8157, -81.0246]
+size = [16.1743, 9.1947]
+
+[[light]]
+night = true
+name = "BP_street_lamp3_SpotLight"
+kind = "spot"
+position = [75.3582, 7.5417, -102.7207]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [75.3582, 6.5417, -102.7207]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp15_SpotLight"
+kind = "spot"
+position = [56.9129, 7.5417, -102.7207]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [56.9129, 6.5417, -102.7207]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp16_SpotLight"
+kind = "spot"
+position = [179.6479, 7.5417, -55.6461]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [179.6479, 6.5417, -55.6461]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp17_SpotLight"
+kind = "spot"
+position = [179.6479, 7.5417, -37.4689]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [179.6479, 6.5417, -37.4689]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp18_SpotLight"
+kind = "spot"
+position = [25.6936, 7.5417, -2.858]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [25.6936, 6.5417, -2.858]
+cone_deg = 36.416
+
+[[light]]
+night = true
+name = "BP_street_lamp19_SpotLight"
+kind = "spot"
+position = [46.635, 7.5417, -15.8143]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [46.635, 6.5417, -15.8143]
+cone_deg = 36.416
+
+[[light]]
+name = "BP_light3_RectLight"
+kind = "area"
+position = [121.7618, 3.0228, -102.8989]
+color = [1.0, 0.8835, 0.8077]
+lumens = 81414.03
+shadows = true
+range = 15.0
+look_at = [121.7618, 2.0228, -102.8989]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light_RectLight"
+kind = "area"
+position = [128.477, 3.0248, -102.8989]
+color = [1.0, 0.9302, 0.8842]
+lumens = 167551.608
+shadows = true
+range = 15.0
+look_at = [128.477, 2.0248, -102.8989]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light9_RectLight"
+kind = "area"
+position = [129.9435, 2.9661, -76.5121]
+color = [1.0, 0.9302, 0.8842]
+lumens = 167551.608
+shadows = true
+range = 15.0
+look_at = [129.9435, 1.9661, -76.5121]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light10_RectLight"
+kind = "area"
+position = [134.6366, 2.9661, -79.6476]
+color = [1.0, 0.9302, 0.8842]
+lumens = 83775.804
+shadows = true
+range = 4.213
+look_at = [134.6366, 1.9661, -79.6476]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light12_RectLight"
+kind = "area"
+position = [103.1, 5.9909, -94.0]
+color = [1.0, 0.0845, 0.0]
+lumens = 386741.738
+shadows = true
+range = 15.0
+look_at = [103.1, 4.9909, -94.0]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light14_RectLight"
+kind = "area"
+position = [105.0, 5.5873, -109.616]
+color = [1.0, 0.1211, 0.0]
+lumens = 386741.738
+shadows = true
+range = 15.0
+look_at = [105.0, 4.5873, -109.616]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light11_RectLight"
+kind = "area"
+position = [84.9098, 4.1657, -101.9509]
+color = [1.0, 0.7838, 0.6476]
+lumens = 1189682.392
+shadows = true
+range = 15.0
+look_at = [84.9098, 3.1657, -101.9509]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light15_RectLight"
+kind = "area"
+position = [91.7568, 4.3657, -35.9]
+color = [1.0, 0.9302, 0.8842]
+lumens = 167551.608
+shadows = true
+range = 15.0
+look_at = [91.7568, 3.3657, -35.9]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light16_RectLight"
+kind = "area"
+position = [81.2285, 4.3657, -35.9]
+color = [1.0, 0.9302, 0.8842]
+lumens = 167551.608
+shadows = true
+range = 15.0
+look_at = [81.2285, 3.3657, -35.9]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light2_RectLight"
+kind = "area"
+position = [126.0116, 2.9048, -108.847]
+color = [1.0, 0.9302, 0.8842]
+lumens = 117286.126
+shadows = true
+range = 15.0
+look_at = [126.0116, 1.9048, -108.847]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light17_RectLight"
+kind = "area"
+position = [92.156, 6.7268, -30.4266]
+color = [0.7582, 0.8011, 1.0]
+lumens = 1507964.212
+shadows = true
+range = 9.154
+look_at = [92.156, 5.7268, -30.4266]
+size = [3.1203, 4.0573]
+
+[[light]]
+name = "BP_light18_RectLight"
+kind = "area"
+position = [65.4874, 11.3543, -28.7575]
+color = [1.0, 0.9302, 0.8842]
+lumens = 1507964.212
+shadows = true
+range = 28.876
+look_at = [65.4874, 10.3543, -28.7575]
+size = [3.1203, 4.0573]
+
+[[light]]
+name = "BP_light19_RectLight"
+kind = "area"
+position = [91.359, 6.7268, -19.4591]
+color = [0.7582, 0.0549, 0.0]
+lumens = 2558035.011
+shadows = true
+range = 9.154
+look_at = [91.359, 5.7268, -19.4591]
+size = [3.1203, 4.0573]
+
+[[light]]
+name = "BP_light4_RectLight"
+kind = "area"
+position = [118.4678, 3.0134, -108.9434]
+color = [1.0, 0.8835, 0.8077]
+lumens = 81414.03
+shadows = true
+range = 15.0
+look_at = [118.4678, 2.0134, -108.9434]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light5_RectLight"
+kind = "area"
+position = [136.8045, 3.034, -109.1149]
+color = [1.0, 0.9302, 0.8842]
+lumens = 236195.097
+shadows = true
+range = 8.399
+look_at = [136.8045, 2.034, -109.1149]
+size = [0.64, 9.2496]
+
+[[light]]
+name = "BP_light13_RectLight"
+kind = "area"
+position = [82.5304, 10.298, -27.519]
+color = [1.0, 0.9302, 0.8842]
+lumens = 1507964.212
+shadows = true
+range = 14.24
+look_at = [82.5304, 9.298, -27.519]
+size = [3.1203, 4.0573]
+
+[[light]]
+name = "BP_light6_RectLight"
+kind = "area"
+position = [120.7764, 2.9661, -82.6507]
+color = [1.0, 0.9302, 0.8842]
+lumens = 167551.608
+shadows = true
+range = 8.0
+look_at = [120.7764, 1.9661, -82.6507]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light7_RectLight"
+kind = "area"
+position = [121.5496, 2.9661, -76.5121]
+color = [1.0, 0.9302, 0.8842]
+lumens = 167551.608
+shadows = true
+range = 15.0
+look_at = [121.5496, 1.9661, -76.5121]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "BP_light8_RectLight"
+kind = "area"
+position = [129.9435, 2.9661, -82.4143]
+color = [1.0, 0.9302, 0.8842]
+lumens = 167551.608
+shadows = true
+range = 8.5
+look_at = [129.9435, 1.9661, -82.4143]
+size = [0.64, 4.0573]
+
+[[light]]
+name = "RectLight14_LightComponent0"
+kind = "area"
+position = [20.4554, 9.8157, -43.1162]
+color = [1.0, 1.0, 1.0]
+lumens = 3351032.164
+shadows = false
+range = 17.02
+look_at = [20.4554, 8.8157, -43.1162]
+size = [16.1743, 9.1947]
+
+[[light]]
+night = true
+name = "BP_street_lamp20_SpotLight"
+kind = "spot"
+position = [6.842, 7.5417, -40.6869]
+color = [1.0, 0.7069, 0.5278]
+lumens = 13404128.655
+shadows = true
+range = 10.0
+look_at = [6.842, 6.5417, -40.6869]
+cone_deg = 53.456
+
+[[camera]]
+name = "CineCameraActor_CameraComponent"
+position = [190.1728, 2.7047, -195.4349]
+forward = [-0.42781, 0.14423, 0.89229]

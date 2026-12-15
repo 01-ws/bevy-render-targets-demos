@@ -1,0 +1,744 @@
+format = 1
+
+id = "beach-house"
+
+name = "Beach House"
+
+version = "0.1.0"
+
+license = "LicenseRef-Private"
+
+summary = "Exported from Unreal (L_showcase_level) through Blender."
+card = "card.jpg"
+
+[page]
+tagline = "A beach house at sundown, by Laya"
+picture = "picture.jpg"
+
+[view]
+# From the level's post-process volume (ue_post_process.py): Unreal EV100 1.00 (window 1.00 to 1.00), compensation +1.40, lights x6250.
+fov_degrees = 45.24
+far = 4000.0
+exposure_ev100 = 12.21
+sky_light = 1.0
+[sun]
+azimuth_deg = -137.021
+elevation_deg = 3.715
+color = [1.0, 0.8745, 0.8745]
+
+# N: the evening sun sets towards the sea; the night puts the moon (always
+# opposite the sun) over the bay, on the front of the house.
+[sun.night]
+azimuth_deg = 30.0
+elevation_deg = -18.0
+seconds = 16.0
+clouds_faster = 20.0
+# Moonlight and the fire, not street lamps: exposed darker than the default.
+exposure_ev100 = 9.5
+
+# The level's grade (ue_post_process.py).
+[effects]
+vignette = 0.1
+
+[effects.grade]
+contrast = 1.112
+saturation = 1.03
+
+[[file]]
+path = "scene.gltf"
+
+[terrain]
+size = [1016.0, 1016.0]
+heightmap = "terrain2/height.png"
+height_range = [1.0, 4.125]
+centre = [0.0, 0.0]
+chunk = 32.0
+blend = 0.25
+
+[[terrain.layer]]
+name = "floor_01"
+textures = "terrain2/floor_01"
+extension = "png"
+weights = "terrain2/w_floor_01.png"
+metres = 3.5211
+
+[[terrain.layer]]
+name = "floor_02"
+textures = "terrain2/floor_02"
+extension = "png"
+weights = "terrain2/w_floor_02.png"
+metres = 2.0
+
+[[terrain.layer]]
+name = "floor_03"
+textures = "terrain2/floor_03"
+extension = "png"
+weights = "terrain2/w_floor_03.png"
+metres = 2.5
+
+[[terrain.layer]]
+name = "floor_04"
+textures = "terrain2/floor_04"
+extension = "png"
+weights = "terrain2/w_floor_04.png"
+metres = 1.6667
+
+[[scatter]]
+table = "scatter/foliage.scatter"
+prototypes = "prototypes.gltf"
+
+[[scatter]]
+table = "scatter/grass.scatter"
+prototypes = "prototypes.gltf"
+
+[[water]]
+centre = [7.8, 3.217656, -1.6]
+# A livelier sea than nature's: the swell and ripples at twice the pace.
+pace = 2.0
+size = [400.0, 400.0]
+endless = true
+shore = true
+swell = 0.3
+swell_length = 9.0
+swell_towards = [-0.222, 0.975]
+chop = 0.6
+foam = 0.4
+reflection = 0.8
+edge_foam = 0.4
+edge_foam_depth = 0.06
+shore_foam = 1.2
+wave_length = 2.5
+
+[[effect]]
+name = "Blueprint_Effect_Fire"
+night = true
+file = "fx/P_Fire/P_Fire.effect.json"
+position = [-17.635, 4.1233, 35.4292]
+
+[[material]]
+name = "MI_rock_02"
+detail_normal = "textures/detail/T_stone_N.png"
+detail_metres = 7.6376
+detail_strength = 2.9516
+detail_green_down = true
+
+[[material]]
+name = "MI_tree_bark"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 3.3113
+detail_green_down = true
+
+[[material]]
+name = "MI_rock_01"
+detail_normal = "textures/detail/T_stone_N.png"
+detail_metres = 3.9828
+detail_strength = 2.0408
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_plank_floor"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.25
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_tiled"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.125
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_exterior"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_interior"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_wall_detail"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_front_roof"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_top_roof"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_middle_roof"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_interior1"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_large_roof_module"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_ceiling"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 1.25
+detail_green_down = true
+
+[[material]]
+name = "MI_bed"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_furniture_01"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_pillow_01"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_shelf"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.25
+detail_green_down = true
+
+[[material]]
+name = "MI_book_01"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_carpet"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 3.0262
+detail_strength = 8.0
+detail_green_down = true
+
+[[material]]
+name = "MI_crates"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_plastic_base"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.125
+detail_green_down = true
+
+[[material]]
+name = "MI_wood_interior3"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_furniture_01_B"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "Mi_stairs"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.125
+detail_green_down = true
+
+[[material]]
+name = "MI_couch"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.5
+detail_green_down = true
+
+[[material]]
+name = "MI_couch_02"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_metal"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.125
+detail_green_down = true
+
+[[material]]
+name = "MI_shower1"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_shower"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_bath_room_floor"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_bath_room_wall"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[material]]
+name = "MI_vase"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.125
+detail_green_down = true
+
+[[material]]
+name = "MI_fire_place"
+detail_normal = "textures/detail/T_detail_N.png"
+detail_metres = 0.8
+detail_strength = 0.1
+detail_green_down = true
+
+[[decal]]
+name = "MI_decal_01"
+image = "decals/MI_decal_01.png"
+position = [3.7155, 7.9015, 73.3583]
+normal = [-0.0, 0.0, -1.0]
+size = [4.3765, 4.2266]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color8"
+image = "decals/MI_decal_color8.png"
+position = [6.0949, 6.6637, 63.0528]
+normal = [0.0, 1.0, -0.0]
+size = [0.512, 0.512]
+turn_deg = 137.09
+
+[[decal]]
+name = "MI_decal_color9"
+image = "decals/MI_decal_color8.png"
+position = [6.2211, 6.6637, 62.7429]
+normal = [0.0, 1.0, -0.0]
+size = [0.512, 0.512]
+turn_deg = 179.31
+
+[[decal]]
+name = "MI_decal_color10"
+image = "decals/MI_decal_color8.png"
+position = [6.0085, 6.6637, 62.7015]
+normal = [0.0, 1.0, -0.0]
+size = [0.512, 0.512]
+turn_deg = 179.31
+
+[[decal]]
+name = "MI_decal_02"
+image = "decals/MI_decal_02.png"
+position = [8.648, 6.9625, 73.6]
+normal = [0.0, -0.0, 1.0]
+size = [5.12, 5.12]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color11"
+image = "decals/MI_decal_color9.png"
+position = [0.28, 4.0666, 30.5311]
+normal = [0.0, 1.0, -0.0078]
+size = [10.24, 10.24]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color12"
+image = "decals/MI_decal_color9.png"
+position = [-12.3345, 3.4343, 29.8368]
+normal = [0.0, 1.0, 0.0]
+size = [15.36, 15.36]
+turn_deg = -180.0
+
+[[decal]]
+name = "MI_decal_color13"
+image = "decals/MI_decal_color9.png"
+position = [-19.6436, 4.0434, 31.5538]
+normal = [0.0, 1.0, -0.0078]
+size = [10.24, 10.24]
+turn_deg = -91.79
+
+[[decal]]
+name = "MI_decal_color15"
+image = "decals/MI_decal_color9.png"
+position = [-41.7996, 3.4343, 33.983]
+normal = [0.0, 1.0, 0.0]
+size = [15.36, 15.36]
+turn_deg = -91.79
+
+[[decal]]
+name = "MI_decal_color16"
+image = "decals/MI_decal_color9.png"
+position = [-58.1671, 3.4343, 27.9678]
+normal = [0.0, 1.0, 0.0]
+size = [15.36, 15.36]
+turn_deg = -91.79
+
+[[decal]]
+name = "MI_decal_color17"
+image = "decals/MI_decal_color9.png"
+position = [-66.8918, 3.4343, 33.7657]
+normal = [0.0, 1.0, 0.0]
+size = [15.36, 15.36]
+turn_deg = -91.79
+
+[[decal]]
+name = "MI_decal_color18"
+image = "decals/MI_decal_color9.png"
+position = [-51.4354, 3.4343, 32.5416]
+normal = [0.0, 1.0, 0.0]
+size = [15.36, 15.36]
+turn_deg = -22.78
+
+[[decal]]
+name = "MI_decal_color14"
+image = "decals/MI_decal_color9.png"
+position = [-19.3279, 4.0954, 39.2174]
+normal = [0.0, 1.0, -0.0078]
+size = [10.24, 10.24]
+turn_deg = -91.79
+
+[[decal]]
+name = "MI_decal_color19"
+image = "decals/MI_decal_color10.png"
+position = [-17.4609, 4.015, 35.3664]
+normal = [0.0072, 0.986, 0.1665]
+size = [3.4048, 4.288]
+turn_deg = 177.48
+
+[[light]]
+night = true
+name = "RectLight2_LightComponent0"
+kind = "area"
+position = [-5.0782, 8.8067, 64.2176]
+color = [1.0, 1.0, 1.0]
+lumens = 981747.704
+shadows = true
+range = 11.181
+look_at = [-5.0782, 7.8067, 64.2176]
+size = [4.9889, 4.6458]
+
+[[light]]
+night = true
+name = "PointLight_LightComponent0"
+kind = "point"
+position = [-17.678, 5.0, 35.6686]
+color = [1.0, 0.227, 0.0685]
+lumens = 831774.867
+shadows = true
+range = 10.0
+
+[[light]]
+night = true
+name = "RectLight3_LightComponent0"
+kind = "area"
+position = [4.6, 9.1808, 41.1718]
+color = [1.0, 1.0, 1.0]
+lumens = 946971.581
+shadows = true
+range = 11.53
+look_at = [4.6, 8.1808, 41.1718]
+size = [1.6736, 4.8374]
+
+[[light]]
+night = true
+name = "RectLight5_LightComponent0"
+kind = "area"
+position = [-10.8, 9.4657, 73.8]
+color = [1.0, 1.0, 1.0]
+lumens = 773907.389
+shadows = true
+range = 16.199
+look_at = [-10.8, 8.4657, 73.8]
+size = [4.6597, 3.1998]
+
+[[light]]
+night = true
+name = "RectLight4_LightComponent0"
+kind = "area"
+position = [-12.7385, 9.2871, 63.8626]
+color = [1.0, 1.0, 1.0]
+lumens = 589048.623
+shadows = true
+range = 17.001
+look_at = [-12.7385, 8.2871, 63.8626]
+size = [5.3289, 2.701]
+
+[[light]]
+night = true
+name = "RectLight6_LightComponent0"
+kind = "area"
+position = [3.2657, 9.2932, 63.0]
+color = [1.0, 1.0, 1.0]
+lumens = 628319.055
+shadows = true
+range = 7.398
+look_at = [3.2657, 8.2932, 63.0]
+size = [1.4566, 1.026]
+
+[[light]]
+night = true
+name = "RectLight7_LightComponent0"
+kind = "area"
+position = [5.3354, 8.7015, 49.9846]
+color = [1.0, 1.0, 1.0]
+lumens = 1297557.347
+shadows = true
+range = 11.181
+look_at = [5.3354, 7.7015, 49.9846]
+size = [10.3556, 7.7218]
+
+[[light]]
+night = true
+name = "RectLight8_LightComponent0"
+kind = "area"
+position = [4.7097, 8.969, 55.281]
+color = [1.0, 1.0, 1.0]
+lumens = 1134904.75
+shadows = true
+range = 8.826
+look_at = [4.7097, 7.969, 55.281]
+size = [4.6597, 3.1998]
+
+[[light]]
+night = true
+name = "RectLight9_LightComponent0"
+kind = "area"
+position = [6.3808, 9.3657, 70.5453]
+color = [1.0, 1.0, 1.0]
+lumens = 883572.934
+shadows = true
+range = 8.826
+look_at = [6.3808, 8.3657, 70.5453]
+size = [4.6597, 3.1998]
+
+[[light]]
+night = true
+name = "RectLight10_LightComponent0"
+kind = "area"
+position = [0.1808, 9.3657, 70.9453]
+color = [1.0, 1.0, 1.0]
+lumens = 659932.916
+shadows = true
+range = 8.826
+look_at = [0.1808, 8.3657, 70.9453]
+size = [1.6902, 3.1998]
+
+[[light]]
+night = true
+name = "PointLight2_LightComponent0"
+kind = "point"
+position = [-9.6386, 6.9788, 60.5355]
+color = [1.0, 0.6376, 0.3813]
+lumens = 157079.633
+shadows = true
+range = 10.0
+
+[[light]]
+night = true
+name = "RectLight11_LightComponent0"
+kind = "area"
+position = [7.5343, 9.3657, 76.0453]
+color = [1.0, 1.0, 1.0]
+lumens = 353429.174
+shadows = true
+range = 6.606
+look_at = [7.5343, 8.3657, 76.0453]
+size = [2.2833, 1.5774]
+
+[[light]]
+night = true
+name = "RectLight12_LightComponent0"
+kind = "area"
+position = [-1.9059, 8.4, 76.0781]
+color = [1.0, 1.0, 1.0]
+lumens = 535774.811
+shadows = true
+range = 8.826
+look_at = [-1.9059, 7.4, 76.0781]
+size = [2.2833, 1.5774]
+
+[[light]]
+night = true
+name = "RectLight13_LightComponent0"
+kind = "area"
+position = [-7.4064, 9.2964, 67.4928]
+color = [1.0, 1.0, 1.0]
+lumens = 98174.77
+shadows = true
+range = 10.0
+look_at = [-7.4064, 8.3116, 67.6664]
+size = [1.9345, 0.64]
+
+[[light]]
+night = true
+name = "RectLight14_LightComponent0"
+kind = "area"
+position = [6.0232, 9.0908, 46.5637]
+color = [1.0, 1.0, 1.0]
+lumens = 858798.919
+shadows = true
+range = 7.859
+look_at = [6.0232, 8.0908, 46.5637]
+size = [3.3603, 7.7218]
+
+[[light]]
+night = true
+name = "RectLight15_LightComponent0"
+kind = "area"
+position = [0.5868, 9.2932, 63.0]
+color = [1.0, 1.0, 1.0]
+lumens = 294524.311
+shadows = true
+range = 5.094
+look_at = [0.5868, 8.2932, 63.0]
+size = [5.1948, 1.7588]
+
+[[light]]
+night = true
+name = "RectLight16_LightComponent0"
+kind = "area"
+position = [4.7438, 8.9637, 76.0453]
+color = [1.0, 0.9131, 0.7991]
+lumens = 176714.587
+shadows = true
+range = 3.352
+look_at = [4.7438, 7.9637, 76.0453]
+size = [2.2833, 0.3048]
+
+[[light]]
+night = true
+name = "RectLight19_LightComponent0"
+kind = "area"
+position = [7.0642, 7.28, 59.8154]
+color = [1.0, 1.0, 1.0]
+lumens = 39269.908
+shadows = true
+range = 1.683
+look_at = [7.0656, 6.28, 59.8154]
+size = [0.1961, 1.6095]
+
+[[light]]
+night = true
+name = "RectLight20_LightComponent0"
+kind = "area"
+position = [7.871, 9.2932, 62.1027]
+color = [1.0, 1.0, 1.0]
+lumens = 628319.055
+shadows = true
+range = 6.466
+look_at = [7.871, 8.2932, 62.1027]
+size = [1.4566, 1.026]
+
+[[light]]
+night = true
+name = "RectLight21_LightComponent0"
+kind = "area"
+position = [7.871, 9.2932, 65.2507]
+color = [1.0, 1.0, 1.0]
+lumens = 417268.428
+shadows = true
+range = 6.466
+look_at = [7.871, 8.2932, 65.2507]
+size = [1.4566, 1.026]
+
+[[light]]
+night = true
+name = "RectLight_LightComponent0"
+kind = "area"
+position = [10.1475, 6.3505, 51.5177]
+color = [0.521, 0.2016, 1.0]
+lumens = 1628401.35
+shadows = true
+range = 2.232
+look_at = [10.1475, 7.3505, 51.5177]
+size = [1.9111, 0.0146]
+
+[[camera]]
+name = "The cove"
+position = [30.0, 9.0, 22.0]
+look_at = [-4.0, 5.5, 56.0]
+
+[[camera]]
+name = "The house from the shore"
+position = [10.0, 5.2, 6.0]
+look_at = [-3.0, 7.5, 58.0]
+
+[[camera]]
+name = "The fire pit"
+position = [-9.5, 5.6, 27.0]
+look_at = [-17.6, 4.6, 35.4]
+
+[[camera]]
+name = "From the porch"
+position = [4.0, 7.4, 41.5]
+look_at = [14.0, 4.0, 0.0]
+
+[[camera]]
+name = "Along the beach"
+position = [42.0, 6.5, 14.0]
+look_at = [-8.0, 6.0, 48.0]
+
+[[camera]]
+name = "Unreal's camera"
+position = [29.1906, 6.2424, 24.6633]
+forward = [-0.87692, -0.4578, 0.14638]
